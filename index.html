@@ -136,7 +136,7 @@ h2{font-size:17px;margin:4px 0 0}
 .splash h1{margin:0;color:#fff;font-size:calc(54*var(--su));font-weight:900;line-height:1.15;letter-spacing:-.02em}
 .splash .sp-dots{display:flex;gap:calc(10*var(--su));height:calc(24*var(--su));margin:0;align-items:center}
 .splash .sp-dots i{width:calc(12*var(--su));height:calc(12*var(--su));border-radius:50%;background:#FFD54A;opacity:1;animation:sp-blink 1s infinite}.splash .sp-dots i:nth-child(2){animation-delay:.2s}.splash .sp-dots i:nth-child(3){animation-delay:.4s}
-.splash .sp-ver{position:absolute;left:0;right:0;bottom:calc(22px + env(safe-area-inset-bottom));text-align:center;color:#fff;font-size:max(12px,calc(14*var(--su)));font-weight:600;opacity:.75}
+.splash .sp-ver{position:absolute;left:0;right:0;bottom:calc(22px + env(safe-area-inset-bottom));text-align:center;color:#fff;font-size:max(12px,calc(14*var(--su)));font-weight:600;line-height:1.6;opacity:.9}.splash .sp-ver b{font-size:1.35em}@media(max-height:480px){.splash .sp-ver{left:auto;right:calc(18px + env(safe-area-inset-right));bottom:14px;text-align:right}}
 @keyframes sp-blink{0%,100%{opacity:1}50%{opacity:.25}}
 @media(prefers-reduced-motion:reduce){.splash .sp-dots i{animation:none}}
 @keyframes blink{0%,100%{opacity:.25}50%{opacity:1}}
@@ -434,7 +434,7 @@ html body header.sh .chip:not(.ori):not(.orientbtn):not(.hd-ori),html body heade
 .map{display:block;width:100%;height:100%}.map .rg,.map .mu{stroke:#fff;stroke-linejoin:round}.map .rg{stroke-width:1.6}.map .mu{stroke:#A9B27E;stroke-width:.9;vector-effect:non-scaling-stroke}.map .mus{stroke:#D2D6BE;stroke-width:.5}.map .sdl{fill:none;stroke:#8C9A55;stroke-width:1.1;pointer-events:none}.map .nb{fill:#E4E8D2;stroke:#fff;stroke-width:1;vector-effect:non-scaling-stroke}.map .nk{fill:#D5D5CE;stroke:#D5D5CE;stroke-width:4}.map .ct{stroke:#fff}
 .map .sel{fill:none;stroke:#5F7410;stroke-width:3.500;stroke-linejoin:round;vector-effect:non-scaling-stroke;pointer-events:none}.map .lab{font-weight:800;fill:#33400A;stroke:#fff;stroke-width:.22em;paint-order:stroke;text-anchor:middle;pointer-events:none;font-family:"Noto Sans KR",system-ui,sans-serif}.map .seat{font-size:19px;font-weight:700;fill:#5B90A8;pointer-events:none}.map [data-act]{cursor:pointer}
 .mapb{position:relative;flex:1 1 0;min-height:calc(300*var(--px));min-width:0;background:#DCEFF7;border:2px solid #B9DCEA;border-radius:calc(22*var(--px));overflow:hidden}.mapb>.map{position:absolute;inset:0}
-.e.hm{display:grid;grid-template-columns:1.12fr 1fr;grid-template-rows:auto 1fr;gap:calc(10*var(--px)) calc(16*var(--px))}.hsw{width:100%}.hl{grid-row:1/3;display:flex;flex-direction:column;gap:calc(6*var(--px));min-width:0}.hsw{grid-column:2}.hl{grid-column:1}.cap{text-align:center}.hr2{display:flex;flex-direction:column;gap:calc(10*var(--px));min-width:0;grid-column:2}
+.e.hm{display:grid;grid-template-columns:1.12fr 1fr;grid-template-rows:auto 1fr;gap:calc(10*var(--px)) calc(16*var(--px))}.hsw{width:100%}.hl{grid-row:1/3;display:flex;flex-direction:column;gap:calc(6*var(--px));min-width:0}.hsw{grid-column:2}.hl{grid-column:1}.cap{text-align:center}.wlg{display:flex;justify-content:center;gap:calc(14*var(--px));margin-bottom:2px;color:var(--ink);font-weight:700}.wlg span{display:flex;align-items:center;gap:5px;white-space:nowrap}.wlg i{width:15px;height:15px;border-radius:5px;border:1px solid #A9B27E}.hr2{display:flex;flex-direction:column;gap:calc(10*var(--px));min-width:0;grid-column:2}
 .tgo{display:flex;align-items:center;gap:calc(14*var(--px));background:#fff;border:3px solid var(--a);border-radius:calc(22*var(--px));padding:calc(10*var(--px)) calc(16*var(--px));text-align:left;flex:none}.tgo>span{flex:1;min-width:0}.tgo b{display:block;font-size:calc(31*var(--px));color:var(--a);line-height:1.2;word-break:keep-all}.tgo em{font-style:normal;display:flex;align-items:center;gap:6px;background:var(--a);color:#fff;border-radius:99px;font-weight:800;font-size:calc(18*var(--px));padding:0 calc(18*var(--px));height:calc(48*var(--px));white-space:nowrap}.tgo .pic{width:calc(58*var(--px));height:calc(58*var(--px))}
 .hr2 .pl{flex:1;grid-auto-rows:minmax(calc(58*var(--px)),1fr);gap:calc(8*var(--px))}.hr2 .pl button{border-radius:calc(18*var(--px));padding:calc(5*var(--px)) calc(12*var(--px));gap:calc(11*var(--px));min-width:0}.hr2 .pl button:last-child:nth-child(odd){grid-column:1/-1}.hr2 .ic{width:calc(44*var(--px));height:calc(44*var(--px));border-radius:calc(14*var(--px));font-size:calc(21*var(--px))}.hr2 .pl strong{font-size:calc(19*var(--px));word-break:keep-all;line-height:1.2}.hr2 .pl small{font-size:calc(13.5*var(--px))}
 .flg{display:block;width:calc(84*var(--px));aspect-ratio:4/3;object-fit:contain;border-radius:4px;box-shadow:0 0 0 1px #0002,0 2px 5px #0002;background:#fff}.flg.big{width:min(calc(260*var(--px)),70%)}.flg.sm{width:calc(36*var(--px))}.tgo .flg{width:calc(74*var(--px))}
@@ -646,7 +646,7 @@ html body .st-b{padding-bottom:3px!important}html body .st-b>button:not([hidden]
 <div id="toast" role="status" hidden></div>
 <script>
 'use strict';
-const VERSION = 'v26.12.24.15.04';
+const VERSION = 'v26.12.24.15.10';
 // 씨앗이 같으면 같은 차례
 function seeded(seed) {
   let h = 1779033703 ^ String(seed).length;
@@ -1669,7 +1669,7 @@ function vPick() {
   const r = nextTrip(), n = TRIPN(), c = ALLC[Math.floor(seeded(today())() * ALLC.length)], l2 = Math.ceil(CIDS.length / 2) - learned(CIDS);
   const L = homeAt ? mapB(world({ fill: i => { const x = CNO[i]; return x ? lvl(x) > 1 ? '#8CC79A' : i === '410' ? '#E8586B' : WD[x].s2 ? '#F8EBBB' : '#F2D98B' : '#DDDDD3'; }, act: 'ct', box: '28 6 846 396' }), 'wide') : mapB(korea({ fill: n => P.trip[n] ? REGC(n) : '#F6F6EC', act: 'rg' }));
   const today_ = homeAt ? `<button class="tgo" data-act="card" data-id="${c}">${flagI(c)}<span><small>오늘의 나라</small><b>${c}</b></span><em>${PLAYI} 만나기</em></button>` : `<button class="tgo" data-act="rg" data-r="${r}"><svg class="pic" viewBox="${vb(SD[r].fb, 4)}"><path d="${SD[r].d}" fill="${REGC(r)}"/></svg><span><small>${n < 16 ? '오늘의 여행지' : '다시 가 볼까요?'}</small><b>${rnB(r)}</b></span><em>${PLAYI} 출발</em></button>`;
-  return `${header()}<div class="scroll en0"><div class="e hm${homeAt ? ' w' : ''}">${homeSw()}<div class="hl">${L}<small class="cap">${homeAt ? `나라를 누르면 이야기가 나와요${open2() ? '' : ` · 세계 박사까지 ${l2}곳`}` : `지역을 누르면 여행을 가요 · 다녀온 곳 ${n} / 16`}</small></div><div class="hr2">${today_}<div class="pl">${(homeAt ? ['flag', 'wfind', 'cap', 'cont', 'atlas', 're'] : ['puz', 'find', 'name', 'spot', 'here', 'dir', 'route', 'sign', 're']).map(gBtn).join('')}</div></div></div></div>${tabs()}`;
+  return `${header()}<div class="scroll en0"><div class="e hm${homeAt ? ' w' : ''}">${homeSw()}<div class="hl">${L}<small class="cap">${homeAt ? `<span class="wlg">${[['#F2D98B', `먼저 ${CIDS.length}곳`], ['#F8EBBB', `세계 박사 ${C2IDS.length}곳`], ['#8CC79A', '익힌 나라']].map(([c, t]) => `<span><i style="background:${c}"></i>${t}</span>`).join('')}</span>나라를 누르면 이야기가 나와요${open2() ? '' : ` · 세계 박사까지 ${l2}곳`}` : `지역을 누르면 여행을 가요 · 다녀온 곳 ${n} / 16`}</small></div><div class="hr2">${today_}<div class="pl">${(homeAt ? ['flag', 'wfind', 'cap', 'cont', 'atlas', 're'] : ['puz', 'find', 'name', 'spot', 'here', 'dir', 'route', 'sign', 're']).map(gBtn).join('')}</div></div></div></div>${tabs()}`;
 }
 /* --- 지역 여행: 자랑 세 가지를 보고 퀴즈를 풀면 지도에 색이 칠해져요 --- */
 let TR = '서울';
@@ -2600,7 +2600,7 @@ function startSplash() {
   if (isApp() && G.orient !== 'auto') applyOrient(true);
   const el = document.createElement('div');
   el.className = 'splash';
-  el.innerHTML = `<div class="sp-in"><div><img class="sp-ic" src="icons/icon-512.png" alt=""></div><h1>지도랑 놀자!</h1><span class="sp-dots"><i></i><i></i><i></i></span></div><div class="sp-ver">제작 KKAKVIBE</div>`;
+  el.innerHTML = `<div class="sp-in"><div><img class="sp-ic" src="icons/icon-512.png" alt=""></div><h1>지도랑 놀자!</h1><span class="sp-dots"><i></i><i></i><i></i></span></div><div class="sp-ver"><b>${VERSION}</b><br>제작 KKAKVIBE</div>`;
   const close = () => { el.remove(); };
   el.addEventListener('click', close);
   el.setAttribute('aria-hidden', 'true');
