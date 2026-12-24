@@ -28,7 +28,17 @@
 - 세계 지도: Natural Earth (퍼블릭 도메인), world-atlas (ISC)
 - 국기: flag-icons (MIT)
 - 지역 소개: 국가유산청, 국립공원공단, 국립농산물품질관리원, 산림청, 행정안전부가 정하거나 발표한 것을 바탕으로 새로 썼어요
-- 지역 사진: 한국관광공사 포토코리아, 공공누리 제1유형. 크기를 줄이고 잘랐어요. 찍은 사람: 창덕궁 서문교, 종묘 김창수, 북한산 한건우, 수원 화성 고요한, 남한산성 김지호, 강화 고인돌 임귀빈, 백령도 두무진 박병종, 강화 전등사 정규진, 설악산 홍정표, 강릉단오제 황성훈, 횡성한우고기 박은경, 보은 법주사 임재광, 단양 도담삼봉 손정원, 공주 공산성 임재광, 서천 갯벌 양영훈, 태안해안 임상섭, 국립세종수목원 임상섭, 동춘당 이범수, 계룡산 노희완, 고창 고인돌 김지호, 익산 미륵사지 석탑 조영권, 순창전통고추장 토라이 리퍼블릭, 순천 갯벌 김창수, 보성녹차 라이브스튜디오, 경주 불국사 윤석운, 안동 하회마을 이범수, 팔공산 이범수, 도동서원 장국영, 군위 삼존석굴 김지호, 합천 해인사 장경판전 이범수, 한려해상 송재근, 김해 대성동 고분군 송현우, 반구천의 암각화 김지호, 태화강 국가정원 윤석운, 태종대 IR 스튜디오, 금정산 신민선, 한라산 라이브스튜디오, 해녀문화 김정선, 제주한라봉 김지호
+- 지역 사진: 한국관광공사 포토코리아, 공공누리 제1유형. 크기를 줄이고 잘랐어요. 찍은 사람: 창덕궁 서문교, 종묘 김창수, 북한산 한건우, 수원 화성 고요한, 남한산성 김지호, 강화 고인돌 임귀빈, 백령도 두무진 박병종, 강화 전등사 정규진, 설악산 홍정표, 강릉단오제 황성훈, 횡성한우고기 박은경, 보은 법주사 임재광, 단양 도담삼봉 손정원, 공주 공산성 임재광, 서천 갯벌 양영훈, 태안해안 임상섭, 국립세종수목원 임상섭, 동춘당 이범수, 계룡산 노희완, 고창 고인돌 김지호, 익산 미륵사지 석탑 조영권, 순창전통고추장 김지호(순창 전통고추장민속마을), 순천 갯벌 김창수, 보성녹차 라이브스튜디오, 경주 불국사 윤석운, 안동 하회마을 이범수, 팔공산 이범수, 도동서원 장국영, 군위 삼존석굴 김지호, 합천 해인사 장경판전 이범수, 한려해상 송재근, 김해 대성동 고분군 송현우, 반구천의 암각화 김지호, 태화강 국가정원 윤석운, 태종대 IR 스튜디오, 금정산 신민선, 한라산 라이브스튜디오, 해녀문화 김정선, 제주한라봉 김지호
+- 위키미디어 공용 사진 (크기를 줄이고 잘랐어요. 고친 사진도 같은 이용 조건을 따라요)
+  - 이천쌀: [원본](https://commons.wikimedia.org/wiki/File:Korea-Icheon-Dolsotbap-Cooked_rice_in_a_stone_pot-01.jpg), Junho Jung, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 영동포도: [원본](https://commons.wikimedia.org/wiki/File:Campbell_Early.jpg), Tae Hun Kim, CC0
+  - 정부세종청사 옥상정원: [원본](https://commons.wikimedia.org/wiki/File:Government_Complex_Sejong_20190611_07.jpg), *Youngjin, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 비암사 극락보전: [원본](https://commons.wikimedia.org/wiki/File:전의_비암사_극락보전.jpg), Nosu, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 계족산성: [원본](https://commons.wikimedia.org/wiki/File:Gyejoksan_Fortress.jpg), Yoo Chung, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 무등산: [원본](https://commons.wikimedia.org/wiki/File:Mt_Mudeungsan_-_panoramio.jpg), gary4now, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+  - 독도: [원본](https://commons.wikimedia.org/wiki/File:KOCIS_Dokdo_Islands_%284925397371%29.jpg), Korea.net, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)
+  - 목도 상록수림: [원본](https://commons.wikimedia.org/wiki/File:울주_목도_상록수림_%281%29.jpg), 국가유산청, 공공누리 제1유형
+  - 대저토마토: [원본](https://commons.wikimedia.org/wiki/File:Seoul_Farmers_Market_08.jpg), Korea.net, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)
 - 그림: Noto Emoji, © Google (OFL 1.1)
 
 제작 KKAKVIBE

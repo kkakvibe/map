@@ -643,7 +643,7 @@ html body .st-b{padding-bottom:3px!important}html body .st-b>button:not([hidden]
 <div id="toast" role="status" hidden></div>
 <script>
 'use strict';
-const VERSION = 'v26.12.24.11.03';
+const VERSION = 'v26.12.24.11.39';
 // 씨앗이 같으면 같은 차례
 function seeded(seed) {
   let h = 1779033703 ^ String(seed).length;
@@ -984,7 +984,7 @@ const PHOTOS = {
   '계룡산': '노희완',
   '고창 고인돌': '김지호',
   '익산 미륵사지 석탑': '조영권',
-  '순창전통고추장': '토라이 리퍼블릭',
+  '순창전통고추장': '김지호',
   '순천 갯벌': '김창수',
   '보성녹차': '라이브스튜디오',
   '경주 불국사': '윤석운',
@@ -1001,7 +1001,17 @@ const PHOTOS = {
   '금정산': '신민선',
   '한라산': '라이브스튜디오',
   '해녀문화': '김정선',
-  '제주한라봉': '김지호'
+  '제주한라봉': '김지호',
+  // 위키미디어 공용 사진은 [찍은 사람, 이용 조건]
+  '이천쌀': ['Junho Jung', 'CC BY-SA 3.0'],
+  '영동포도': ['Tae Hun Kim', 'CC0'],
+  '정부세종청사 옥상정원': ['*Youngjin', 'CC BY-SA 3.0'],
+  '비암사 극락보전': ['Nosu', 'CC BY-SA 3.0'],
+  '계족산성': ['Yoo Chung', 'CC BY-SA 3.0'],
+  '무등산': ['gary4now', 'CC BY 3.0'],
+  '독도': ['Korea.net', 'CC BY-SA 2.0'],
+  '목도 상록수림': ['국가유산청', '공공누리 제1유형'],
+  '대저토마토': ['Korea.net', 'CC BY-SA 2.0']
 };
 
 const rows = t => t.split('\n').map(l => l.split('|'));
@@ -1041,8 +1051,8 @@ const GDESC = { puz: '지도 퍼즐', find: '이름 보고 찾기', name: '자�
 const pic = (p, c = '') => p ? `<img class="pic ${c}" src="img/${p}.webp" alt="" draggable="false">` : '';
 const flagI = (id, c = '') => `<img class="flg ${c}" src="flags/${WD[id].fl}.webp" alt="" draggable="false">`;
 // 사진이 있으면 사진과 촬영자, 없으면 그림
-const phoBy = a => (a = [...new Set(a.map(id => PHOTOS[id]).filter(Boolean))]).length ? `사진: 한국관광공사 포토코리아-${a.map(esc).join(', ')}` : '';
-const spotArt = (id, big) => PHOTOS[id] ? `<span class="pho${big ? ' big' : ''}"><img src="photo/${id.replace(/ /g, '_')}.webp" alt="${esc(id)}" draggable="false">${big ? `<small>ⓒ한국관광공사 포토코리아-${esc(PHOTOS[id])}</small>` : ''}</span>` : pic(WD[id].p, big ? 'bigp' : '');
+const phoBy = a => { a = a.map(id => PHOTOS[id]).filter(Boolean); const k = a.filter(p => typeof p === 'string'), w = a.filter(Array.isArray).map(([n, l]) => `${n} (${l}, 위키미디어 공용)`); return a.length ? '사진: ' + esc([...new Set([k.length && '한국관광공사 포토코리아-' + [...new Set(k)].join(', '), ...w])].filter(Boolean).join(' · ')) : ''; };
+const spotArt = (id, big) => PHOTOS[id] ? `<span class="pho${big ? ' big' : ''}"><img src="photo/${id.replace(/ /g, '_')}.webp" alt="${esc(id)}" draggable="false">${big ? `<small>${phoBy([id])}</small>` : ''}</span>` : pic(WD[id].p, big ? 'bigp' : '');
 const thumb = id => { const w = WD[id]; return w.fl ? flagI(id, 'sm') : w.st === 1 ? `<svg class="pic" viewBox="${vb(SD[id].fb, 6)}"><path d="${SD[id].d}" fill="${REGC(id)}"/></svg>` : w.st === 2 ? pic(w.p) : w.sg ? signSVG(w.sg) : `<span class="ic s">${ico(G_ICON[w.step ? 'route' : 'dir'])}</span>`; };
 const why = id => { const w = WD[id]; return w.st === 1 ? `<b>${w.full}</b><br>${w.t}` : w.st === 2 ? `<b>${esc(id)}</b> · ${w.rg}<br>${w.t}<small class="src">출처: ${w.src}${PHOTOS[id] ? ' · ' + phoBy([id]) : ''}</small>` : w.st === 4 ? `<b>${id}</b> · ${w.co} · 수도 ${w.cap}<br>${w.t}` : w.sg ? `<b>${w.n}</b> 기호예요. ${w.t}<small class="src">지도마다 모양이 조금 다를 수 있어요</small>` : w.a ? `지도에서는 위가 북쪽, 아래가 남쪽, 오른쪽이 동쪽, 왼쪽이 서쪽이에요.<br><b>${w.a}</b>${josa(w.a, '은')} ${w.b}의 <b>${DIRS[w.w]}</b>에 있어요.` : '지도에서는 위가 북쪽, 아래가 남쪽, 오른쪽이 동쪽, 왼쪽이 서쪽이에요. 출발하는 곳부터 한 칸씩 세어 봐요.'; };
 const SIGNS = {
@@ -1834,7 +1844,7 @@ function vSettings() {
       + row('기록 옮기기', '모든 사람의 기록과 가 본 곳 사진을 파일 하나로 저장해요. 기기를 바꾸기 전에 내보내 두세요', '<button class="pbtn w" data-act="bk-save">내보내기</button><button class="pbtn w" data-act="bk-load">불러오기</button><input type="file" id="bkfile" accept=".json,application/json" hidden>')
       + row('이전 기록으로 되돌리기', `${undoDate() ? undoDate() + ' · ' : ''}불러오기 직전 기록을 한 번 보관해요`, undoDate() ? '<button class="pbtn w" data-act="bk-undo">되돌리기</button>' : '<small>아직 보관된 기록이 없어요</small>')
       + row(`${esc(p.name)}의 기록 지우기`, '이 앱의 기록만 지워요. 되돌릴 수 없어요', '<button class="pbtn nzd" data-act="reset-all">기록 지우기</button>')],
-    ['앱 정보', row('버전', '', `<b>${credit()}</b>`) + row('화면 크기', '', `<b>${innerWidth} × ${innerHeight}</b>`) + row('기록이 있는 곳', '이 기기 안에만 저장돼요', '') + row('출처', '시·도와 시·군·구 경계: 통계청 통계지리정보서비스 행정구역 경계(2018), 공공누리 제1유형. 2026년 7월 행정구역에 맞게 고쳤어요 · 세계 지도: Natural Earth · 국기: flag-icons (MIT) · 지역 소개: 국가유산청, 국립공원공단, 국립농산물품질관리원, 산림청, 행정안전부 발표를 바탕으로 새로 썼어요 · 지역 사진: 한국관광공사 포토코리아(공공누리 제1유형), 찍은 사람은 사진마다 적었어요 · 그림: Noto Emoji (OFL) · 목소리: 이 기기의 한국어 음성', '', 1)],
+    ['앱 정보', row('버전', '', `<b>${credit()}</b>`) + row('화면 크기', '', `<b>${innerWidth} × ${innerHeight}</b>`) + row('기록이 있는 곳', '이 기기 안에만 저장돼요', '') + row('출처', '시·도와 시·군·구 경계: 통계청 통계지리정보서비스 행정구역 경계(2018), 공공누리 제1유형. 2026년 7월 행정구역에 맞게 고쳤어요 · 세계 지도: Natural Earth · 국기: flag-icons (MIT) · 지역 소개: 국가유산청, 국립공원공단, 국립농산물품질관리원, 산림청, 행정안전부 발표를 바탕으로 새로 썼어요 · 지역 사진: 한국관광공사 포토코리아(공공누리 제1유형)와 위키미디어 공용. 찍은 사람과 이용 조건은 사진마다 적었고, 원본 주소는 github.com/kkakvibe/map 의 README에 있어요. 모두 크기를 줄이고 잘랐어요 · 그림: Noto Emoji (OFL) · 목소리: 이 기기의 한국어 음성', '', 1)],
   ];
   return `<div class="prefs"><aside>${G_.map(([n], i) => `<button class="${pgroup === i ? 'on' : ''}" data-act="pgroup" data-i="${i}" aria-pressed="${pgroup === i}"><small>0${i + 1}</small>${n}</button>`).join('')}</aside><div class="pcol">${G_.map(([n, h], i) => `<section class="pbox${pgroup === i ? ' cho' : ''}" data-g="${i}"><h3>${n}</h3>${h}</section>`).join('')}</div></div>`;
 }
