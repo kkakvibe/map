@@ -8,9 +8,9 @@
 - **조각 맞추기:** 진짜 지역 모양 조각을 끌어서 제자리에 놓아요. 큰 지역 9조각, 시·도 16조각, 시·군·구 조각이 있어요.
 - **우리나라 놀이:** 어디일까, 이름 맞히기, 어디 자랑일까, 무엇이 있을까
 - **지도 읽기:** 동서남북, 택시 길 찾기, 지도 기호
-- **세계:** 80개 나라의 국기, 자리, 수도, 대륙, 인사말과 대표하는 곳의 사진
+- **세계:** 194곳의 국기, 자리, 수도, 대륙, 인사말과 대표하는 곳의 사진
 - **가 본 곳:** 시·군·구 230곳(기초지자체 227곳과 세종, 제주시, 서귀포시)에 언제 가서 무엇을 했는지 적고 사진도 넣어요. 여러 번 가면 색이 진해져요.
-- **다시 풀기, 도감, 부모님 기록:** 지역 친구 16명과 배지 209개를 모아요.
+- **다시 풀기, 도감, 부모님 기록:** 지역 친구 16명과 배지 220개를 모아요.
 
 2026년 7월에 바뀐 행정구역(전남광주통합특별시, 인천 제물포구·영종구·서해구·검단구)을 반영했어요.
 
@@ -26,6 +26,7 @@
 
 - 시·도와 시·군·구 경계: 통계청 통계지리정보서비스(SGIS) 행정구역 경계 2018, 공공누리 제1유형. 2026년 7월 행정구역에 맞게 고치고 줄였어요. 변환 자료: southkorea-maps
 - 세계 지도: Natural Earth (퍼블릭 도메인), world-atlas (ISC)
+- 나라의 수도와 언어 확인: mledoze/countries (ODbL). 적도 기니의 수도는 2026년 1월에 바뀐 곳으로 적었어요
 - 국기: flag-icons (MIT)
 - 지역 소개: 국가유산청, 국립공원공단, 국립농산물품질관리원, 산림청, 행정안전부가 정하거나 발표한 것을 바탕으로 새로 썼어요
 - 지역 사진: 한국관광공사 포토코리아, 공공누리 제1유형. 크기를 줄이고 잘랐어요. 찍은 사람: 창덕궁 서문교, 종묘 김창수, 북한산 한건우, 수원 화성 고요한, 남한산성 김지호, 강화 고인돌 임귀빈, 백령도 두무진 박병종, 강화 전등사 정규진, 설악산 홍정표, 강릉단오제 황성훈, 횡성한우고기 박은경, 보은 법주사 임재광, 단양 도담삼봉 손정원, 공주 공산성 임재광, 서천 갯벌 양영훈, 태안해안 임상섭, 국립세종수목원 임상섭, 동춘당 이범수, 계룡산 노희완, 고창 고인돌 김지호, 익산 미륵사지 석탑 조영권, 순창전통고추장 김지호(순창 전통고추장민속마을), 순천 갯벌 김창수, 보성녹차 라이브스튜디오, 경주 불국사 윤석운, 안동 하회마을 이범수, 팔공산 이범수, 도동서원 장국영, 군위 삼존석굴 김지호, 합천 해인사 장경판전 이범수, 한려해상 송재근, 김해 대성동 고분군 송현우, 반구천의 암각화 김지호, 태화강 국가정원 윤석운, 태종대 IR 스튜디오, 금정산 신민선, 한라산 라이브스튜디오, 해녀문화 김정선, 제주한라봉 김지호
@@ -39,7 +40,7 @@
   - 독도: [원본](https://commons.wikimedia.org/wiki/File:KOCIS_Dokdo_Islands_%284925397371%29.jpg), Korea.net, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)
   - 목도 상록수림: [원본](https://commons.wikimedia.org/wiki/File:울주_목도_상록수림_%281%29.jpg), 국가유산청, 공공누리 제1유형
   - 대저토마토: [원본](https://commons.wikimedia.org/wiki/File:Seoul_Farmers_Market_08.jpg), Korea.net, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)
-- 나라 사진: 위키미디어 공용 (크기를 줄이고 잘랐어요. 자유의 여신상과 에펠탑은 양옆을 흐리게 채웠어요. 고친 사진도 같은 이용 조건을 따라요)
+- 나라 사진: 위키미디어 공용 (크기를 줄이고 잘랐어요. 자유의 여신상, 에펠탑처럼 높은 것은 양옆을 흐리게 채웠어요. 고친 사진도 같은 이용 조건을 따라요)
   - 대한민국 경복궁 광화문: [원본](https://commons.wikimedia.org/wiki/File:%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg), 서울관광 아카이브, 공공누리 제1유형
   - 일본 후지산: [원본](https://commons.wikimedia.org/wiki/File:View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg), Suicasmo, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
   - 중국 만리장성: [원본](https://commons.wikimedia.org/wiki/File:The_Great_Wall_of_China_at_Jinshanling-edit.jpg), Severin.stalder, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
@@ -120,6 +121,120 @@
   - 우루과이 콜로니아델사크라멘토: [원본](https://commons.wikimedia.org/wiki/File:Colonia_del_Sacramento3_-_Uruguay.jpg), Diego Delso, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
   - 피지 마마누카 제도: [원본](https://commons.wikimedia.org/wiki/File:Mamanuca.jpg), American (독일어 위키백과), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
   - 파푸아뉴기니 극락조: [원본](https://commons.wikimedia.org/wiki/File:Raggiana_Bird-of-paradise_0A2A5379.jpg), JJ Harrison, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 콩고민주공화국 오카피: [원본](https://commons.wikimedia.org/wiki/File:Saint-Aignan_%28Loir-et-Cher%29._Okapi.jpg), Daniel Jolivet, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+  - 소말리아 모가디슈: [원본](https://commons.wikimedia.org/wiki/File:Lido_beach_from_the_sea_in_Mogadishu.jpg), AMISOM, CC0
+  - 수단 메로에 피라미드: [원본](https://commons.wikimedia.org/wiki/File:Pyramids_at_Meroe_-_Sudan.jpg), Dbxsoul, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+  - 차드 우니앙가 호수: [원본](https://commons.wikimedia.org/wiki/File:Ounianga_Serir.jpg), Jacques Taberlet, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 아이티 라페리에르 요새: [원본](https://commons.wikimedia.org/wiki/File:Citadelle_Laferri%C3%A8re.jpg), Rémi Kaupp, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 도미니카 공화국 로스아이티세스 국립공원: [원본](https://commons.wikimedia.org/wiki/File:Los_Haitises_Park.jpeg), Anton Bielousov, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 바하마 돼지 해변: [원본](https://commons.wikimedia.org/wiki/File:Vorobek_Bahamas_-_swimming_pigs.jpg), cdorobek, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+  - 동티모르 자쿠섬: [원본](https://commons.wikimedia.org/wiki/File:View_over_tropical_dry_forest_to_coastal_strand_vegetation_on_Jaco_Island%2C_Tutuala%2C_Lautem%2C_Timor-Leste.jpg), Colin Trainor, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 레소토 말레추냐네 폭포: [원본](https://commons.wikimedia.org/wiki/File:Maletsunyanefalls.JPG), BagelBelt, 자유 이용
+  - 볼리비아 우유니 소금 사막: [원본](https://commons.wikimedia.org/wiki/File:Salar_Uyuni_au01.jpg), Anouchka Unel, [FAL](https://artlibre.org/licence/lal/en/)
+  - 니카라과 오메테페섬: [원본](https://commons.wikimedia.org/wiki/File:Ometepe_Island_with_Concepcion_Volcano_-_From_Lake_Nicaragua_-_Nicaragua_-_02_%2831712521586%29.jpg), Adam Jones, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)
+  - 온두라스 코판의 돌조각: [원본](https://commons.wikimedia.org/wiki/File:Copan_sculpture.jpg), Adalberto Hernandez Vega, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+  - 엘살바도르 산타아나 화산: [원본](https://commons.wikimedia.org/wiki/File:Santa_Ana_Volcano.USAF.C-130.1.jpg), 미국 공군, 자유 이용
+  - 벨리즈 그레이트 블루홀: [원본](https://commons.wikimedia.org/wiki/File:Great_Blue_Hole.jpg), 미국 지질조사국, 자유 이용
+  - 베네수엘라 앙헬 폭포: [원본](https://commons.wikimedia.org/wiki/File:Salto_del_Angel-Canaima-Venezuela08.JPG), Diego Delso, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+  - 가이아나 카이에투르 폭포: [원본](https://commons.wikimedia.org/wiki/File:GuyanaKaieteurFalls2004.jpg), Sorenriise, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 수리남 파라마리보 옛 시가지: [원본](https://commons.wikimedia.org/wiki/File:Houses_at_Waterkant%2C_Paramaribo.JPG), Mark Ahsmann, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 보츠와나 오카방고 삼각주: [원본](https://commons.wikimedia.org/wiki/File:Okavango_Delta%2C_Botswana1.jpg), Joachim Huber, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)
+  - 나미비아 데드블레이: [원본](https://commons.wikimedia.org/wiki/File:Dead_Vlei%2C_Sossusvlei%2C_Namibia%2C_2018-08-06%2C_DD_086.jpg), Diego Delso, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 말리 젠네 모스크: [원본](https://commons.wikimedia.org/wiki/File:Djenne_great_mud_mosque.jpg), Ruud Zwart, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 모리타니 사하라의 눈: [원본](https://commons.wikimedia.org/wiki/File:Richat_Structure_ISS030-E-12516.jpg), NASA, 자유 이용
+  - 베냉 간비에 수상 마을: [원본](https://commons.wikimedia.org/wiki/File:Ganvi%C3%A9_fishing_village_on_stilts_in_Benin_%2810282059623%29_%282%29.jpg), jbdodane, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+  - 니제르 아가데즈: [원본](https://commons.wikimedia.org/wiki/File:1997_277-16A_Agadez_hotel.jpg), Dan Lundberg, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)
+  - 카메룬 카메룬산: [원본](https://commons.wikimedia.org/wiki/File:Mount_Cameroon_view_from_Buea_%28Soppo%29.jpg), Yona Tientcheu, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 토고 쿠타마쿠 마을: [원본](https://commons.wikimedia.org/wiki/File:Togo_Taberma_house_02.jpg), Erik Kristensen, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+  - 코트디부아르 그랑바삼: [원본](https://commons.wikimedia.org/wiki/File:800px-Grand-Bassam.jpg), Joker-x, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 기니 푸타잘롱고원: [원본](https://commons.wikimedia.org/wiki/File:Fouta_Djallon_%2814582291826%29.jpg), Maarten van der Bent, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)
+  - 기니비사우 부바케섬 해변: [원본](https://commons.wikimedia.org/wiki/File:Bubaque_beach.jpg), Mooonswimmer, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 라이베리아 로버츠포트: [원본](https://commons.wikimedia.org/wiki/File:Robertsport_hillside.jpg), mjmkeating, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+  - 시에라리온 프리타운: [원본](https://commons.wikimedia.org/wiki/File:Freetown-aerialview.jpg), David Hond, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+  - 부르키나파소 카르피겔라 폭포: [원본](https://commons.wikimedia.org/wiki/File:Waterfalls_at_Karfiguela%2C_Burkina_Faso.jpg), c.hug, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)
+  - 중앙아프리카 공화국 장가상가 보호구역 입구: [원본](https://commons.wikimedia.org/wiki/File:Dzanga_Sangha_Entry_Point%2C_Central_African_Republic.jpg), JosepMGracia, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 콩고 공화국 오드잘라코쿠아 국립공원: [원본](https://commons.wikimedia.org/wiki/File:Loxodonta_cyclotis%2C_Odzala-Kokoua_National_Park%2C_Republic_of_the_Congo_53146541.jpg), John P Friel, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+  - 가봉 이빈도 국립공원: [원본](https://commons.wikimedia.org/wiki/File:Waterfall_ivindo_gabon.jpg), Jefe Le Gran, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+  - 적도 기니 비오코섬 바닷가: [원본](https://commons.wikimedia.org/wiki/File:Arena_Blanca_beach%2C_pirogues.jpg), ColleBlanche, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 잠비아 사우스루앙과 국립공원: [원본](https://commons.wikimedia.org/wiki/File:Luangwa_River_crossing.jpg), Geoff Gallice, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+  - 말라위 말라위 호숫가: [원본](https://commons.wikimedia.org/wiki/File:Otter_Point%2C_Cape_Maclear_%28Malawi%29.jpg), Hans Hillewaert, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 모잠비크 바자루투 제도: [원본](https://commons.wikimedia.org/wiki/File:Bazaruto-Island-East-Coast-From-South.jpg), Bjørn Christian Tørrissen, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 에스와티니 시베베 바위: [원본](https://commons.wikimedia.org/wiki/File:Granite_monolith.jpg), theswazigirl, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 앙골라 칼란둘라 폭포: [원본](https://commons.wikimedia.org/wiki/File:Kalandula_waterfalls_of_the_Lucala-River_in_Malange%2C_Angola.JPG), Paulo César Santos, CC0
+  - 부룬디 부룬디 북춤: [원본](https://commons.wikimedia.org/wiki/File:Les_tambours_du_burundi.jpg), Jordan jetski, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 이스라엘 사해: [원본](https://commons.wikimedia.org/wiki/File:Dead_Sea_beach_00.JPG), لا روسا, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 레바논 바알베크 신전: [원본](https://commons.wikimedia.org/wiki/File:Temple_of_Bacchus%2C_Baalbek%2C_Lebanon_%2849890013476%29.jpg), Lodo, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)
+  - 감비아 세네감비아 돌기둥: [원본](https://commons.wikimedia.org/wiki/File:Wassu_Stone_Circle.jpg), Niels Broekzitter, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+  - 알제리 제밀라 유적: [원본](https://commons.wikimedia.org/wiki/File:Roman_Ruins_of_Djemila_in_S%C3%A9tif%2C_Algeria.jpg), Alioueche Mokhtar, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 쿠웨이트 파일라카섬 바닷가: [원본](https://commons.wikimedia.org/wiki/File:Beach_at_Failaka_Island.jpg), ரோஜா, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 이라크 우르의 지구라트: [원본](https://commons.wikimedia.org/wiki/File:Ziggarat_of_Ur_001.jpg), Tla2006, 자유 이용
+  - 오만 니즈와 요새: [원본](https://commons.wikimedia.org/wiki/File:Nizwa_%285%29.jpg), Andries Oudshoorn, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)
+  - 바누아투 야수르 화산: [원본](https://commons.wikimedia.org/wiki/File:Mount_Yasur_eruption_2006%2C_Tanna_Island%2C_Vanuatu%2C_VAN_0516.jpg), Rolf Cosar, [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/)
+  - 아프가니스탄 반데아미르 호수: [원본](https://commons.wikimedia.org/wiki/File:Afghanistan%27s_Grand_Canyon.jpg), USAID, 자유 이용
+  - 타지키스탄 이스칸다르쿨 호수: [원본](https://commons.wikimedia.org/wiki/File:Iskander-kul%2C_Tajikistan.JPG), Rjruiziii, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 키르기스스탄 이식쿨 호숫가의 산: [원본](https://commons.wikimedia.org/wiki/File:Issyk_kul_Lake_mountains.jpg), Jaya govinda, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 투르크메니스탄 다르바자 구덩이: [원본](https://commons.wikimedia.org/wiki/File:Darvasa_gas_crater_panorama.jpg), Tormod Sandtorv, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)
+  - 시리아 크라크 데 슈발리에: [원본](https://commons.wikimedia.org/wiki/File:KRAK_DES_CHEVALIERS_-_GAR_-_6-00.jpg), Gianfranco Gazzetti, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 아르메니아 코르비랍 수도원: [원본](https://commons.wikimedia.org/wiki/File:Monasterio_Khor_Virap%2C_Armenia%2C_2016-10-01%2C_DD_25.jpg), Diego Delso, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 벨라루스 미르성: [원본](https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81_%D0%9C%D0%B8%D1%80%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%B7%D0%B0%D0%BC%D0%BA%D0%B0.JPG), Вадзім Новикаў, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 몰도바 오르헤이 옛터: [원본](https://commons.wikimedia.org/wiki/File:Stanca_deasupra_Rautului_Butuceni.jpg), Alex Prodan md, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 리투아니아 트라카이성: [원본](https://commons.wikimedia.org/wiki/File:Traku_pilis_by_Augustas_Didzgalvis.jpg), BigHead, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 라트비아 룬달레 궁전: [원본](https://commons.wikimedia.org/wiki/File:Rundale_Palace_%286483271573%29.jpg), Arian Zwegers, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+  - 에스토니아 탈린 성벽: [원본](https://commons.wikimedia.org/wiki/File:Tornide_v%C3%A4ljak_2014.jpg), Abrget47j, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 불가리아 릴라 수도원: [원본](https://commons.wikimedia.org/wiki/File:Rila_Monastery%2C_August_2013.jpg), Raggatt2000, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 알바니아 베라트: [원본](https://commons.wikimedia.org/wiki/File:Berat_57.jpg), Arianit, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 룩셈부르크 비안덴성: [원본](https://commons.wikimedia.org/wiki/File:Burg_Vianden%2C_Luxemburg.jpg), Jeff Croisé, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 솔로몬 제도 우주에서 본 방구누섬: [원본](https://commons.wikimedia.org/wiki/File:Vangunu_Island_NASA.jpg), NASA, 자유 이용
+  - 스리랑카 시기리야 바위: [원본](https://commons.wikimedia.org/wiki/File:Sigiriya_%28141688197%29.jpeg), Wrobell, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 아제르바이잔 야나르다그: [원본](https://commons.wikimedia.org/wiki/File:Yanar_Dagh.JPG), Frokor, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 조지아 게르게티 교회: [원본](https://commons.wikimedia.org/wiki/File:Gergeti_Trinity_Church_09.23.jpg), Supanut Arunoprayote, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+  - 브루나이 캄퐁 아예르 수상 마을: [원본](https://commons.wikimedia.org/wiki/File:Kampong_Ayer_Brunei_Darussalam.jpg), 브루나이 관광청, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+  - 슬로베니아 블레드 호수: [원본](https://commons.wikimedia.org/wiki/File:Lake_Bled_from_the_Mountain.jpg), Canadianhockey91, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 슬로바키아 스피시성: [원본](https://commons.wikimedia.org/wiki/File:20180503_Zamek_Spiski_2796_DxO.jpg), Jakub Hałun, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 에리트레아 아스마라 밤거리: [원본](https://commons.wikimedia.org/wiki/File:Freedom_avenue%2C_Asmara%2C_Eritrea_IMG_0986.jpg), EritreanPost, [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
+  - 파라과이 트리니다드 유적: [원본](https://commons.wikimedia.org/wiki/File:Jesuit_Ruins_of_Trinidad_-_Flickr_-_GregTheBusker_%283%29.jpg), Greg Schechter, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+  - 예멘 용혈수: [원본](https://commons.wikimedia.org/wiki/File:Dragonblood_tree_in_Socotra_2.jpg), Alex38, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+  - 키프로스 아프로디테 바위: [원본](https://commons.wikimedia.org/wiki/File:Roca_de_Afrodita%2C_Chipre%2C_2021-12-10%2C_DD_65.jpg), Diego Delso, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 리비아 렙티스 마그나: [원본](https://commons.wikimedia.org/wiki/File:Leptis_Magna_%2829%29_%288288918733%29.jpg), joepyrek, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)
+  - 지부티 아살 호수: [원본](https://commons.wikimedia.org/wiki/File:Lac_Assal_2.JPG), Cjulien21, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 우간다 산악고릴라: [원본](https://commons.wikimedia.org/wiki/File:Gorila_de_monta%C3%B1a_%28Gorilla_beringei_beringei%29%2C_parque_nacional_de_la_Selva_Impenetrable_de_Bwindi%2C_Uganda%2C_2024-02-02%2C_DD_14.jpg), Diego Delso, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 르완다 엄마 고릴라와 아기: [원본](https://commons.wikimedia.org/wiki/File:Mountain_gorilla_%28Gorilla_beringei_beringei%29_female_with_baby.jpg), Charles J. Sharp, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 보스니아 헤르체고비나 스타리 모스트 다리: [원본](https://commons.wikimedia.org/wiki/File:Mostar_Old_Town_Panorama_2007.jpg), Ramirez, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 북마케도니아 오흐리드 호수: [원본](https://commons.wikimedia.org/wiki/File:Church_of_St._John_at_Kaneo_6.jpg), kallerna, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 세르비아 골루바츠 요새: [원본](https://commons.wikimedia.org/wiki/File:Golubac_Fortress_01.jpg), Ynhockey, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 몬테네그로 코토르만: [원본](https://commons.wikimedia.org/wiki/File:Kotor_aerial_1.jpg), kallerna, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 트리니다드 토바고 홍따오기: [원본](https://commons.wikimedia.org/wiki/File:Oceanografic_Scarlet_Ibis_02.jpg), Rafa Esteve, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 남수단 백나일강: [원본](https://commons.wikimedia.org/wiki/File:MAJESTIC_VIEW_OF_WHITE_NILE_%2C_JUBA%2C_SOUTH_SUDAN.jpg), Umar sheriff habibullah, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 대만 르웨탄 호수: [원본](https://commons.wikimedia.org/wiki/File:Sun_Moon_Lake%2C_Nantou%2C_Dec_2024_%284%29.jpg), Ralff Nestor Nacor, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 바티칸 성 베드로 대성당: [원본](https://commons.wikimedia.org/wiki/File:Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg), Alvesgaspar, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 미크로네시아 난마돌: [원본](https://commons.wikimedia.org/wiki/File:Nan_madol.jpg), NOAA, 자유 이용
+  - 마셜 제도 마주로 환초: [원본](https://commons.wikimedia.org/wiki/File:Eneko_Islet_02.JPG), Cliff Hansen, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 통가 하아몽가 돌문: [원본](https://commons.wikimedia.org/wiki/File:Ha%CA%BBamonga.jpg), Tauʻolunga, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 싱가포르 마리나베이: [원본](https://commons.wikimedia.org/wiki/File:Marina_Bay_Singapore-3499.jpg), Bijay Chaurasia, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 세이셸 앙스수스다르장 해변: [원본](https://commons.wikimedia.org/wiki/File:Anse_Source_d%27Argent_2-La_Digue.jpg), Tobias Alt, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 상투메 프린시페 피코캉그란드: [원본](https://commons.wikimedia.org/wiki/File:Pico_C%C3%A3o_Grande.jpg), Philippe Bourachot, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 산마리노 과이타 탑: [원본](https://commons.wikimedia.org/wiki/File:Guaita_Fortress_-_San_Marino_-_2024_02_13_-_GT_02_%28details%29.jpg), Terragio67, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 사모아 랄로마누 해변: [원본](https://commons.wikimedia.org/wiki/File:Beach_fales_at_Lalomanu_beach%2C_Upolu%2C_Samoa_-_August_2016.jpg), Rickard Törnblad, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 세인트빈센트 그레나딘 토바고 케이스: [원본](https://commons.wikimedia.org/wiki/File:Tobagocays2018.jpg), Stefan Schäfer, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 세인트루시아 피통산: [원본](https://commons.wikimedia.org/wiki/File:Soufriere_town_and_the_Pitons%2C_Saint_Lucia.jpg), DavidMPyle, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+  - 세인트키츠 네비스 브림스톤힐 요새: [원본](https://commons.wikimedia.org/wiki/File:BrimstoneHill01.jpg), Ukexpat, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 팔라우 록아일랜드: [원본](https://commons.wikimedia.org/wiki/File:Ngerukewid-2016-aerial-view-Luka-Peternel.jpg), Luka Peternel, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 나우루 아니바레만: [원본](https://commons.wikimedia.org/wiki/File:Living_on_a_Blue_Planet_-_Nauru.jpg), Hadi Zaher, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+  - 모나코 모나코 대공궁: [원본](https://commons.wikimedia.org/wiki/File:%D0%9C%D0%9E%D0%9D%D0%90%D0%9A%D0%9E_-_panoramio_%284%29.jpg), Nikolai Karaneschev, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+  - 모리셔스 르몬산: [원본](https://commons.wikimedia.org/wiki/File:Le_Morne_Peninsula_in_Mauritius_%2853697779236%29.jpg), dronepicr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+  - 몰타 발레타: [원본](https://commons.wikimedia.org/wiki/File:Valletta_from_Sliema_-_panoramio.jpg), Keith Ruffles, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+  - 몰디브 하늘에서 본 산호섬: [원본](https://commons.wikimedia.org/wiki/File:Guriadhoo-2019-aerial-view-Luka-Peternel.jpg), Luka Peternel, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 리히텐슈타인 파두츠성: [원본](https://commons.wikimedia.org/wiki/File:Liechtenstein_asv2022-10_img22_Vaduz_Schloss.jpg), A.Savin, [FAL](https://artlibre.org/licence/lal/en/)
+  - 키리바시 타라와 환초: [원본](https://commons.wikimedia.org/wiki/File:South_Tarawa_from_the_air.jpg), 키리바시 정부, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+  - 그레나다 세인트조지스 요새: [원본](https://commons.wikimedia.org/wiki/File:St_Georges_Grenada_Fort_-_panoramio.jpg), cwi.aida, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 도미니카 연방 트래펄가 폭포: [원본](https://commons.wikimedia.org/wiki/File:Trafalgar_Falls_at_Morne_Trois_Pitons_National_Park.jpg), Nelro, 자유 이용
+  - 코모로 모로니: [원본](https://commons.wikimedia.org/wiki/File:Moroni-Harbour.jpg), Woodlouse, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)
+  - 카보베르데 포구 화산: [원본](https://commons.wikimedia.org/wiki/File:Cape_Verde_Pico_do_Fogo_b.jpg), Cayambe, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 바베이도스 배스시바 해변: [원본](https://commons.wikimedia.org/wiki/File:Bathsheba%2C_Barbados_08.jpg), Postdlf, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 바레인 바레인 요새: [원본](https://commons.wikimedia.org/wiki/File:Bahrain_Fort_March_2015.JPG), Martin Falbisoner, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 앤티가 바부다 넬슨 조선소: [원본](https://commons.wikimedia.org/wiki/File:Nelson%27s_Dockyard.jpg), David Stanley, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+  - 안도라 카셀레스 성당: [원본](https://commons.wikimedia.org/wiki/File:Esgl%C3%A9sia_de_Sant_Joan_de_Caselles_-_10.jpg), fer55., [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)
+  - 투발루 푸나푸티 환초: [원본](https://commons.wikimedia.org/wiki/File:Tuvalu_Funafuti_atoll_beach.jpg), Stefan Lins, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)
 - 그림: Noto Emoji, © Google (OFL 1.1)
 
 제작 KKAKVIBE
