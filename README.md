@@ -9,8 +9,9 @@
 - **우리나라 놀이:** 어디일까, 이름 맞히기, 어디 자랑일까, 무엇이 있을까
 - **지도 읽기:** 동서남북, 택시 길 찾기, 지도 기호
 - **세계:** 194곳의 국기, 자리, 수도, 대륙, 인사말과 대표하는 곳의 사진
+- **나라 문화:** 25개 나라의 음식, 옷, 집, 축제 36가지를 사진으로 보고, 어느 나라 것인지 맞혀요
 - **가 본 곳:** 시·군·구 230곳(기초지자체 227곳과 세종, 제주시, 서귀포시)에 언제 가서 무엇을 했는지 적고 사진도 넣어요. 다녀온 나라도 세계 지도에 똑같이 적을 수 있어요. 여러 번 가면 색이 진해져요.
-- **다시 풀기, 도감, 부모님 기록:** 지역 친구 16명과 배지 228개를 모아요.
+- **다시 풀기, 도감, 부모님 기록:** 지역 친구 16명과 배지 235개를 모아요.
 
 2026년 7월에 바뀐 행정구역(전남광주통합특별시, 인천 제물포구·영종구·서해구·검단구)을 반영했어요.
 
@@ -235,6 +236,44 @@
   - 앤티가 바부다 넬슨 조선소: [원본](https://commons.wikimedia.org/wiki/File:Nelson%27s_Dockyard.jpg), David Stanley, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
   - 안도라 카셀레스 성당: [원본](https://commons.wikimedia.org/wiki/File:Esgl%C3%A9sia_de_Sant_Joan_de_Caselles_-_10.jpg), fer55., [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)
   - 투발루 푸나푸티 환초: [원본](https://commons.wikimedia.org/wiki/File:Tuvalu_Funafuti_atoll_beach.jpg), Stefan Lins, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)
+- 나라 문화 사진: 위키미디어 공용 (크기를 줄이고 잘랐어요. 높은 것은 양옆을 흐리게 채웠어요. 고친 사진도 같은 이용 조건을 따라요)
+  - 김장: [원본](https://commons.wikimedia.org/wiki/File:Gimjang_in_Gaemi_Village%2C_1_December_2012.jpg), USAG- Humphreys, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+  - 오세치: [원본](https://commons.wikimedia.org/wiki/File:Osechi.jpg), Akihito Kurono (Bokensdorf), CC0
+  - 바게트: [원본](https://commons.wikimedia.org/wiki/File:Baguettes_-_stonesoup.jpg), jules / stonesoup, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+  - 나폴리 피자: [원본](https://commons.wikimedia.org/wiki/File:Eq_it-na_pizza-margherita_sep2005_sml.jpg), Valerio Capello at English Wikipedia, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 보르시: [원본](https://commons.wikimedia.org/wiki/File:Borscht_with_bread.jpg), Juerg Vollmer from Zürich, Schweiz, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0)
+  - 똠얌꿍: [원본](https://commons.wikimedia.org/wiki/File:Tom_yam_kung_maenam.jpg), Takeaway, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+  - 세비체: [원본](https://commons.wikimedia.org/wiki/File:Ceviche_del_Per%C3%BA.jpg), Manuel González Olaechea y Franco, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0)
+  - 쿠스쿠스: [원본](https://commons.wikimedia.org/wiki/File:Moroccan_cuscus%2C_from_Casablanca%2C_September_2018.jpg), Lmmima, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+  - 체부젠: [원본](https://commons.wikimedia.org/wiki/File:Thieboudienne.JPG), KVDP, 퍼블릭 도메인
+  - 토르티야: [원본](https://commons.wikimedia.org/wiki/File:Esperanza_cocinando_tortillas.jpg), Natali Medina Ramirez, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+  - 한복: [원본](https://commons.wikimedia.org/wiki/File:Couple_in_Hanbok.jpg), Jordi Sanchez, [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5)
+  - 바틱: [원본](https://commons.wikimedia.org/wiki/File:Batik_Trusmi_Cirebon_%2816%29.jpg), Fpangestuphotographer, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+  - 켄테: [원본](https://commons.wikimedia.org/wiki/File:Weaved_cloths_%28kente%29_in_northern_Ghana_09.jpg), Sir Amugi, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+  - 부나드: [원본](https://commons.wikimedia.org/wiki/File:17._mai_ved_Gj%C3%B8vik_g%C3%A5rd_2016_-_bunadjenter.JPG), Øyvind Holmstad, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+  - 케바야: [원본](https://commons.wikimedia.org/wiki/File:Baju_Kebaya_Encim.jpg), Tumanisme, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+  - 악칼팍: [원본](https://commons.wikimedia.org/wiki/File:Chapeau_Kirghize.jpg), Clément Bucco-Lechat, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+  - 카프탄: [원본](https://commons.wikimedia.org/wiki/File:Morocco_Caftan.jpg), Emeraldeyes987, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+  - 타킬레 뜨개: [원본](https://commons.wikimedia.org/wiki/File:Taquile_Reuni%C3%B3n_de_hombres_en_la_plaza_del_pueblo.jpg), Alfredobi, 퍼블릭 도메인
+  - 토키야 모자: [원본](https://commons.wikimedia.org/wiki/File:Panama_hat.jpg), Hex, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+  - 한옥: [원본](https://commons.wikimedia.org/wiki/File:KOCIS_Hanok_%286387715325%29.jpg), Korea.net / Korean Culture and Information Service, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0)
+  - 게르: [원본](https://commons.wikimedia.org/wiki/File:Mongolian_Ger.jpg), Mark Fischer, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0)
+  - 무디프: [원본](https://commons.wikimedia.org/wiki/File:Iraqi_mudhif_interior.jpg), Hassan Janali, U.S. Army Corps of Engineers, 퍼블릭 도메인
+  - 갓쇼즈쿠리: [원본](https://commons.wikimedia.org/wiki/File:Ogimachi_Village-02.jpg), Bernard Gagnon, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+  - 젠네 흙집: [원본](https://commons.wikimedia.org/wiki/File:Djenn%C3%A9.jpg), Devriese, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0)
+  - 트룰로: [원본](https://commons.wikimedia.org/wiki/File:Trulli_Alberobello01_apr06.jpg), Marcok di it.wiki, [CC BY 2.5](https://creativecommons.org/licenses/by/2.5)
+  - 토루: [원본](https://commons.wikimedia.org/wiki/File:Earth_buildings-Tianluokeng.jpg), Gisling, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+  - 바위 동굴집: [원본](https://commons.wikimedia.org/wiki/File:U%C3%A7hisar%2C_Cappadocia_01.jpg), Bernard Gagnon, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+  - 연등회: [원본](https://commons.wikimedia.org/wiki/File:KOCIS_Korea_YeonDeungHoe_20130511_07_%288733835173%29.jpg), Korea.net / Korean Culture and Information Service (Jeon Han), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0)
+  - 춘제: [원본](https://commons.wikimedia.org/wiki/File:Red_lanterns%2C_Spring_Festival%2C_Ditan_Park_Beijing.JPG), Paul Louis, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 송끄란: [원본](https://commons.wikimedia.org/wiki/File:Songkran_in_Wat_Kungthapao_03.jpg), เทวประภาส มากคล้าย, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0)
+  - 디왈리: [원본](https://commons.wikimedia.org/wiki/File:Diwali_Diyas_2.jpg), Alokjain19883105, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+  - 죽은 자의 날: [원본](https://commons.wikimedia.org/wiki/File:Altar_de_D%C3%ADa_de_Muertos_en_Actopan%2C_Hidalgo%2C_M%C3%A9xico_%282017%29._24.jpg), RubeHM, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+  - 파야스: [원본](https://commons.wikimedia.org/wiki/File:Falla_del_Ayuntamiento_Valencia_2019_%283%29.jpg), Falconaumanni, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+  - 나담: [원본](https://commons.wikimedia.org/wiki/File:Naadam_Ringer.jpg), Fan111, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 프레보: [원본](https://commons.wikimedia.org/wiki/File:Passistas_de_Frevo.jpg), Prefeitura de Olinda, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+  - 꽃 행진: [원본](https://commons.wikimedia.org/wiki/File:Adieu_Vincent_-_Wernhout_-_Bloemencorso_Zundert_2015.jpg), Stichting Bloemencorso Zundert, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)
+- 나라 문화 이야기: 유네스코 인류무형문화유산 목록과 세계유산 목록, 국가유산청이 정한 것을 바탕으로 새로 썼어요
 - 그림: Noto Emoji, © Google (OFL 1.1)
 
 제작 KKAKVIBE

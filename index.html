@@ -640,6 +640,11 @@ html body .st-w{display:flex!important;flex-direction:column!important}html body
 html body .st-g{flex:1!important;grid-template-columns:repeat(9,minmax(0,1fr))!important;grid-auto-rows:minmax(84px,1fr)!important;gap:6px!important}html body .st-g>button{border-width:1.5px!important;border-radius:12px!important;padding:0!important;font-size:13.5px!important;gap:0!important}html body .st-g>button>:is(svg,img,.face,.av,.ava,span:first-child){width:48px!important;height:48px!important}html body .st-g>button>:is(b,span:not(:first-child)){font-size:13.5px!important}html body .st-g>button small{font-size:11px!important}
 html body .st-b{padding-bottom:3px!important}html body .st-b>button:not([hidden]){height:44px!important;font-size:17px!important;border-radius:14px!important;box-shadow:0 3px 0 #0003!important}html body .st-b>button.w{flex-basis:110px!important;font-size:16px!important;border-width:2px!important;box-shadow:none!important}html body .st-w{gap:10px!important}html body .st-l{grid-auto-rows:minmax(74px,auto)!important;gap:6px!important}html body .st-l>button{padding:3px 9px!important;border-width:1.5px!important;border-radius:12px!important}html body .st-l em{font-size:12px!important}html body .st-l b{font-size:14.5px!important}html body .st-l i{font-size:13px!important}html body .st-d{gap:5px!important;padding:8px 10px!important;border-radius:14px!important}html body .st-d>span{font-size:12px!important;padding:2px 9px!important}html body .st-d h3{font-size:16px!important}html body .st-d>div{min-height:0!important;padding:5px!important;font-size:23px!important;border-radius:12px!important}html body .st-d p{font-size:13px!important;line-height:1.4!important}html body .st-o{width:58px!important;height:58px!important;font-size:32px!important}html body .st-j{font-size:12px!important}html body .st-j b{font-size:30px!important}html body .st-d svg{width:46px!important;margin:-5px!important}html body .st-d img{width:42px!important;height:42px!important}}
 :root{--sta:#5F7410;--stl:#EEF3D8;--stb:#FBFAF7}
+/* 나라 문화 */
+.cug{flex:1;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));grid-auto-rows:1fr;gap:calc(10*var(--px))}.cug button{display:flex;flex-direction:column;align-items:center;gap:calc(4*var(--px));background:#fff;border:2.5px solid #D3DDAE;border-radius:calc(18*var(--px));padding:calc(8*var(--px));color:#2B3016;min-width:0}.cug .got{border-color:#3aa66a;background:#EFF8EE}.cug .pho{width:100%;flex:1 1 auto;min-height:calc(90*var(--px));aspect-ratio:auto}.cug .pho img{position:absolute;inset:0}.cug b{font-size:calc(19*var(--px));line-height:1.2;word-break:keep-all}.cug small{display:flex;align-items:center;gap:6px;font-size:max(13px,calc(15*var(--px)));color:#4d5430}.cug small .flg{width:calc(28*var(--px))}.cuc .now{color:#5b6430}.e.c.cuc .wd.sm{font-size:calc(34*var(--px))}
+@media(max-width:699px),(orientation:portrait){.cug{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:calc(170*var(--px));flex:none}}
+@media(orientation:portrait) and (min-width:700px){.cug{grid-template-columns:repeat(3,minmax(0,1fr));flex:1;grid-auto-rows:1fr}}
+@media(orientation:landscape) and (max-height:560px){.cug{grid-auto-rows:minmax(110px,1fr)}.cug .pho{min-height:56px}}
 </style>
 </head>
 <body>
@@ -647,7 +652,7 @@ html body .st-b{padding-bottom:3px!important}html body .st-b>button:not([hidden]
 <div id="toast" role="status" hidden></div>
 <script>
 'use strict';
-const VERSION = 'v26.12.24.15.28';
+const VERSION = 'v26.12.25.10.56';
 // 씨앗이 같으면 같은 차례
 function seeded(seed) {
   let h = 1779033703 ^ String(seed).length;
@@ -1142,6 +1147,42 @@ const SG_ = `산|봉우리를 세모로 나타내요.
 // 한국관광공사 포토코리아(공공누리 제1유형) 사진: '지역 자랑 이름': '촬영자'. 파일은 photo/이름.webp
 // 지역 자랑 사진: 이름: 찍은 사람. 파일은 photo/이름.webp, 없는 곳은 그림이 나와요
 const PHOTOS = {
+  "김장": ["USAG- Humphreys", "CC BY 2.0"],
+  "오세치": ["Akihito Kurono (Bokensdorf)", "CC0"],
+  "바게트": ["jules / stonesoup", "CC BY 2.0"],
+  "나폴리 피자": ["Valerio Capello at English Wikipedia", "CC BY-SA 3.0"],
+  "보르시": ["Juerg Vollmer from Zürich, Schweiz", "CC BY-SA 2.0"],
+  "똠얌꿍": ["Takeaway", "CC BY-SA 3.0"],
+  "세비체": ["Manuel González Olaechea y Franco", "CC BY 3.0"],
+  "쿠스쿠스": ["Lmmima", "CC BY-SA 4.0"],
+  "체부젠": ["KVDP", "\ud37c\ube14\ub9ad \ub3c4\uba54\uc778"],
+  "토르티야": ["Natali Medina Ramirez", "CC BY-SA 4.0"],
+  "한복": ["Jordi Sanchez", "CC BY-SA 2.5"],
+  "바틱": ["Fpangestuphotographer", "CC BY-SA 4.0"],
+  "켄테": ["Sir Amugi", "CC BY-SA 4.0"],
+  "부나드": ["Øyvind Holmstad", "CC BY-SA 4.0"],
+  "케바야": ["Tumanisme", "CC BY-SA 4.0"],
+  "악칼팍": ["Clément Bucco-Lechat", "CC BY-SA 3.0"],
+  "카프탄": ["Emeraldeyes987", "CC BY-SA 4.0"],
+  "타킬레 뜨개": ["Alfredobi", "\ud37c\ube14\ub9ad \ub3c4\uba54\uc778"],
+  "토키야 모자": ["Hex", "CC BY-SA 3.0"],
+  "한옥": ["Korea.net / Korean Culture and Information Service", "CC BY-SA 2.0"],
+  "게르": ["Mark Fischer", "CC BY-SA 2.0"],
+  "무디프": ["Hassan Janali, U.S. Army Corps of Engineers", "\ud37c\ube14\ub9ad \ub3c4\uba54\uc778"],
+  "갓쇼즈쿠리": ["Bernard Gagnon", "CC BY-SA 3.0"],
+  "젠네 흙집": ["Devriese", "CC BY 3.0"],
+  "트룰로": ["Marcok di it.wiki", "CC BY 2.5"],
+  "토루": ["Gisling", "CC BY-SA 3.0"],
+  "바위 동굴집": ["Bernard Gagnon", "CC BY-SA 3.0"],
+  "연등회": ["Korea.net / Korean Culture and Information Service (Jeon Han)", "CC BY-SA 2.0"],
+  "춘제": ["Paul Louis", "CC BY-SA 3.0"],
+  "송끄란": ["เทวประภาส มากคล้าย", "CC BY 3.0"],
+  "디왈리": ["Alokjain19883105", "CC BY-SA 4.0"],
+  "죽은 자의 날": ["RubeHM", "CC BY-SA 4.0"],
+  "파야스": ["Falconaumanni", "CC BY-SA 3.0"],
+  "나담": ["Fan111", "CC BY-SA 3.0"],
+  "프레보": ["Prefeitura de Olinda", "CC BY 2.0"],
+  "꽃 행진": ["Stichting Bloemencorso Zundert", "CC BY 4.0"],
   '창덕궁': '서문교',
   '종묘': '김창수',
   '북한산': '한건우',
@@ -1415,10 +1456,51 @@ const BIG = ['경기', '강원', '충북', '충남', '전북', '전남광주', '
 const STAGES = [null, { ex: '시·도', name: '시·도 이름과 자리', ids: RIDS }, { ex: '자랑', name: '지역 자랑', ids: SIDS }, { ex: '동서남북', name: '지도 읽기', ids: [...TIDS.slice(0, 4), ...DIDS.slice(0, 6), ...GIDS.slice(0, 5), ...TIDS.slice(4, 8), ...DIDS.slice(6), ...GIDS.slice(5), ...TIDS.slice(8)] }, { ex: '세계', name: '세계 나라', ids: CIDS }, { ex: '세계 박사', name: '세계 박사', ids: C2IDS }];
 const NST = STAGES.length - 1;
 const GAMES = st => [null, ['find', 'name'], ['spot', 'here'], ['route', 'dir', 'sign'], ['flag', 'wfind', 'cap', 'cont'], ['flag', 'wfind', 'cap', 'cont']][st];
-const GST = { find: 1, name: 1, spot: 2, here: 2, route: 3, dir: 3, sign: 3, flag: 4, wfind: 4, cap: 4, cont: 4 };
+const GST = { find: 1, name: 1, spot: 2, here: 2, route: 3, dir: 3, sign: 3, flag: 4, wfind: 4, cap: 4, cont: 4, culq: 0 };
 // 세계 박사 나라는 세계 나라 80곳 가운데 반을 익히면 문제에 나와요
 const open2 = () => P.w2 === 'on' || learned(CIDS) >= CIDS.length / 2;
-const poolOf = g => GST[g] === 4 ? [...CIDS, ...(open2() ? C2IDS : [])].filter(c => !NOQ[g]?.includes(c)) : g === 'route' ? TIDS : g === 'dir' ? DIDS : g === 'sign' ? GIDS : GST[g] === 1 && P.lv === 1 ? BIG : STAGES[GST[g]].ids;
+const poolOf = g => g === 'culq' ? KMIX : GST[g] === 4 ? [...CIDS, ...(open2() ? C2IDS : [])].filter(c => !NOQ[g]?.includes(c)) : g === 'route' ? TIDS : g === 'dir' ? DIDS : g === 'sign' ? GIDS : GST[g] === 1 && P.lv === 1 ? BIG : STAGES[GST[g]].ids;
+/* --- 나라 문화: 유네스코 목록에 오른 것부터 골랐어요. 나라|갈래|이름|설명|지금은|출처|비슷한 것이 있어 보기에서 빼는 나라. 순서는 바꿔도 되지만 이름은 기록에 쓰이니 바꾸지 않아요 --- */
+const CU_ = `대한민국|음식|김장|겨울에 먹을 김치를 여럿이 함께 담가서 나눠 먹어요.|요즘은 김치를 사 먹는 집도 많아요.|유네스코 인류무형문화유산 2013|
+일본|음식|오세치|새해에 먹는 음식이에요. 여러 가지를 층층이 쌓는 찬합에 담아요.|요즘은 가게에서 주문해 먹는 집도 많아요.|유네스코 인류무형문화유산 2013 (일본의 전통 음식 문화)|
+프랑스|음식|바게트|밀가루, 물, 소금, 효모로 만드는 길쭉한 빵이에요. 겉은 바삭하고 속은 부드러워요.|요즘도 동네 빵집에서 갓 구운 빵을 사 와요.|유네스코 인류무형문화유산 2022|벨기에,룩셈부르크,베트남
+이탈리아|음식|나폴리 피자|손으로 반죽을 펴서 장작을 때는 화덕에 구워요. 나폴리는 이탈리아의 도시예요.|지금은 온 세계 사람이 피자를 먹어요.|유네스코 인류무형문화유산 2017|
+우크라이나|음식|보르시|비트라는 붉은 채소로 끓인 수프예요. 집마다 맛이 조금씩 달라요.|이웃한 여러 나라에서도 즐겨 먹어요.|유네스코 인류무형문화유산 2022|러시아,폴란드,벨라루스,루마니아,리투아니아,몰도바
+태국|음식|똠얌꿍|새우와 향이 나는 풀을 넣고 끓인 국이에요. 새콤하고 매콤해요.|맑게 끓이기도 하고, 우유를 넣어 부드럽게 끓이기도 해요.|유네스코 인류무형문화유산 2024|라오스,캄보디아,말레이시아
+페루|음식|세비체|날생선을 새콤한 레몬즙에 재워서 먹어요. 바다가 가까워서 생선이 싱싱해요.|남아메리카의 다른 바닷가 나라에서도 먹어요.|유네스코 인류무형문화유산 2023|에콰도르,칠레,콜롬비아,멕시코,파나마,코스타리카
+모로코|음식|쿠스쿠스|밀가루를 좁쌀처럼 작고 동글게 굴려서 쪄 먹어요. 채소와 고기를 얹어요.|알제리, 모리타니, 튀니지에서도 함께 먹는 음식이에요.|유네스코 인류무형문화유산 2020|알제리,모리타니,튀니지,리비아
+세네갈|음식|체부젠|생선과 쌀, 채소를 함께 요리해요. 고기잡이하는 사람들이 살던 섬에서 시작됐어요.|집에서는 큰 그릇에 담아 함께 먹어요.|유네스코 인류무형문화유산 2021|감비아,모리타니,말리,가나,나이지리아,기니비사우,기니
+멕시코|음식|토르티야|옥수수 반죽을 얇고 둥글게 펴서 구워요. 고기와 채소를 싸 먹으면 타코예요.|요즘은 기계로 구워 파는 가게도 많아요.|유네스코 인류무형문화유산 2010 (멕시코 전통 음식)|과테말라,온두라스,엘살바도르,니카라과,벨리즈,코스타리카,미국,스페인
+대한민국|옷|한복|위에는 저고리, 아래에는 치마나 바지를 입어요.|요즘은 설날이나 결혼식 같은 특별한 날에 많이 입어요.|국가유산청 국가무형유산 2022|
+인도네시아|옷|바틱|뜨거운 밀랍으로 천에 무늬를 그리고 물을 들여요. 밀랍이 묻은 자리에는 물이 들지 않아요.|요즘도 일하러 갈 때 바틱 옷을 입어요.|유네스코 인류무형문화유산 2009|말레이시아,싱가포르
+가나|옷|켄테|띠처럼 좁고 긴 천을 짜서 여러 줄을 이어 붙여요. 천마다 이름과 뜻이 있어요.|지금도 식구나 선생님에게 짜는 법을 배워요.|유네스코 인류무형문화유산 2024|토고,코트디부아르
+노르웨이|옷|부나드|고장마다 색과 무늬가 달라요. 손으로 수를 놓고, 식구에게 물려주기도 해요.|나라의 기념일인 5월 17일에 많이 입어요.|유네스코 인류무형문화유산 2024|스웨덴,덴마크,아이슬란드,핀란드
+말레이시아|옷|케바야|앞이 트인 윗옷이에요. 고운 수를 놓고, 긴 치마와 함께 입어요.|브루나이, 인도네시아, 싱가포르, 태국에서도 입어요.|유네스코 인류무형문화유산 2024|브루나이,인도네시아,싱가포르,태국
+키르기스스탄|옷|악칼팍|하얀 양털을 눌러 만든 천으로 지은 높은 모자예요. 눈 덮인 산을 닮았어요.|여든 가지가 넘는 모양이 있어요.|유네스코 인류무형문화유산 2019|카자흐스탄,우즈베키스탄,타지키스탄,투르크메니스탄
+모로코|옷|카프탄|길고 품이 넉넉한 옷이에요. 손으로 수를 놓고 구슬을 달아 꾸며요.|결혼식이나 잔칫날에 입어요.|유네스코 인류무형문화유산 2025|알제리,튀니지,튀르키예,리비아
+페루|옷|타킬레 뜨개|호수에 있는 섬 타킬레에서는 남자도 여자도 천을 짜고 뜨개질을 해요.|지금도 날마다 만들고, 만든 옷을 직접 입어요.|유네스코 인류무형문화유산 2008|볼리비아,에콰도르
+에콰도르|옷|토키야 모자|바닷가에서 자라는 나무의 잎을 가늘게 찢어 손으로 엮어요. 하나를 만드는 데 여덟 달이 걸리기도 해요.|파나마모자라고 많이 부르지만 에콰도르 모자예요.|유네스코 인류무형문화유산 2012|파나마,콜롬비아,페루
+대한민국|집|한옥|나무로 기둥을 세우고 흙벽을 만들어요. 온돌로 방바닥을 데워요.|요즘 아파트도 방바닥을 따뜻하게 해요.|국가유산청 온돌문화|
+몽골|집|게르|나무 뼈대에 양털로 만든 두꺼운 천을 둘러요. 풀어서 다른 곳으로 옮길 수 있어요.|도시에는 아파트에 사는 사람도 많아요.|유네스코 인류무형문화유산 2013|카자흐스탄,키르기스스탄,우즈베키스탄,투르크메니스탄,중국,타지키스탄
+이라크|집|무디프|물가에 자라는 갈대로 지은 커다란 집이에요.|손님을 맞거나 마을 사람들이 모일 때 써요.|유네스코 인류무형문화유산 2023|이란,쿠웨이트
+일본|집|갓쇼즈쿠리|눈이 아주 많이 오는 마을의 집이에요. 지붕이 두 손을 모은 것처럼 가팔라요.|지금도 이 마을에 사람이 살고 있어요.|유네스코 세계유산 1995|
+말리|집|젠네 흙집|햇볕에 말린 흙벽돌로 집을 지어요. 비가 온 뒤에는 흙을 다시 발라서 고쳐요.|뒤에 보이는 큰 건물도 흙으로 지었어요. 모여서 기도하는 모스크예요.|유네스코 세계유산 1988|니제르,부르키나파소,세네갈,모리타니
+이탈리아|집|트룰로|돌을 차곡차곡 쌓아서 고깔 같은 지붕을 만들었어요. 돌 사이에 아무것도 바르지 않아요.|지금도 이 고장에서는 이렇게 돌을 쌓아요.|유네스코 세계유산 1996|
+중국|집|토루|흙으로 지은 아주 큰 집이에요. 둥근 것도 있고 네모난 것도 있어요.|한 집에 여러 식구가 모여 살아요.|유네스코 세계유산 2008|
+튀르키예|집|바위 동굴집|무른 바위를 파서 방을 만들었어요. 카파도키아라는 곳에 있어요.|지금은 손님이 묵는 곳으로 쓰기도 해요.|유네스코 세계유산 1985|
+대한민국|축제|연등회|부처님 오신 날 즈음에 알록달록한 등을 들고 함께 거리를 걸어요.|종교가 달라도 누구나 함께할 수 있어요.|유네스코 인류무형문화유산 2020|
+중국|축제|춘제|음력 새해를 맞는 날이에요. 식구가 모여 밥을 먹고, 붉은 등과 장식을 달아요.|우리나라의 설날처럼 큰 명절이에요.|유네스코 인류무형문화유산 2024|대한민국,베트남,싱가포르,말레이시아,인도네시아,필리핀,브루나이,태국,몽골
+태국|축제|송끄란|4월에 맞는 태국의 새해예요. 서로 물을 뿌리며 좋은 일을 빌어요.|식구를 만나러 고향에 가는 날이기도 해요.|유네스코 인류무형문화유산 2023|라오스,캄보디아,미얀마,중국,스리랑카
+인도|축제|디왈리|집집마다 작은 등불을 켜요. 빛이 어둠을 이긴 것을 기뻐하는 날이에요.|다른 나라에 사는 인도 사람들도 함께 즐겨요.|유네스코 인류무형문화유산 2025|네팔,싱가포르,말레이시아,모리셔스,피지,스리랑카,트리니다드 토바고,파키스탄,방글라데시,수리남,가이아나,남아프리카 공화국,미얀마,부탄
+멕시코|축제|죽은 자의 날|세상을 떠난 식구를 떠올리는 날이에요. 꽃과 촛불, 좋아하던 음식을 상에 차려요.|11월 초에 식구가 모두 모여요.|유네스코 인류무형문화유산 2008|과테말라,에콰도르,페루,볼리비아,콜롬비아,온두라스,엘살바도르,니카라과,필리핀
+스페인|축제|파야스|발렌시아라는 도시에서 커다란 인형 탑을 만들어요. 마지막 날 밤에 불에 태우고 봄을 맞아요.|해마다 3월 19일에 끝나요.|유네스코 인류무형문화유산 2016|
+몽골|축제|나담|7월에 열려요. 말타기, 씨름, 활쏘기를 겨뤄요.|온 나라에서 함께 즐기는 날이에요.|유네스코 인류무형문화유산 2010|카자흐스탄,키르기스스탄,중국
+브라질|축제|프레보|헤시피라는 도시의 카니발에서 추는 빠른 춤이에요. 알록달록한 작은 우산을 들고 뛰어요.|어른도 아이도 함께 춰요.|유네스코 인류무형문화유산 2012|
+네덜란드|축제|꽃 행진|커다란 수레를 꽃으로 가득 꾸며서 거리를 지나가요.|이웃끼리 함께 수레를 만들어서 겨뤄요.|유네스코 인류무형문화유산 2021|벨기에`;
+const KUS = ['음식', '옷', '집', '축제'];
+const KIDS = CU_.split('\n').map(l => { const [c, ku, n, t, now, src, no] = l.split('|'); return add_(n, { c, ku, t, now, src, no: no ? no.split(',') : [], p: { 음식: 'rice', 옷: 'dance', 집: 'house', 축제: 'flower' }[ku] }); });
+// 문제는 음식, 옷, 집, 축제가 번갈아 나와요
+const KMIX = Array.from({ length: KIDS.length }, (_, i) => KUS.map(k => KIDS.filter(x => WD[x].ku === k)[i])).flat().filter(Boolean);
 const CONT = { 아시아: [165, 62, 285, 204], 유럽: [82, 42, 136, 96], 아프리카: [22, 128, 208, 200], 북아메리카: [560, 14, 290, 204], 남아메리카: [730, 190, 165, 215], 오세아니아: [345, 195, 212, 187] };
 // 작은 나라가 모인 곳은 더 크게 보여 줘요
 const ZOOM = [
@@ -1430,23 +1512,24 @@ const zoomOf = id => ZOOM.find(z => z[2].includes(id)), boxOf = id => (zoomOf(id
 const TRIPN = (p = P) => RIDS.filter(r => p.trip[r]).length;
 
 const G_ICON = {
+  cult: 'M4 20h16M6 20v-8M18 20v-8M3 12l9-8 9 8zM10 20v-5h4v5', culq: 'M4 6h16v12H4zM9.500 10.500a2.500 2.500 0 1 1 3.500 2.300c-.7.3-1 .7-1 1.400M12 16.200v.1',
   puz: 'M4 8h4a2.200 2.200 0 1 1 4 0h4v4a2.200 2.200 0 1 1 0 4v4h-4a2.200 2.200 0 1 0-4 0H4v-4a2.200 2.200 0 1 0 0-4z', find: 'M12 21s7-6.500 7-12a7 7 0 0 0-14 0c0 5.500 7 12 7 12zM12 11.500a2.500 2.500 0 1 0 0-5 2.500 2.500 0 0 0 0 5', name: 'M5 6h14M12 6v13M9 19h6', spot: 'M12 3l2.700 5.600 6.100.8-4.500 4.200 1.100 6.100L12 16.700 6.600 19.700l1.100-6.100L3.200 9.400l6.100-.8z', here: 'M4 5h16v14H4zM4 15l5-5 4 4 3-3 4 4',
   route: 'M6 20a2 2 0 1 0 0-4 2 2 0 0 0 0 4M18 8a2 2 0 1 0 0-4 2 2 0 0 0 0 4M8 18h7a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h7', dir: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18M15.500 8.500l-2 5-5 2 2-5z', sign: 'M12 5l8 14H4z',
   flag: 'M6 21V4M6 5h12l-3 4 3 4H6', wfind: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18', cap: 'M4 20h16M6 20V10M10 20V10M14 20V10M18 20V10M3 10l9-6 9 6z', atlas: 'M4 5h7v6H4zM13 5h7v6h-7zM4 13h7v6H4zM13 13h7v6h-7z', cont: 'M4 7l5-3 6 3 5-3v13l-5 3-6-3-5 3zM9 4v13M15 7v13', re: 'M5 12a7 7 0 1 1 2 5M5 19v-4h4', trip: 'M5 8h14v11H5zM9 8V5h6v3M9 8v11M15 8v11', hear: 'M4 9h4l5-4v14l-5-4H4zM16 9q3 3 0 6M18.500 6.500q5.500 5.500 0 11', cam: 'M4 8h4l1.500-2.500h5L16 8h4v11H4zM12 16.500a3.500 3.500 0 1 0 0-7 3.500 3.500 0 0 0 0 7',
 };
 const ico = d => `<svg class="ei" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><path d="${d}"/></svg>`;
 const PLAYI = '<svg class="ei" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M7 4.500v15l12.500-7.500z"/></svg>';
-const GNAME = { trip: '여행 퀴즈', puz: '조각 맞추기', find: '어디일까', name: '이름 맞히기', spot: '어디 자랑일까', here: '무엇이 있을까', route: '길 찾기', dir: '동서남북', sign: '지도 기호', flag: '국기 고르기', wfind: '나라 찾기', cap: '수도 맞히기', cont: '어느 대륙일까', atlas: '나라 모아 보기', re: '다시 풀기' };
-const GDESC = { puz: '지도 퍼즐', find: '이름 보고 찾기', name: '자리 보고 이름', spot: '어느 지역인지', here: '그 지역에 있는 것', route: '택시 타고 가기', dir: '어느 쪽일까', sign: '무슨 뜻일까', flag: '이름 보고 국기', wfind: '지도에서 찾기', cap: '나라의 수도', cont: '어느 대륙', atlas: `${ALLC.length}곳 구경하기` };
+const GNAME = { trip: '여행 퀴즈', puz: '조각 맞추기', find: '어디일까', name: '이름 맞히기', spot: '어디 자랑일까', here: '무엇이 있을까', route: '길 찾기', dir: '동서남북', sign: '지도 기호', flag: '국기 고르기', wfind: '나라 찾기', cap: '수도 맞히기', cont: '어느 대륙일까', atlas: '나라 모아 보기', cult: '나라 문화', culq: '어느 나라 것일까', re: '다시 풀기' };
+const GDESC = { puz: '지도 퍼즐', find: '이름 보고 찾기', name: '자리 보고 이름', spot: '어느 지역인지', here: '그 지역에 있는 것', route: '택시 타고 가기', dir: '어느 쪽일까', sign: '무슨 뜻일까', flag: '이름 보고 국기', wfind: '지도에서 찾기', cap: '나라의 수도', cont: '어느 대륙', atlas: `${ALLC.length}곳 구경하기`, cult: '음식, 옷, 집, 축제', culq: '사진 보고 맞히기' };
 const pic = (p, c = '') => p ? `<img class="pic ${c}" src="img/${p}.webp" alt="" draggable="false">` : '';
 const flagI = (id, c = '') => `<img class="flg ${c}" src="flags/${WD[id].fl}.webp" alt="" draggable="false">`;
 // 사진이 있으면 사진과 촬영자, 없으면 그림
 const phoBy = a => { a = a.map(id => PHOTOS[id]).filter(Boolean); const k = a.filter(p => typeof p === 'string'), w = a.filter(Array.isArray).map(([n, l]) => `${n} (${l}, 위키미디어 공용)`); return a.length ? '사진: ' + esc([...new Set([k.length && '한국관광공사 포토코리아-' + [...new Set(k)].join(', '), ...w])].filter(Boolean).join(' · ')) : ''; };
 const spotArt = (id, big) => PHOTOS[id] ? `<span class="pho${big ? ' big' : ''}"><img src="photo/${id.replace(/ /g, '_')}.webp" alt="${esc(id)}" draggable="false">${big ? `<small>${phoBy([id])}</small>` : ''}</span>` : pic(WD[id].p, big ? 'bigp' : '');
-const thumb = id => { const w = WD[id]; return w.fl ? flagI(id, 'sm') : w.st === 1 ? `<svg class="pic" viewBox="${vb(SD[id].fb, 6)}"><path d="${SD[id].d}" fill="${REGC(id)}"/></svg>` : w.st === 2 ? PHOTOS[id] ? `<img class="pic ph" src="photo/${id.replace(/ /g, '_')}.webp" alt="" draggable="false">` : pic(w.p) : w.sg ? signSVG(w.sg) : `<span class="ic s">${ico(G_ICON[w.step ? 'route' : 'dir'])}</span>`; };
+const thumb = id => { const w = WD[id]; return w.ku ? spotArt(id) : w.fl ? flagI(id, 'sm') : w.st === 1 ? `<svg class="pic" viewBox="${vb(SD[id].fb, 6)}"><path d="${SD[id].d}" fill="${REGC(id)}"/></svg>` : w.st === 2 ? PHOTOS[id] ? `<img class="pic ph" src="photo/${id.replace(/ /g, '_')}.webp" alt="" draggable="false">` : pic(w.p) : w.sg ? signSVG(w.sg) : `<span class="ic s">${ico(G_ICON[w.step ? 'route' : 'dir'])}</span>`; };
 // 한 줄에 다 못 들어가면 문장마다 줄을 바꿔요
 const sent = t => t.split(/(?<=[.!?]) /).map(x => `<span class="sn">${x}</span>`).join(' ');
-const why = id => { const w = WD[id]; return w.st === 1 ? `<b>${w.full}</b><br>${sent(w.t)}` : w.st === 2 ? `<b>${esc(id)}</b> · ${rn(w.rg)}<br>${sent(w.t)}<small class="src">출처: ${w.src}${PHOTOS[id] ? ' · ' + phoBy([id]) : ''}</small>` : w.st === 4 ? `<b>${id}</b> · ${w.co} · 수도 ${w.cap}<br>${sent(w.t)}` : w.sg ? `<b>${w.n}</b> 기호예요. ${w.t}<small class="src">지도마다 모양이 조금 다를 수 있어요</small>` : w.a ? `지도에서는 위가 북쪽, 아래가 남쪽, 오른쪽이 동쪽, 왼쪽이 서쪽이에요.<br><b>${rn(w.a)}</b>${josa(rn(w.a), '은')} ${rn(w.b)}의 <b>${DIRS[w.w]}</b>에 있어요.` : '지도에서는 위가 북쪽, 아래가 남쪽, 오른쪽이 동쪽, 왼쪽이 서쪽이에요. 출발하는 곳부터 한 칸씩 세어 봐요.'; };
+const why = id => { const w = WD[id]; return w.ku ? `<b>${esc(id)}</b> · ${w.c}<br>${sent(w.t)} ${sent(w.now)}<small class="src">출처: ${w.src}</small>` : w.st === 1 ? `<b>${w.full}</b><br>${sent(w.t)}` : w.st === 2 ? `<b>${esc(id)}</b> · ${rn(w.rg)}<br>${sent(w.t)}<small class="src">출처: ${w.src}${PHOTOS[id] ? ' · ' + phoBy([id]) : ''}</small>` : w.st === 4 ? `<b>${id}</b> · ${w.co} · 수도 ${w.cap}<br>${sent(w.t)}` : w.sg ? `<b>${w.n}</b> 기호예요. ${w.t}<small class="src">지도마다 모양이 조금 다를 수 있어요</small>` : w.a ? `지도에서는 위가 북쪽, 아래가 남쪽, 오른쪽이 동쪽, 왼쪽이 서쪽이에요.<br><b>${rn(w.a)}</b>${josa(rn(w.a), '은')} ${rn(w.b)}의 <b>${DIRS[w.w]}</b>에 있어요.` : '지도에서는 위가 북쪽, 아래가 남쪽, 오른쪽이 동쪽, 왼쪽이 서쪽이에요. 출발하는 곳부터 한 칸씩 세어 봐요.'; };
 const SIGNS = {
   산: '<path d="M50 20L84 78H16z" fill="#8A5A2B"/>', 학교: '<path d="M22 82V48h56v34zM50 48V16l22 9-22 9" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round"/>', 병원: '<path d="M39 16h22v23h23v22H61v23H39V61H16V39h23z" fill="#D7263D"/>',
   논: '<path d="M18 74H82M38 74V30M62 74V30" fill="none" stroke="#2E7D4F" stroke-width="8" stroke-linecap="round"/>', 밭: '<path d="M36 26V74M64 26V74" fill="none" stroke="#8A5A2B" stroke-width="9" stroke-linecap="round"/>', 과수원: '<circle cx="50" cy="60" r="25" fill="none" stroke="#C6342B" stroke-width="8"/><path d="M50 35Q50 20 62 16" fill="none" stroke="#C6342B" stroke-width="8" stroke-linecap="round"/>',
@@ -1484,8 +1567,8 @@ function nearPt(svg, e, x, y, px = 24) { if (!svg || !e || e.clientX == null || 
 
 /* --- 말하기 --- */
 const noKo = () => !canSpeak || speechSynthesis.getVoices().length > 0 && !koVoices().length;
-const askOf = q => { const w = WD[q.id]; return { find: `${rn(q.id)}${josa(rn(q.id), '은')} 어디일까요? 지도에서 눌러요`, name: '색칠한 곳은 어디일까요?', spot: `${w.n}${josa(w.n, '은')} 어느 지역에 있을까요?`, here: `${rn(w.rg)}에 있는 것은 무엇일까요?`, route: q.say, dir: `${rn(w.a)}${josa(rn(w.a) || '가', '은')} ${rn(w.b)}의 어느 쪽에 있을까요?`, sign: '이 기호는 무엇을 나타낼까요?', flag: `${w.n} 국기를 골라요`, wfind: `${w.co}에서 ${w.n}${josa(w.n, '을')} 찾아 눌러요`, cap: `${w.n}의 수도는 어디일까요?`, cont: `${w.n}${josa(w.n, '은')} 어느 대륙에 있을까요?` }[q.g]; };
-const plain = id => { const w = WD[id]; return w.st === 1 ? `${w.full}. ${w.t}` : w.st === 4 ? `${id}. 수도는 ${w.cap}. 인사말은 ${w.la}로 ${w.hi}. ${w.t}` : `${w.n}. ${w.t || ''}`; };
+const askOf = q => { const w = WD[q.id]; return { culq: `${w.n}${josa(w.n, '은')} 어느 나라 것일까요?`, find: `${rn(q.id)}${josa(rn(q.id), '은')} 어디일까요? 지도에서 눌러요`, name: '색칠한 곳은 어디일까요?', spot: `${w.n}${josa(w.n, '은')} 어느 지역에 있을까요?`, here: `${rn(w.rg)}에 있는 것은 무엇일까요?`, route: q.say, dir: `${rn(w.a)}${josa(rn(w.a) || '가', '은')} ${rn(w.b)}의 어느 쪽에 있을까요?`, sign: '이 기호는 무엇을 나타낼까요?', flag: `${w.n} 국기를 골라요`, wfind: `${w.co}에서 ${w.n}${josa(w.n, '을')} 찾아 눌러요`, cap: `${w.n}의 수도는 어디일까요?`, cont: `${w.n}${josa(w.n, '은')} 어느 대륙에 있을까요?` }[q.g]; };
+const plain = id => { const w = WD[id]; return w.ku ? `${id}. ${w.c}. ${w.t} ${w.now}` : w.st === 1 ? `${w.full}. ${w.t}` : w.st === 4 ? `${id}. 수도는 ${w.cap}. 인사말은 ${w.la}로 ${w.hi}. ${w.t}` : `${w.n}. ${w.t || ''}`; };
 function sayId(id) { if (!G.sound) { toast('소리가 꺼져 있어요. 부모님 설정에서 켤 수 있어요.'); return; } if (noKo()) { toast('이 기기에 한국어 목소리가 없어요'); return; } speak(plain(id), true); }
 
 /* --- 문제 만들기 --- */
@@ -1525,6 +1608,7 @@ function newQ(g, id) {
   else if (g === 'flag') { q.ans = id; q.opts = four(id, w.s2 ? ALLC : CIDS); }
   else if (g === 'wfind') q.ans = w.no;
   else if (g === 'cap') { q.ans = w.cap; q.opts = four(w.cap, (w.s2 ? ALLC : CIDS).filter(c => !NOQ.cap.includes(c)).map(c => WD[c].cap)); }
+  else if (g === 'culq') { q.ans = w.c; q.opts = four(w.c, KIDS.map(k => WD[k].c).filter(c => !w.no.includes(c))); }
   else if (g === 'cont') { q.ans = w.co; q.opts = Object.keys(CONT); }
   return q;
 }
@@ -1563,6 +1647,7 @@ function gBody(q) {
   if (q.g === 'spot') return `<div class="pan">${q.done ? mapB(korea({ fill: n => n === w.rg ? '#7CC48F' : '#F6F6EC', label: n => n === w.rg })) : `${spotArt(q.id, 1)}<b class="rn2">${esc(q.id)}</b>`}</div>${side(q.done ? '' : ops(rnB, 'tx nm'), `<u>${esc(q.id)}</u>${josa(q.id, '은')} 어느 지역에 있을까요?`)}`;
   if (q.g === 'here') return `${mapB(korea({ fill: n => n === w.rg ? '#F5A65B' : '#F6F6EC', label: n => n === w.rg, sel: [w.rg] }))}${side(q.done ? `<div class="pan one">${spotArt(q.id)}</div>` : ops(o => `${PHOTOS[o] ? spotArt(o) : pic(WD[o].p)}<b>${esc(o)}</b>`, 'pcs') + `<small class="src">${phoBy(q.opts)}</small>`, `<u>${rn(w.rg)}</u>에 있는 것은 무엇일까요?`)}`;
   if (q.g === 'dir') return `${mapB(korea({ fill: n => n === w.a ? '#F5A65B' : n === w.b ? '#9CC4E4' : '#F6F6EC', label: n => n === w.a || n === w.b, sel: [w.a] }))}${side(q.done ? '' : `<div class="cmp4">${q.opts.map((o, i) => `<button data-d="${o}" ${off(o, i)}>${DIRS[o]}</button>`).join('')}<i>${ico(G_ICON.dir)}</i></div>`, `<u>${rn(w.a)}</u>${josa(rn(w.a), '은')} ${rn(w.b)}의 어느 쪽일까요?`)}`;
+  if (q.g === 'culq') return `<div class="pan">${spotArt(q.id, 1)}<b class="rn2">${esc(q.id)}</b><small class="cap">${w.ku}</small></div>${side(q.done ? '' : ops(o => `${flagI(o)}<b>${o}</b>`, 'fl'), `<u>${esc(q.id)}</u>${josa(q.id, '은')} 어느 나라 것일까요?`)}`;
   if (q.g === 'sign') return `<div class="pan"><div class="sgb">${signSVG(w.sg)}</div></div>${side(ops(o => o, 'tx'), '이 기호는 무엇을 나타낼까요?')}`;
   if (q.g === 'route') return `<div class="pan rtp"><div class="town">${range(25, i => { const c = q.cells.find(c => c.at === i), k = q.path.findIndex(([x, y]) => x + y * 5 === i), st = q.from[0] + q.from[1] * 5 === i; return c ? `<button class="${q.out.includes(q.opts.indexOf(i)) ? 'out' : q.done && i === q.ans ? 'ok' : ''}" data-act="g-opt" data-i="${q.opts.indexOf(i)}" ${q.done || q.out.includes(q.opts.indexOf(i)) ? 'disabled' : ''}>${pic(c.p)}<b>${c.n}</b></button>` : `<span class="${st ? 'st' : ''}${glow && k > 0 ? ' way' : ''}">${st ? pic('taxi') : ''}</span>`; }).join('')}</div></div>${side(`<div class="rose"><b>북</b><b>서</b>${ico(G_ICON.dir)}<b>동</b><b>남</b></div>`, `택시가 ${q.txt} 가면 어디일까요?`)}`;
   if (q.g === 'flag') return `${mapB(world({ fill: i => i === w.no ? '#E8586B' : '#D9E4B4', box: boxOf(q.id), dots: [w.no] }))}${side(ops(o => flagI(o) + (q.done && o === q.ans ? `<b>${o}</b>` : ''), 'fl'), `<u>${q.id}</u> 국기를 골라요`)}`;
@@ -1670,7 +1755,7 @@ function vPick() {
   const r = nextTrip(), n = TRIPN(), c = ALLC[Math.floor(seeded(today())() * ALLC.length)], l2 = Math.ceil(CIDS.length / 2) - learned(CIDS);
   const L = homeAt ? mapB(world({ fill: i => { const x = CNO[i]; return x ? lvl(x) > 1 ? '#8CC79A' : i === '410' ? '#E8586B' : WD[x].s2 ? '#F8EBBB' : '#F2D98B' : '#DDDDD3'; }, act: 'ct', box: '28 6 846 396' }), 'wide') : mapB(korea({ fill: n => P.trip[n] ? REGC(n) : '#F6F6EC', act: 'rg' }));
   const today_ = homeAt ? `<button class="tgo" data-act="card" data-id="${c}">${flagI(c)}<span><small>오늘의 나라</small><b>${c}</b></span><em>${PLAYI} 만나기</em></button>` : `<button class="tgo" data-act="rg" data-r="${r}"><svg class="pic" viewBox="${vb(SD[r].fb, 4)}"><path d="${SD[r].d}" fill="${REGC(r)}"/></svg><span><small>${n < 16 ? '오늘의 여행지' : '다시 가 볼까요?'}</small><b>${rnB(r)}</b></span><em>${PLAYI} 출발</em></button>`;
-  return `${header()}<div class="scroll en0"><div class="e hm${homeAt ? ' w' : ''}">${homeSw()}<div class="hl">${L}<small class="cap">${homeAt ? `<span class="wlg">${[['#F2D98B', `먼저 ${CIDS.length}곳`], ['#F8EBBB', `세계 박사 ${C2IDS.length}곳`], ['#8CC79A', '익힌 나라']].map(([c, t]) => `<span><i style="background:${c}"></i>${t}</span>`).join('')}</span>나라를 누르면 이야기가 나와요${open2() ? '' : ` · 세계 박사까지 ${l2}곳`}` : `지역을 누르면 여행을 가요 · 다녀온 곳 ${n} / 16`}</small></div><div class="hr2">${today_}<div class="pl">${(homeAt ? ['flag', 'wfind', 'cap', 'cont', 'atlas', 're'] : ['puz', 'find', 'name', 'spot', 'here', 'dir', 'route', 'sign', 're']).map(gBtn).join('')}</div></div></div></div>${tabs()}`;
+  return `${header()}<div class="scroll en0"><div class="e hm${homeAt ? ' w' : ''}">${homeSw()}<div class="hl">${L}<small class="cap">${homeAt ? `<span class="wlg">${[['#F2D98B', `먼저 ${CIDS.length}곳`], ['#F8EBBB', `세계 박사 ${C2IDS.length}곳`], ['#8CC79A', '익힌 나라']].map(([c, t]) => `<span><i style="background:${c}"></i>${t}</span>`).join('')}</span>나라를 누르면 이야기가 나와요${open2() ? '' : ` · 세계 박사까지 ${l2}곳`}` : `지역을 누르면 여행을 가요 · 다녀온 곳 ${n} / 16`}</small></div><div class="hr2">${today_}<div class="pl">${(homeAt ? ['flag', 'wfind', 'cap', 'cont', 'cult', 'culq', 'atlas', 're'] : ['puz', 'find', 'name', 'spot', 'here', 'dir', 'route', 'sign', 're']).map(gBtn).join('')}</div></div></div></div>${tabs()}`;
 }
 /* --- 지역 여행: 자랑 세 가지를 보고 퀴즈를 풀면 지도에 색이 칠해져요 --- */
 let TR = '서울';
@@ -1688,6 +1773,27 @@ function openCard(id, L = ALLC) {
   const draw = () => {
     const id = L[i], w = WD[id];
     box.innerHTML = `<div class="e c ctc">${spotArt(w.pl, 1)}<small class="cap">${w.pl}</small><div class="ctn">${flagI(id)}<b class="hw wd sm${id.length > 8 ? ' l9' : id.length > 5 ? ' l6' : ''}">${id}</b></div><div class="cinf"><span>수도${big(w.cap)}</span><span>대륙<b>${w.co}</b></span><span>인사말${big(w.hi)}<i>(${w.la})</i></span></div><p class="why">${sent(w.t)}</p>${LIS('듣기', '', 'data-c="hear"')}</div>
+      <div class="bts"><button class="bw" data-c="prev" ${i ? '' : 'disabled'}>‹ 앞</button><button class="bw" data-x>닫기</button><button class="bd" data-c="next" ${i < L.length - 1 ? '' : 'disabled'}>다음 ›</button></div>`;
+  };
+  box.addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b || b.disabled) return;
+    if ('x' in b.dataset) { hush(); o.remove(); return; }
+    const c = b.dataset.c; if (c === 'hear') sayId(L[i]); else if (c) { i += c === 'next' ? 1 : -1; draw(); speak(plain(L[i])); }
+  });
+  draw(); speak(plain(L[i])); P.cnt.card++; checkBadges(); saveP();
+}
+// 나라 문화: 갈래마다 사진 카드를 모아 놓고, 누르면 이야기가 열려요
+let cuAt = '음식';
+const cuList = () => KIDS.filter(k => WD[k].ku === cuAt);
+function vCult() {
+  return `${header()}<div class="scroll en0"><div class="e g">${eTop('지도 놀이', 'tab', '나라 문화', `<b class="exn">익힌 것 ${learned(KIDS)} / ${KIDS.length}</b>`, 'data-v="pick"')}<div class="wtabs cuw" role="group" aria-label="갈래 고르기">${KUS.map(k => `<button class="${k === cuAt ? 'on' : ''}" data-act="ku" data-v="${k}" aria-pressed="${k === cuAt}">${k}</button>`).join('')}</div>
+    <div class="cug">${cuList().map(k => `<button data-act="cu" data-id="${esc(k)}" class="${lvl(k) > 1 ? 'got' : ''}">${spotArt(k)}<b>${esc(k)}</b><small>${flagI(WD[k].c, 'sm')}${WD[k].c}</small></button>`).join('')}</div><button class="next" data-act="play" data-k="culq">${PLAYI} 어느 나라 것일까</button></div></div>${tabs()}`;
+}
+function openCu(id) {
+  const L = cuList(); let i = L.indexOf(id); const o = overlay('', 'ecard'), box = o.firstChild; box.setAttribute('aria-label', '나라 문화 카드');
+  const draw = () => {
+    const id = L[i], w = WD[id];
+    box.innerHTML = `<div class="e c ctc cuc">${spotArt(id, 1)}<div class="ctn">${flagI(w.c)}<b class="hw wd sm l6">${esc(id)}</b></div><small class="cap">${w.c} · ${w.ku}</small><p class="why">${sent(w.t)}</p><p class="why now">${sent(w.now)}</p><small class="src">출처: ${w.src}</small>${LIS('듣기', '', 'data-c="hear"')}</div>
       <div class="bts"><button class="bw" data-c="prev" ${i ? '' : 'disabled'}>‹ 앞</button><button class="bw" data-x>닫기</button><button class="bd" data-c="next" ${i < L.length - 1 ? '' : 'disabled'}>다음 ›</button></div>`;
   };
   box.addEventListener('click', e => {
@@ -1774,12 +1880,13 @@ const GACT = {
   'v-at': d => { visAt = +d.i; VS = null; SFX.tap(); go('words'); },
   vct: (d, el, e) => { const id = ctAt(d, el, e), c = CNO[id]; if (c === '대한민국') { GACT['v-at']({ i: 0 }); return; } if (c) { VS = { sd: WD[c].co, k: VW + '/' + c }; SFX.tap(); go('words'); } else if (OTHER[id]) toast(`${OTHER[id]}${josa(OTHER[id], '이에요')}`); },
   home: d => { homeAt = +d.i; SFX.tap(); go('pick'); },
-  play: d => { if (d.off) { toast('틀린 문제가 없어요. 놀이를 하다 틀리면 여기에 모여요!'); return; } if (d.k === 'puz') pzMenu(); else if (d.k === 'atlas') go('atlas'); else startRound(0, d.k); },
+  play: d => { if (d.off) { toast('틀린 문제가 없어요. 놀이를 하다 틀리면 여기에 모여요!'); return; } if (d.k === 'puz') pzMenu(); else if (d.k === 'atlas' || d.k === 'cult') go(d.k); else startRound(0, d.k); },
   rg: d => { TR = d.r; SFX.tap(); go('trip'); speak(`${WD[TR].full}. ${WD[TR].t}`); },
   ct: (d, el, e) => {
     const id = ctAt(d, el, e); if (CNO[id]) openCard(CNO[id]); else if (OTHER[id]) toast(`${OTHER[id]}${josa(OTHER[id], '이에요')}`);
   },
   at: d => { atAt = d.v; SFX.tap(); render(); },
+  ku: d => { cuAt = d.v; SFX.tap(); render(); }, cu: d => openCu(d.id),
   card: d => openCard(d.id, view === 'atlas' ? atList() : ALLC), fact: d => { sayId(d.id); P.cnt.card++; saveP(); },
   'trip-go': () => startRound(2, 'trip', TR),
   'g-out': () => { const r = GR; go(backView(r)); },
@@ -1828,6 +1935,7 @@ const BADGES = [...badgeSet('all', '', [
     ...[3, 7, 14, 21, 30].map(n => ['days' + n, `${n}일 연속`, n + '일', `${n}일 연속으로 놀기`, P => dayStreak(P), n]),
     ...[10, 30, 50, 100, 200].map(n => ['play' + n, `${n}일 놀기`, n + '일', `문제를 푼 날이 모두 ${n}일 되기`, P => P.cnt.days, n])]],
   ['놀이', '#2FB5A3', ['find', 'name', 'spot', 'here', 'dir', 'route', 'sign', 'flag', 'wfind', 'cap', 'cont'].flatMap(k => [3, 10, 30].map(n => ['g' + k + n, `${GNAME[k]} ${n}번`, n + '판', `${GNAME[k]} ${n}판 끝내기`, kn(k), n]))],
+  ['나라 문화', '#8A5CC2', [...[3, 10, 30].map(n => ['gculq' + n, `어느 나라 것일까 ${n}번`, n + '판', `어느 나라 것일까 ${n}판 끝내기`, kn('culq'), n]), ...KUS.map((k, i) => ['cu' + i, `${k} 박사`, k, `나라 문화에서 ${k}${josa(k, '을')} 모두 익히기 (두 번 맞히기)`, P => learned(KIDS.filter(x => WD[x].ku === k), P), KIDS.filter(x => WD[x].ku === k).length])]],
   ['다시 풀기', '#F08A5D', [
     ...[1, 10, 30, 100].map(n => ['re' + n, n === 1 ? '다시 맞히기' : `다시 맞히기 ${n}개`, n + '개', `다시 풀기에서 ${n}개 맞히기`, P => P.cnt.re, n]),
     ['clean', '모두 비우기', '모두', '다시 풀기에서 5개 넘게 맞히고 남은 문제를 모두 비우기', P => P.cnt.clean, 1]]],
@@ -1962,7 +2070,7 @@ function render() {
   else if (!cur()) { R.current = R.profiles[0].id; saveR(); P = loadP(R.current); }
   if (view !== 'game') GR = null; // 다른 화면으로 가면 하던 판은 끝나요
   else if (!GR) view = 'pick';
-  const V = { who: vWho, pedit: vEdit, pick: vPick, trip: vTrip, game: vGame, words: vVisit, atlas: vAtlas, stamps: vStamps, badges: vBadges, parent: vParent, reward: vReward }[view] || vPick;
+  const V = { who: vWho, pedit: vEdit, pick: vPick, trip: vTrip, game: vGame, words: vVisit, atlas: vAtlas, cult: vCult, stamps: vStamps, badges: vBadges, parent: vParent, reward: vReward }[view] || vPick;
   const key = view + ptab + bookTab + homeAt + visAt + (VS?.sd || '') + (VS?.k || ''), old = app.querySelector('.scroll'), y = old && render.key === key ? old.scrollTop : 0; render.key = key; // 같은 화면을 다시 그리면 보던 자리 그대로
   app.className = 'v-' + view; document.body.classList.toggle('less', !!G.lessMotion);
   app.innerHTML = V(); if (view === 'words') fillPhotos();
@@ -2098,7 +2206,7 @@ function growTitle() {
 }
 function fitHeader() { growTitle(); }
 function tabs() {
-  const now = view === 'badges' ? 'stamps' : ['trip', 'game', 'reward', 'atlas'].includes(view) ? 'pick' : view;
+  const now = view === 'badges' ? 'stamps' : ['trip', 'game', 'reward', 'atlas', 'cult'].includes(view) ? 'pick' : view;
   const dot = { stamps: P.album.unread.length > 0 };
   return `<nav class="stab" aria-label="메뉴">${[['pick', '지도 놀이'], ['words', '가 본 곳'], ['stamps', '도감'], ['parent', '부모님'], ['off', '끄기']].map(([k, n]) =>
     `<button class="${k === 'off' ? 'off' : now === k ? 'on' : ''}" data-act="${k === 'off' ? 'off-ask' : 'tab'}" data-v="${k}" ${now === k ? 'aria-current="page"' : ''}><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="${NAV_ART[k]}"/></svg>${n}${dot[k] && now !== k ? '<i class="dot"></i>' : ''}</button>`).join('')}</nav>`;
@@ -2263,7 +2371,7 @@ function vSettings() {
       + row('기록 옮기기', '모든 사람의 기록과 가 본 곳 사진을 파일 하나로 저장해요. 기기를 바꾸기 전에 내보내 두세요', '<button class="pbtn w" data-act="bk-save">내보내기</button><button class="pbtn w" data-act="bk-load">불러오기</button><input type="file" id="bkfile" accept=".json,application/json" hidden>')
       + row('이전 기록으로 되돌리기', `${undoDate() ? undoDate() + ' · ' : ''}불러오기 직전 기록을 한 번 보관해요`, undoDate() ? '<button class="pbtn w" data-act="bk-undo">되돌리기</button>' : '<small>아직 보관된 기록이 없어요</small>')
       + row(`${esc(p.name)}의 기록 지우기`, '이 앱의 기록만 지워요. 되돌릴 수 없어요', '<button class="pbtn nzd" data-act="reset-all">기록 지우기</button>')],
-    ['앱 정보', row('버전', '', `<b>${credit()}</b>`) + row('화면 크기', '', `<b>${innerWidth} × ${innerHeight}</b>`) + row('기록이 있는 곳', '이 기기 안에만 저장돼요', '') + row('출처', '시·도와 시·군·구 경계: 통계청 통계지리정보서비스 행정구역 경계(2018), 공공누리 제1유형. 2026년 7월 행정구역에 맞게 고쳤어요 · 세계 지도: Natural Earth · 국기: flag-icons (MIT) · 지역 소개: 국가유산청, 국립공원공단, 국립농산물품질관리원, 산림청, 행정안전부 발표를 바탕으로 새로 썼어요 · 지역과 나라 사진: 한국관광공사 포토코리아(공공누리 제1유형)와 위키미디어 공용. 찍은 사람과 이용 조건은 사진마다 적었고, 원본 주소는 github.com/kkakvibe/map 의 README에 있어요. 모두 크기를 줄이고 잘랐어요 · 그림: Noto Emoji (OFL) · 목소리: 이 기기의 한국어 음성', '', 1)],
+    ['앱 정보', row('버전', '', `<b>${credit()}</b>`) + row('화면 크기', '', `<b>${innerWidth} × ${innerHeight}</b>`) + row('기록이 있는 곳', '이 기기 안에만 저장돼요', '') + row('출처', '시·도와 시·군·구 경계: 통계청 통계지리정보서비스 행정구역 경계(2018), 공공누리 제1유형. 2026년 7월 행정구역에 맞게 고쳤어요 · 세계 지도: Natural Earth · 국기: flag-icons (MIT) · 지역 소개: 국가유산청, 국립공원공단, 국립농산물품질관리원, 산림청, 행정안전부 발표를 바탕으로 새로 썼어요 · 나라 문화: 유네스코 인류무형문화유산과 세계유산 목록을 바탕으로 새로 썼어요 · 지역과 나라 사진: 한국관광공사 포토코리아(공공누리 제1유형)와 위키미디어 공용. 찍은 사람과 이용 조건은 사진마다 적었고, 원본 주소는 github.com/kkakvibe/map 의 README에 있어요. 모두 크기를 줄이고 잘랐어요 · 그림: Noto Emoji (OFL) · 목소리: 이 기기의 한국어 음성', '', 1)],
   ];
   return `<div class="prefs"><aside>${G_.map(([n], i) => `<button class="${pgroup === i ? 'on' : ''}" data-act="pgroup" data-i="${i}" aria-pressed="${pgroup === i}"><small>0${i + 1}</small>${n}</button>`).join('')}</aside><div class="pcol">${G_.map(([n, h], i) => `<section class="pbox${pgroup === i ? ' cho' : ''}" data-g="${i}"><h3>${n}</h3>${h}</section>`).join('')}</div></div>`;
 }
@@ -2349,7 +2457,7 @@ function vReport() {
     <div class="kpi"><div><b>${n}개</b>푼 문제</div><div><b>${n ? Math.round(100 * solo / n) + '%' : '-'}</b>한 번에 맞힘</div><div><b>${time}</b>놀이 시간</div></div><div class="rp">
     <div class="card" style="padding:12px"><b>날짜별 푼 문제</b>
       <div style="display:flex;align-items:flex-end;gap:4px;height:120px;margin-top:8px" role="img" aria-label="날짜별 푼 문제 ${lg.map(x => x.w + ' ' + x.n).join(', ')}">${lg.map(x => `<div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px"><span class="muted" style="font-size:11px">${x.n}</span><div style="width:22px;height:${Math.max(3, Math.round(x.n / mx * 80))}px;background:${x === lg[6] ? 'var(--acc)' : x.n ? 'var(--accl)' : 'var(--lock)'};border-radius:6px 6px 2px 2px"></div><b style="font-size:12px">${x.w}</b></div>`).join('')}</div></div>
-    ${box('지금까지 익힌 것', range(NST, i => i + 1).map(s => rate(STAGES[s].name, STAGES[s].ids.length, learned(STAGES[s].ids))).join(''))}
+    ${box('지금까지 익힌 것', range(NST, i => i + 1).map(s => rate(STAGES[s].name, STAGES[s].ids.length, learned(STAGES[s].ids))).join('') + rate('나라 문화', KIDS.length, learned(KIDS)))}
     ${box('지도', `<div class="stk"><button data-act="tab" data-v="pick"><b>${TRIPN()} / 16곳</b><small>여행 퀴즈를 푼 시·도</small></button><button data-act="tab" data-v="words"><b>${visAll().length} / 230곳 · ${visW()}나라</b><small>가 본 시·군·구</small></button></div>`)}
     ${box('놀이별 한 번에 맞힌 비율', Object.entries(gs).map(([k, v]) => rate(GNAME[k], ...v)).join('') || none('아직 푼 문제가 없어요'))}
     ${box('자주 틀리는 것', stuck.length ? `<div class="stk">${stuck.map(x => `<button data-act="r-hear" data-id="${esc(x.id)}"><b>${esc(WD[x.id].n)}</b><small>${GNAME[x.g]} · ${x.n}번</small></button>`).join('')}</div><span class="muted" style="font-size:13px">다시 풀기에서 맞히면 빠져요</span>` : none('지금은 없어요'))}
