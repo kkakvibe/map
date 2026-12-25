@@ -13,8 +13,9 @@
 - **다시 만나기:** 익힌 것을 1일, 3일, 7일 뒤에 다시 물어요
 - **세계:** 194곳의 국기, 자리, 수도, 대륙, 인사말과 대표하는 곳의 사진
 - **나라 문화:** 25개 나라의 음식, 옷, 집, 축제 36가지를 사진으로 보고, 어느 나라 것인지 맞혀요
+- **넓은 세계:** 다섯 바다와 여섯 대륙, 모양 보고 나라 맞히기, 맞닿은 이웃 나라 찾기, 이웃을 이어 가는 국경 넘기
 - **가 본 곳:** 시·군·구 230곳(기초지자체 227곳과 세종, 제주시, 서귀포시)에 언제 가서 무엇을 했는지 적고 사진도 넣어요. 다녀온 나라도 세계 지도에 똑같이 적을 수 있어요. 여러 번 가면 색이 진해져요.
-- **다시 풀기, 도감, 부모님 기록:** 지역 친구 16명과 배지 292개를 모아요.
+- **다시 풀기, 도감, 부모님 기록:** 지역 친구 16명과 배지 337개를 모아요.
 
 2026년 7월에 바뀐 행정구역(전남광주통합특별시, 인천 제물포구·영종구·서해구·검단구)을 반영했어요.
 
@@ -29,7 +30,9 @@
 ## 출처
 
 - 시·도와 시·군·구 경계: 통계청 통계지리정보서비스(SGIS) 행정구역 경계 2018, 공공누리 제1유형. 2026년 7월 행정구역에 맞게 고치고 줄였어요. 변환 자료: southkorea-maps
-- 세계 지도: Natural Earth (퍼블릭 도메인), world-atlas (ISC)
+- 세계 지도와 나라 모양: Natural Earth (퍼블릭 도메인), world-atlas (ISC)
+- 이웃 나라와 나라 넓이: [world-countries](https://github.com/mledoze/countries) (ODbL 1.0). 이웃은 Natural Earth 경계와 견줘 보고, 두 자료가 다른 나라는 문제에서 뺐어요
+- 큰 바다: 유네스코 해양 자료를 보고 새로 썼어요. 바다 사이의 금은 어림이에요
 - 나라의 수도와 언어 확인: mledoze/countries (ODbL). 적도 기니의 수도는 2026년 1월에 바뀐 곳으로 적었어요
 - 국기: flag-icons (MIT)
 - 지역 소개: 국가유산청, 국립공원공단, 국립농산물품질관리원, 산림청, 행정안전부가 정하거나 발표한 것을 바탕으로 새로 썼어요
@@ -242,7 +245,7 @@
   - 세인트루시아 피통산: [원본](https://commons.wikimedia.org/wiki/File:Soufriere_town_and_the_Pitons%2C_Saint_Lucia.jpg), DavidMPyle, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
   - 세인트키츠 네비스 브림스톤힐 요새: [원본](https://commons.wikimedia.org/wiki/File:BrimstoneHill01.jpg), Ukexpat, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
   - 팔라우 록아일랜드: [원본](https://commons.wikimedia.org/wiki/File:Ngerukewid-2016-aerial-view-Luka-Peternel.jpg), Luka Peternel, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
-  - 나우루 아니바레만: [원본](https://commons.wikimedia.org/wiki/File:Living_on_a_Blue_Planet_-_Nauru.jpg), Hadi Zaher, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+  - 나오에로 아니바레만: [원본](https://commons.wikimedia.org/wiki/File:Living_on_a_Blue_Planet_-_Nauru.jpg), Hadi Zaher, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
   - 모나코 모나코 대공궁: [원본](https://commons.wikimedia.org/wiki/File:%D0%9C%D0%9E%D0%9D%D0%90%D0%9A%D0%9E_-_panoramio_%284%29.jpg), Nikolai Karaneschev, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
   - 모리셔스 르몬산: [원본](https://commons.wikimedia.org/wiki/File:Le_Morne_Peninsula_in_Mauritius_%2853697779236%29.jpg), dronepicr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
   - 몰타 발레타: [원본](https://commons.wikimedia.org/wiki/File:Valletta_from_Sliema_-_panoramio.jpg), Keith Ruffles, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
