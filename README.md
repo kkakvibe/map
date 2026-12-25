@@ -1,17 +1,20 @@
 # 지도랑 놀자!
 
-우리나라와 세계 지도를 여행하며 맞추고, 가 본 곳을 색칠하는 지도 놀이예요. 예비 초등학생과 1·2학년을 위해 만들었어요. '놀자' 시리즈(음악·한자·퍼즐·계산·장기·영어·한글·지도) 가운데 하나예요.
+우리나라와 세계 지도를 여행하며 맞추고, 가 본 곳을 색칠하는 지도 놀이예요. 예비 초등학생과 1·2학년을 위해 만들었어요. '놀자' 시리즈(음악·한자·퍼즐·계산·장기·영어·한글·지도·과학) 가운데 하나예요.
 
 ## 할 수 있는 것
 
 - **지역 여행:** 시·도 16곳마다 자랑 세 가지를 보고 퀴즈를 풀어요. 다 풀면 지도에 색이 칠해져요.
 - **조각 맞추기:** 진짜 지역 모양 조각을 끌어서 제자리에 놓아요. 큰 지역 9조각, 시·도 16조각, 시·군·구 조각이 있어요.
 - **우리나라 놀이:** 어디일까, 이름 맞히기, 어디 자랑일까, 무엇이 있을까
-- **지도 읽기:** 동서남북, 택시 길 찾기, 지도 기호
+- **우리 땅:** 산맥과 평야, 세 바다와 섬, 배를 끌고 강 따라가기, 산과 강과 바다 찾기
+- **지도 읽기:** 물을 올려 등고선을 만드는 땅의 높낮이, 자로 재는 거리, 동서남북, 택시 길 찾기, 지도 기호
+- **시·군·구 찾기:** 지도에서 찾고, 가 본 곳이면 바로 적어요
+- **다시 만나기:** 익힌 것을 1일, 3일, 7일 뒤에 다시 물어요
 - **세계:** 194곳의 국기, 자리, 수도, 대륙, 인사말과 대표하는 곳의 사진
 - **나라 문화:** 25개 나라의 음식, 옷, 집, 축제 36가지를 사진으로 보고, 어느 나라 것인지 맞혀요
 - **가 본 곳:** 시·군·구 230곳(기초지자체 227곳과 세종, 제주시, 서귀포시)에 언제 가서 무엇을 했는지 적고 사진도 넣어요. 다녀온 나라도 세계 지도에 똑같이 적을 수 있어요. 여러 번 가면 색이 진해져요.
-- **다시 풀기, 도감, 부모님 기록:** 지역 친구 16명과 배지 235개를 모아요.
+- **다시 풀기, 도감, 부모님 기록:** 지역 친구 16명과 배지 292개를 모아요.
 
 2026년 7월에 바뀐 행정구역(전남광주통합특별시, 인천 제물포구·영종구·서해구·검단구)을 반영했어요.
 
@@ -41,6 +44,25 @@
   - 독도: [원본](https://commons.wikimedia.org/wiki/File:KOCIS_Dokdo_Islands_%284925397371%29.jpg), Korea.net, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)
   - 목도 상록수림: [원본](https://commons.wikimedia.org/wiki/File:울주_목도_상록수림_%281%29.jpg), 국가유산청, 공공누리 제1유형
   - 대저토마토: [원본](https://commons.wikimedia.org/wiki/File:Seoul_Farmers_Market_08.jpg), Korea.net, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)
+- 우리 땅: 산맥, 강, 평야, 바다, 섬 설명은 한국민족문화대백과사전(한국학중앙연구원), 국토교통부 어린이 누리집, 국립해양조사원, 한국섬진흥원 자료를 보고 새로 썼어요. 강줄기는 [오픈스트리트맵](https://www.openstreetmap.org/copyright) (© OpenStreetMap contributors, ODbL)을 줄인 것이고, 산맥과 평야의 자리는 설명을 보고 어림한 것이에요
+- 우리 땅 사진: 위키미디어 공용 (크기를 줄이고 잘랐어요)
+  - 한강: [원본](https://commons.wikimedia.org/wiki/File:Han_River_aerial_view.jpg), Brit in Seoul, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 낙동강: [원본](https://commons.wikimedia.org/wiki/File:Nakdong_River_Andong.JPG), Hyolee2, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 금강: [원본](https://commons.wikimedia.org/wiki/File:Geum_River_in_Gongju_01.jpg), Bernard Gagnon, CC0
+  - 영산강: [원본](https://commons.wikimedia.org/wiki/File:Yeongsan_River_in_Gwangju.JPG), Saigen Jiro, CC0
+  - 섬진강: [원본](https://commons.wikimedia.org/wiki/File:Seomjingang_MS3672.JPG), Marco Schmidt, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 지리산: [원본](https://commons.wikimedia.org/wiki/File:Korea-Mountain-Jirisan-07.jpg), eimoberg, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+  - 태백산맥(미시령): [원본](https://commons.wikimedia.org/wiki/File:20150629_At_the_Top_of_Misiryeong_Ridge.jpg), Misiryeong, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 소백산맥(소백산): [원본](https://commons.wikimedia.org/wiki/File:Sobaeksan.jpg), Seonghyeon5836, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 울릉도: [원본](https://commons.wikimedia.org/wiki/File:Ulleungdo_View.jpg), eekim, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+  - 거제도(해금강): [원본](https://commons.wikimedia.org/wiki/File:KOCIS_Korea_Haegeumgang_05_%2810011598385%29.jpg), Korea.net, Jeon Han, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)
+  - 남해(해금강): [원본](https://commons.wikimedia.org/wiki/File:KOCIS_Korea_Haegeumgang_09_%2810011623386%29.jpg), Korea.net, Jeon Han, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)
+  - 진도(진도대교): [원본](https://commons.wikimedia.org/wiki/File:Jindo_Bridge.jpg), Doo ho Kim, 퍼블릭 도메인
+  - 강화도: [원본](https://commons.wikimedia.org/wiki/File:Paddy_in_Ganghwa_Island_1.jpg), Nt, CC0
+  - 제주도(성산일출봉): [원본](https://commons.wikimedia.org/wiki/File:Seongsan_Ilchulbong_from_the_air.jpg), Korea.net, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)
+  - 동해(정동진): [원본](https://commons.wikimedia.org/wiki/File:Jeongdongjin_%282006%29.jpg), Masterhatch, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 황해(위성 사진): [원본](https://commons.wikimedia.org/wiki/File:Sediment_off_South_Korea_%28MODIS%29.jpg), NASA MODIS, 퍼블릭 도메인
+  - 완도: [원본](https://commons.wikimedia.org/wiki/File:%E8%8E%9E%E5%B2%9B%E5%89%8D%E6%99%AF.jpg), 정동완, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 - 나라 사진: 위키미디어 공용 (크기를 줄이고 잘랐어요. 자유의 여신상, 에펠탑처럼 높은 것은 양옆을 흐리게 채웠어요. 고친 사진도 같은 이용 조건을 따라요)
   - 대한민국 경복궁 광화문: [원본](https://commons.wikimedia.org/wiki/File:%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg), 서울관광 아카이브, 공공누리 제1유형
   - 일본 후지산: [원본](https://commons.wikimedia.org/wiki/File:View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg), Suicasmo, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
@@ -246,12 +268,12 @@
   - 세비체: [원본](https://commons.wikimedia.org/wiki/File:Ceviche_del_Per%C3%BA.jpg), Manuel González Olaechea y Franco, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0)
   - 쿠스쿠스: [원본](https://commons.wikimedia.org/wiki/File:Moroccan_cuscus%2C_from_Casablanca%2C_September_2018.jpg), Lmmima, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
   - 체부젠: [원본](https://commons.wikimedia.org/wiki/File:Thieboudienne.JPG), KVDP, 퍼블릭 도메인
-  - 토르티야: [원본](https://commons.wikimedia.org/wiki/File:Esperanza_cocinando_tortillas.jpg), Natali Medina Ramirez, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+  - 토르티야: [원본](https://commons.wikimedia.org/wiki/File:Tortillas_en_comal.jpg), Artemisa Martínez, CC0
   - 한복: [원본](https://commons.wikimedia.org/wiki/File:Couple_in_Hanbok.jpg), Jordi Sanchez, [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5)
   - 바틱: [원본](https://commons.wikimedia.org/wiki/File:Batik_Trusmi_Cirebon_%2816%29.jpg), Fpangestuphotographer, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
   - 켄테: [원본](https://commons.wikimedia.org/wiki/File:Weaved_cloths_%28kente%29_in_northern_Ghana_09.jpg), Sir Amugi, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
   - 부나드: [원본](https://commons.wikimedia.org/wiki/File:17._mai_ved_Gj%C3%B8vik_g%C3%A5rd_2016_-_bunadjenter.JPG), Øyvind Holmstad, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
-  - 케바야: [원본](https://commons.wikimedia.org/wiki/File:Baju_Kebaya_Encim.jpg), Tumanisme, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+  - 케바야: [원본](https://commons.wikimedia.org/wiki/File:Blue_Kebaya.jpg), anuarsalleh, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)
   - 악칼팍: [원본](https://commons.wikimedia.org/wiki/File:Chapeau_Kirghize.jpg), Clément Bucco-Lechat, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
   - 카프탄: [원본](https://commons.wikimedia.org/wiki/File:Morocco_Caftan.jpg), Emeraldeyes987, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
   - 타킬레 뜨개: [원본](https://commons.wikimedia.org/wiki/File:Taquile_Reuni%C3%B3n_de_hombres_en_la_plaza_del_pueblo.jpg), Alfredobi, 퍼블릭 도메인
@@ -270,7 +292,7 @@
   - 디왈리: [원본](https://commons.wikimedia.org/wiki/File:Diwali_Diyas_2.jpg), Alokjain19883105, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
   - 죽은 자의 날: [원본](https://commons.wikimedia.org/wiki/File:Altar_de_D%C3%ADa_de_Muertos_en_Actopan%2C_Hidalgo%2C_M%C3%A9xico_%282017%29._24.jpg), RubeHM, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
   - 파야스: [원본](https://commons.wikimedia.org/wiki/File:Falla_del_Ayuntamiento_Valencia_2019_%283%29.jpg), Falconaumanni, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
-  - 나담: [원본](https://commons.wikimedia.org/wiki/File:Naadam_Ringer.jpg), Fan111, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 나담: [원본](https://commons.wikimedia.org/wiki/File:Young_Naadam_Horse_Racers_in_Mongolia_-_2010.jpg), FischerFotos, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
   - 프레보: [원본](https://commons.wikimedia.org/wiki/File:Passistas_de_Frevo.jpg), Prefeitura de Olinda, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
   - 꽃 행진: [원본](https://commons.wikimedia.org/wiki/File:Adieu_Vincent_-_Wernhout_-_Bloemencorso_Zundert_2015.jpg), Stichting Bloemencorso Zundert, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)
 - 나라 문화 이야기: 유네스코 인류무형문화유산 목록과 세계유산 목록, 국가유산청이 정한 것을 바탕으로 새로 썼어요
