@@ -299,6 +299,7 @@
   - 프레보: [원본](https://commons.wikimedia.org/wiki/File:Passistas_de_Frevo.jpg), Prefeitura de Olinda, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
   - 꽃 행진: [원본](https://commons.wikimedia.org/wiki/File:Adieu_Vincent_-_Wernhout_-_Bloemencorso_Zundert_2015.jpg), Stichting Bloemencorso Zundert, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)
 - 나라 문화 이야기: 유네스코 인류무형문화유산 목록과 세계유산 목록, 국가유산청이 정한 것을 바탕으로 새로 썼어요
-- 그림: Noto Emoji, © Google (OFL 1.1)
+- 그림: Noto Emoji, © Google (Apache 2.0)
+- 사용 조건 글은 `licenses/`에 있고, 앱에서는 **부모님 → 설정 → 앱 정보 → 출처와 사용 조건**에서 볼 수 있어요. 강줄기와 이웃 나라 자료를 줄이거나 뽑아 만든 것도 ODbL로 나눠요
 
 제작 KKAKVIBE
