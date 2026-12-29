@@ -179,6 +179,13 @@ body{background-image:none}
 .sgx{display:flex;gap:calc(6*var(--px));flex-wrap:wrap}.sgx button{min-height:calc(44*var(--px));min-width:calc(44*var(--px));padding:0 calc(14*var(--u));border-radius:calc(12*var(--u));border:calc(2*var(--px)) solid var(--line);background:#fff;font-weight:800;font-size:calc(16*var(--u))}.sgx button.on{background:var(--acc);border-color:var(--acc);color:#fff}
 .kpi{display:flex;gap:calc(10*var(--px));flex:none}.kpi div{flex:1;background:#fff;border:calc(1.5*var(--px)) solid #e6e1db;border-radius:calc(18*var(--px));padding:calc(10*var(--px)) calc(2*var(--px));text-align:center;font-size:calc(14*var(--u));color:var(--muted)}.kpi b{display:block;font-size:calc(21*var(--u));color:var(--acc)}
 .pt2{display:flex;justify-content:space-between;align-items:baseline;font-size:calc(18*var(--u));flex:none}.pt2 small{color:var(--muted);font-size:calc(14*var(--u))}
+/* 지역 이야기 모양 */
+.stb{display:block;width:100%;min-height:max(48px,calc(56*var(--px)));margin:calc(10*var(--px)) 0 calc(4*var(--px));border-radius:calc(16*var(--px));background:var(--pri);color:#fff;font-size:max(17px,calc(20*var(--px)));font-weight:800}
+.ov .box.rcd{width:min(calc(700*var(--px)),95%);max-height:94%;overflow:hidden;padding:calc(14*var(--px));gap:calc(12*var(--px))}.rcs{overflow:auto;min-height:0;flex:1 1 auto;display:grid;gap:calc(12*var(--px));grid-auto-rows:max-content;align-content:start}.rcl{display:grid;gap:calc(10*var(--px));align-content:start;text-align:left}.rcp{position:relative;border-radius:calc(16*var(--px));overflow:hidden;aspect-ratio:16/9;margin:0;background:#E6EAD6}.rcp img{width:100%;height:100%;object-fit:cover;display:block}.rcp small{position:absolute;right:6px;bottom:6px;max-width:94%;background:#000a;color:#fff;border-radius:8px;padding:2px 8px;font-size:12px;line-height:1.35;word-break:keep-all}.ov .rcd h2{color:var(--pri);font-size:max(24px,calc(32*var(--px)));text-align:left;line-height:1.2}.ov .rcd .rct{color:var(--ink);font-size:max(17px,calc(20*var(--px)));font-weight:700;line-height:1.5;word-break:keep-all}.rct span,.kq p span{display:block}.rcr{color:var(--muted);font-size:max(13px,calc(15*var(--px)));font-weight:600;line-height:1.45;text-align:left;word-break:keep-all}.rcd .bts{flex:none}
+@media(orientation:landscape){.ov .box.rcd{width:min(calc(1160*var(--px)),96%)}.rcs{grid-template-columns:42fr 58fr;gap:calc(18*var(--px))}.rcl{position:sticky;top:0;align-self:start}}@media(orientation:landscape) and (max-height:560px){.rcl{position:static}}
+.kq{display:grid;gap:calc(9*var(--px));text-align:left;align-content:start}.kq>*{background:#FCFDF6;border:2px solid #D3DDAE;border-radius:calc(16*var(--px));padding:0 calc(15*var(--px))}.kq summary,.kq h3{margin:0;font-size:max(18px,calc(21*var(--px)));font-weight:800;color:var(--pri);line-height:1.3;word-break:keep-all}.kq summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:max(48px,calc(54*var(--px)))}.kq summary::-webkit-details-marker{display:none}.kq summary::after{content:'';flex:none;width:.5em;height:.5em;border:solid currentColor;border-width:0 3px 3px 0;transform:translateY(-.15em) rotate(45deg)}.kq [open]>summary::after{transform:translateY(.15em) rotate(225deg)}
+.ov .kq p{margin:0;font-size:max(17px,calc(20*var(--px)));line-height:1.65;font-weight:500;word-break:keep-all;color:#333A24}.kq .lb{display:block;margin:calc(8*var(--px)) 0 calc(12*var(--px)) auto;font-size:max(15px,calc(17*var(--px)));font-weight:800;background:#E6EAD6;border-radius:99px;padding:0 18px;min-height:44px;color:#4A5236}.kq dl{margin:0 0 calc(14*var(--px));display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;font-size:max(16px,calc(19*var(--px)));line-height:1.5}.kq dt{font-weight:800;color:#1F6F62}.kq dd{margin:0;word-break:keep-all}.kq .thk{background:#DDF0EB;border-color:#B9DDD3;padding-top:calc(12*var(--px))}
+/* 지역 이야기 모양 끝 */
 .ov{position:fixed;inset:0;background:#0007;display:flex;align-items:center;justify-content:center;z-index:30}
 .ov .box{width:min(calc(460*var(--u)),92%);max-height:92%;overflow:auto;border-radius:calc(28*var(--px));background:linear-gradient(var(--hdbg),#fff 44%);border:calc(2*var(--px)) solid #fff;box-shadow:0 calc(5*var(--px)) #D3DDAE,0 calc(18*var(--px)) calc(34*var(--px)) #3c201230;padding:calc(24*var(--u));text-align:center;display:flex;flex-direction:column;gap:calc(14*var(--u))}.ov h2{margin:0;font-size:calc(25*var(--u))}.ov p{margin:0;color:var(--muted);font-size:calc(17*var(--u))}
 .bts{display:flex;gap:calc(10*var(--px))}.bts button{flex:1;min-height:calc(52*var(--u));border-radius:calc(16*var(--px));font-weight:800;font-size:calc(19*var(--u));box-shadow:0 calc(3*var(--px)) #51332224}.bts .bw{background:#fff;border:calc(2*var(--px)) solid var(--line)}.bts .bd{background:var(--acc);color:#fff}
@@ -672,7 +679,7 @@ html body .st-b{padding-bottom:3px!important}html body .st-b>button:not([hidden]
 <div id="toast" role="status" hidden></div>
 <script>
 'use strict';
-const VERSION = 'v26.12.27.10.17';
+const VERSION = 'v26.12.29.20.22';
 // 씨앗이 같으면 같은 차례
 function seeded(seed) {
   let h = 1779033703 ^ String(seed).length;
@@ -2266,9 +2273,68 @@ function vPick() {
 }
 /* --- 지역 여행: 자랑 세 가지를 보고 퀴즈를 풀면 지도에 색이 칠해져요 --- */
 let TR = '서울';
+/* 지역 이야기 */
+const RICH_ = `@서울|경복궁 광화문|서울특별시 누리집, 한국민족문화대백과사전
+이름의 뜻|‘서울’은 원래 나라의 수도를 부르던 우리말이에요. 신라의 수도 ‘서라벌’에서 온 말로 보아요. 옛날에는 위례성, 한성, 한양이라고도 불렀어요. 조선 때 사람들도 한양을 서울이라고 불렀대요.
+산과 강|서울 한가운데를 북악산, 낙산, 남산, 인왕산이 둥글게 감싸고 있어요. 조선은 1396년에 네 산을 이어 한양도성을 쌓았어요. 길이가 약 18.6킬로미터예요. 남쪽으로는 넓은 한강이 동쪽에서 서쪽으로 흘러요.
+옛이야기: 왕십리|무학대사가 새 도읍 자리를 찾고 있었어요. 한 노인이 십 리를 더 가 보라고 알려 주었지요. 그 말대로 가 보니 지금의 서울 한가운데였대요. ‘왕십리’는 십 리를 더 간다는 뜻이에요.
+먹을거리|설렁탕은 소의 뼈와 고기를 오래 끓인 뽀얀 국이에요. 임금이 풍년을 빌던 선농단에서 사람들과 나누어 먹은 국에서 이름이 왔다는 이야기가 유명해요. 이름의 유래는 여러 가지로 전해요.
+더 깊이|서울은 조선보다 훨씬 전에도 수도였어요. 약 2천 년 전 백제가 한강 가까이에 첫 도읍을 세웠어요. 송파구의 풍납토성과 몽촌토성이 그때의 흔적이에요.
+*도읍=옛날에 임금이 살던 나라의 중심 도시/십 리=약 4킬로미터/풍년=곡식이 잘 자라 많이 거두는 해
+?우리 동네 이름에는 어떤 뜻이 있을까요?
+@경기|수원 화성|한국민족문화대백과사전, 수원시·이천시 자료
+이름의 뜻|‘경’은 임금이 사는 도읍, ‘기’는 그 둘레의 땅이라는 뜻이에요. 1018년 고려 때 도읍 개성의 둘레를 ‘경기’라고 부르기 시작했어요. 조선이 한양으로 도읍을 옮기자 경기도 한양 둘레로 바뀌었지요. 그래서 이름이 천 살이 넘었어요.
+땅과 강|경기는 서울과 인천을 둥글게 감싸고 있어요. 동쪽은 산이 많고 서쪽은 들이 넓으며 바다와 닿아 있어요. 양평 두물머리에서는 북한강과 남한강이 만나 한강이 돼요. ‘두물머리’는 두 물이 만나는 곳이라는 뜻이에요.
+옛이야기: 정조의 나들이|1795년 정조 임금은 어머니의 예순 번째 생일잔치를 수원 화성에서 열었어요. 한양에서 출발해 여드레 동안 다녀왔지요. 임금은 화가들에게 긴 행렬을 그림으로 남기게 했어요. 그 그림 덕분에 지금도 그날의 모습을 볼 수 있어요.
+먹을거리|이천은 산으로 둘러싸인 넓은 땅이라 낮과 밤의 기온 차이가 커요. 그래서 쌀알이 단단하고 맛있게 여물어요. 조선의 성종 임금이 이천에 머물 때 이 쌀로 지은 밥을 먹고 맛있어서 궁궐에 올리게 했다고 전해요.
+더 깊이|수원 화성은 1794년에 쌓기 시작해 2년 9개월 만에 완성했어요. 정약용이 만든 거중기로 무거운 돌을 들어 올렸지요. 성을 쌓은 방법과 일한 사람을 책에 꼼꼼히 적어 두었어요. 부서진 곳을 그 책을 보고 옛 모습대로 고칠 수 있었답니다.
+*행렬=여럿이 줄지어 가는 것/거중기=도르래로 무거운 물건을 들어 올리는 기계/여드레=여덟 날
+?우리 가족의 특별한 날을 그림으로 남긴다면 어떤 장면을 그리고 싶어요?
+@인천|강화 전등사|인천광역시 누리집, 한국민족문화대백과사전
+이름의 뜻|인천의 가장 오랜 이름은 ‘미추홀’이에요. 고려 때는 ‘인주’라고 불렀어요. 1413년 조선 태종 임금이 고을 이름을 고칠 때 물이 가까운 곳이라 내를 뜻하는 ‘천’을 붙여 ‘인천’이 되었어요. 그날인 10월 15일을 인천 시민의 날로 기념해요.
+바다와 섬|인천은 황해와 닿아 있고 섬이 백 개가 넘어요. 바닷물이 빠지면 넓은 갯벌이 드러나요. 한강과 임진강이 실어 온 흙이 쌓여 생긴 땅이에요. 영종도에는 다른 나라로 떠나는 큰 공항이 있어요.
+옛이야기: 단군의 세 아들|단군은 한강 어귀를 지키려고 강화도에 성을 쌓기로 했어요. 세 아들이 산봉우리를 하나씩 맡아 돌을 날랐대요. 그래서 성 이름이 세 사내라는 뜻의 ‘삼랑성’이에요. 지금은 그 안에 전등사라는 오래된 절이 있어요.
+먹을거리|짜장면은 인천에서 시작된 음식으로 알려져 있어요. 1883년 항구가 열린 뒤 중국 사람들이 와서 살았어요. 볶은 장에 국수를 비벼 먹던 음식이 우리 입맛에 맞게 바뀌었지요. 옛 음식점 ‘공화춘’ 건물은 지금 짜장면박물관이 되었어요.
+더 깊이|인천은 새로운 것이 먼저 들어온 도시예요. 1899년 우리나라 첫 철도인 경인선이 인천과 노량진 사이를 달렸어요. 훨씬 더 옛날 흔적도 있어요. 강화에는 수천 년 전 사람들이 세운 고인돌이 많아서 유네스코 세계유산이 되었어요.
+*갯벌=바닷물이 빠지면 드러나는 넓은 땅/어귀=드나드는 곳의 첫머리/항구=배가 드나드는 곳
+?다른 나라 음식 가운데 우리 입맛에 맞게 바꾸고 싶은 것이 있나요?
+@강원|설악산|강원특별자치도 누리집, 한국민족문화대백과사전
+이름의 뜻|강릉의 ‘강’과 원주의 ‘원’을 합쳐 ‘강원’이라고 했어요. 1395년 조선 때 붙인 이름이에요. 2023년부터는 ‘강원특별자치도’라고 불러요. 도청은 춘천에 있어요.
+산과 바다|강원은 땅의 80퍼센트가 넘게 산이에요. 태백산맥이 남북으로 길게 뻗어 땅을 둘로 나누지요. 동쪽 바닷가를 영동, 서쪽을 영서라고 해요. ‘영’은 높은 고개를 뜻해요. 동해는 물이 깊고 파란 모래 해변이 이어져요.
+옛이야기: 울산바위|금강산을 만들 때 온 나라의 멋진 바위들이 모여들었대요. 울산에 살던 큰 바위도 길을 떠났지만 몸이 무거워 늦고 말았어요. 금강산이 벌써 다 찼다는 말을 듣고 설악산에 눌러앉았지요. 그래서 이름이 ‘울산바위’래요.
+먹을거리|산이 높고 서늘한 강원에서는 메밀과 감자가 잘 자라요. 메밀국수를 시원한 김칫국물에 말아 먹는 막국수가 유명해요. 대관령처럼 높은 곳은 여름에도 시원해요. 그래서 다른 곳에서 키우기 힘든 여름 배추를 길러 내요.
+더 깊이|강릉단오제는 아주 오래전부터 이어 온 마을 잔치예요. 산신에게 마을의 평안을 빌고 그네뛰기와 씨름, 탈놀이를 즐겨요. 유네스코 인류무형유산이에요. 평창에서는 2018년에 겨울 올림픽이 열렸어요.
+*고개=산을 넘어 다니는 높은 길/메밀=서늘한 곳에서 잘 자라는 곡식/단오=음력 5월 5일 명절
+?우리 집 가까이에 있는 바위나 나무에 재미있는 이야기를 지어 볼까요?`;
+// 지역 이야기: @지역|사진|자료, 제목|글, *낱말=뜻, ?물음 (tools/map/rich.txt)
+const RICH = Object.fromEntries(RICH_.split('@').slice(1).map(b => {
+  const [h, ...l] = b.trim().split('\n'), [n, ph, src] = h.split('|');
+  return [n, { ph, src, t: l.filter(x => !/^[*?]/.test(x)).map(x => x.split('|')), w: l.find(x => x[0] === '*').slice(1).split('/').map(x => x.split('=')), q: l.find(x => x[0] === '?').slice(1) }];
+}));
+const RTID = Object.keys(RICH);
+function openRich(id) {
+  let i = RTID.indexOf(id); if (i < 0) return;
+  const o = overlay('', 'rcd'), box = o.firstChild; box.tabIndex = -1;
+  const draw = () => {
+    const n = RTID[i], r = RICH[n], w = WD[n], lb = k => `<button class="lb" data-k="${k}">듣기</button>`; box.setAttribute('aria-label', w.full + ' 이야기');
+    box.innerHTML = `<div class="rcs"><div class="rcl"><figure class="rcp"><img src="photo/${r.ph.replace(/ /g, '_')}.webp" alt="${esc(r.ph)}" draggable="false"><small>${esc(r.ph)} · ${phoBy([r.ph])}</small></figure><h2>${w.full}</h2><p class="rct">${sent(w.t)}</p><small class="rcr">자료: ${esc(r.src)}</small></div>
+      <div class="kq">${r.t.map(([t, x], k) => `<details${k ? '' : ' open'}><summary>${esc(t)}</summary><p>${sent(esc(x))}</p>${lb(k)}</details>`).join('')}<details><summary>낱말 풀이</summary><dl>${r.w.map(([a, c]) => `<dt>${esc(a)}</dt><dd>${esc(c)}</dd>`).join('')}</dl></details><div class="thk"><h3>함께 생각해요</h3><p>${esc(r.q)}</p>${lb('q')}</div></div></div>
+      <div class="bts"><button class="bw" data-c="prev" ${i ? '' : 'disabled'}>‹ 앞</button><button class="bw" data-x>닫기</button><button class="bd" data-c="next" ${i < RTID.length - 1 ? '' : 'disabled'}>다음 ›</button></div>`;
+    box.focus({ preventScroll: true });
+  };
+  box.addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b || b.disabled) return; const { k, c } = b.dataset, r = RICH[RTID[i]];
+    if ('x' in b.dataset) { hush(); o.remove(); if (RTID[i] !== TR) { TR = RTID[i]; go('trip'); } return; }
+    if (c) { hush(); i += c === 'next' ? 1 : -1; SFX.tap(); draw(); return; }
+    if (!G.sound) { toast('소리가 꺼져 있어요. 부모님 설정에서 켤 수 있어요.'); return; } if (noKo()) { toast('이 기기에 한국어 목소리가 없어요'); return; }
+    speak(k === 'q' ? r.q : r.t[k].join('. '), true);
+  });
+  hush(); draw();
+}
+/* 지역 이야기 끝 */
 function vTrip() {
   const w = WD[TR], b = SD[TR].b, x = Math.max(b[2] - b[0], b[3] - b[1], 130) * .8, cx = (b[0] + b[2]) / 2, cy = (b[1] + b[3]) / 2, vis = MUL[TR].filter(k => P.vis[k]?.length).length;
-  return `${header()}<div class="scroll en0"><div class="e g">${eTop('지도 놀이', 'tab', `${w.full}`, `<b class="exn">${P.trip[TR] ? '다녀온 곳' : ''}</b>`, 'data-v="pick"')}<div class="two trp"><div class="trl">${mapB(korea({ fill: n => n === TR ? REGC(n) : '#EDF0DF', label: n => n === TR, sel: [TR], box: `${cx - x} ${cy - x * .8} ${2 * x} ${1.6 * x}`, sea: false }))}<div class="pan l"><p class="why">${sent(w.t)}</p><button class="lnk" data-act="vsd" data-sd="${TR}">가 본 곳 ${vis} / ${MUL[TR].length} 보기 ›</button></div></div>
+  return `${header()}<div class="scroll en0"><div class="e g">${eTop('지도 놀이', 'tab', `${w.full}`, `<b class="exn">${P.trip[TR] ? '다녀온 곳' : ''}</b>`, 'data-v="pick"')}<div class="two trp"><div class="trl">${mapB(korea({ fill: n => n === TR ? REGC(n) : '#EDF0DF', label: n => n === TR, sel: [TR], box: `${cx - x} ${cy - x * .8} ${2 * x} ${1.6 * x}`, sea: false }))}<div class="pan l"><p class="why">${sent(w.t)}</p>${RICH[TR] ? `<button class="stb" data-act="rich">${TR} 이야기 읽기 ›</button>` : ''}<button class="lnk" data-act="vsd" data-sd="${TR}">가 본 곳 ${vis} / ${MUL[TR].length} 보기 ›</button></div></div>
     <div class="rgt">${SIDS.filter(s => WD[s].rg === TR).map(s => `<button class="fact" data-act="fact" data-id="${esc(s)}">${spotArt(s)}<span><b>${esc(s)}</b><i>${sent(WD[s].t)}</i><small>출처: ${WD[s].src}${PHOTOS[s] ? ' · ' + phoBy([s]) : ''}</small></span></button>`).join('')}<button class="next" data-act="trip-go">${PLAYI} ${P.trip[TR] ? '여행 퀴즈 다시 풀기' : '여행 퀴즈 풀기'}</button></div></div></div></div>${tabs()}`;
 }
 // 긴 말은 조금 작게 쓰고 알맞은 곳에서 줄을 바꿔요
@@ -2396,6 +2462,7 @@ const GACT = {
   vct: (d, el, e) => { const id = ctAt(d, el, e), c = CNO[id]; if (c === '대한민국') { GACT['v-at']({ i: 0 }); return; } if (c) { VS = { sd: WD[c].co, k: VW + '/' + c }; SFX.tap(); go('words'); } else if (OTHER[id]) toast(`${OTHER[id]}${josa(OTHER[id], '이에요')}`); },
   home: d => { homeAt = +d.i; SFX.tap(); go('pick'); },
   play: d => { if (d.off) { toast('틀린 문제가 없어요. 놀이를 하다 틀리면 여기에 모여요!'); return; } if (d.k === 'puz') pzMenu(); else if (d.k === 'atlas' || d.k === 'cult') go(d.k); else startRound(0, d.k); },
+  rich: () => { SFX.tap(); openRich(TR); },
   rg: d => { TR = d.r; SFX.tap(); go('trip'); speak(`${WD[TR].full}. ${WD[TR].t}`); },
   ct: (d, el, e) => {
     const id = ctAt(d, el, e); if (CNO[id]) openCard(CNO[id]); else if (OTHER[id]) toast(`${OTHER[id]}${josa(OTHER[id], '이에요')}`);
