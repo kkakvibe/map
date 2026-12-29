@@ -186,6 +186,7 @@ body{background-image:none}
 .kq{display:grid;gap:calc(9*var(--px));text-align:left;align-content:start}.kq>*{background:#FCFDF6;border:2px solid #D3DDAE;border-radius:calc(16*var(--px));padding:0 calc(15*var(--px))}.kq summary,.kq h3{margin:0;font-size:max(18px,calc(21*var(--px)));font-weight:800;color:var(--pri);line-height:1.3;word-break:keep-all}.kq summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:max(48px,calc(54*var(--px)))}.kq summary::-webkit-details-marker{display:none}.kq summary::after{content:'';flex:none;width:.5em;height:.5em;border:solid currentColor;border-width:0 3px 3px 0;transform:translateY(-.15em) rotate(45deg)}.kq [open]>summary::after{transform:translateY(.15em) rotate(225deg)}
 .ov .kq p{margin:0;font-size:max(17px,calc(20*var(--px)));line-height:1.65;font-weight:500;word-break:keep-all;color:#333A24}.kq .lb{display:block;margin:calc(8*var(--px)) 0 calc(12*var(--px)) auto;font-size:max(15px,calc(17*var(--px)));font-weight:800;background:#E6EAD6;border-radius:99px;padding:0 18px;min-height:44px;color:#4A5236}.kq dl{margin:0 0 calc(14*var(--px));display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;font-size:max(16px,calc(19*var(--px)));line-height:1.5}.kq dt{font-weight:800;color:#1F6F62}.kq dd{margin:0;word-break:keep-all}.kq .thk{background:#DDF0EB;border-color:#B9DDD3;padding-top:calc(12*var(--px))}
 .fact .mr{display:block;font-style:normal;color:var(--pri);font-weight:800;font-size:max(15px,calc(17*var(--px)))}.fcq>div{padding-top:calc(12*var(--px))}
+.ntb{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}.rcd h2:has(.flg){display:flex;align-items:center;gap:10px}
 /* 지역 이야기 모양 끝 */
 .ov{position:fixed;inset:0;background:#0007;display:flex;align-items:center;justify-content:center;z-index:30}
 .ov .box{width:min(calc(460*var(--u)),92%);max-height:92%;overflow:auto;border-radius:calc(28*var(--px));background:linear-gradient(var(--hdbg),#fff 44%);border:calc(2*var(--px)) solid #fff;box-shadow:0 calc(5*var(--px)) #D3DDAE,0 calc(18*var(--px)) calc(34*var(--px)) #3c201230;padding:calc(24*var(--u));text-align:center;display:flex;flex-direction:column;gap:calc(14*var(--u))}.ov h2{margin:0;font-size:calc(25*var(--u))}.ov p{margin:0;color:var(--muted);font-size:calc(17*var(--u))}
@@ -680,7 +681,7 @@ html body .st-b{padding-bottom:3px!important}html body .st-b>button:not([hidden]
 <div id="toast" role="status" hidden></div>
 <script>
 'use strict';
-const VERSION = 'v26.12.29.20.46';
+const VERSION = 'v26.12.29.21.03';
 // 씨앗이 같으면 같은 차례
 function seeded(seed) {
   let h = 1779033703 ^ String(seed).length;
@@ -2403,25 +2404,92 @@ const RICH_ = `@서울|경복궁 광화문|서울특별시 누리집, 한국민�
 더 깊이|제주 해녀는 산소통 없이 바다에 들어가 전복과 미역을 따요. 물 위로 올라와 내쉬는 휘파람 같은 숨소리를 ‘숨비소리’라고 해요. 서로 돕고 바다를 아끼는 해녀문화는 2016년에 유네스코 인류무형문화유산이 되었어요.
 *할망=할머니를 부르는 제주말/용암=화산에서 나온 뜨겁게 녹은 돌/해녀=바닷속에 들어가 해산물을 따는 여자
 ?내가 몸이 아주 큰 거인이라면 어떤 섬을 만들고 싶나요?`;
+const NAT_ = `@대한민국|경복궁 광화문|영어 위키백과, 유네스코, 국가유산청
+땅과 자연|세 면이 바다로 둘러싸여 있고 땅은 산이 많아요. 평평한 낮은 땅은 열에 셋쯤이에요. 서쪽과 남쪽 바다에는 섬이 3천 개쯤 있어요. 봄, 여름, 가을, 겨울이 뚜렷하고 초여름에는 장마가 와요.
+사는 모습|겨울이 오기 전에 여럿이 모여 김장을 하고 나누어 먹어요. 방바닥을 따뜻하게 하는 온돌 덕분에 바닥에 앉고 누워 지내요. 설날에는 한복을 입고 어른께 세배해요.
+놀라운 이야기|한글은 만든 사람을 아는 드문 글자예요. 세종대왕이 백성 누구나 쉽게 읽고 쓰도록 만들었지요. 고려 사람들은 금속으로 글자를 만들어 책을 찍는 방법을 일찍 알아냈어요.
+*장마=여름에 여러 날 이어서 내리는 비/온돌=방바닥 밑을 데워 방을 따뜻하게 하는 방법/금속=쇠나 구리처럼 단단하고 반짝이는 물질
+?다른 나라 친구에게 우리나라의 무엇을 가장 먼저 소개하고 싶나요?
+@일본|후지산|영어 위키백과, 유네스코
+땅과 자연|크고 작은 섬이 1만 4천 개가 넘는 섬나라예요. 땅의 4분의 3쯤이 산이고 숲이 우거져요. 지금도 활동하는 화산이 111개나 있어요. 화산이 많아 지진도 자주 일어나요.
+사는 모습|글자를 세 가지나 섞어 써요. 한자와 히라가나, 가타카나예요. 새해에는 찬합에 층층이 담은 오세치를 먹어요. 눈이 많이 오는 산골에는 지붕이 아주 가파른 옛집이 남아 있어요.
+놀라운 이야기|1964년에 ‘신칸센’이라는 빠른 기차가 도쿄와 오사카를 이었어요. 빠른 기차만 다니는 철길을 놓은 것은 세계에서 처음이었지요. 지금 가장 빠른 신칸센은 한 시간에 320킬로미터를 달려요.
+*화산=땅속의 뜨거운 물질이 뿜어 나와 생긴 산/지진=땅이 흔들리는 일/찬합=음식을 담아 층층이 쌓는 그릇
+?글자를 세 가지나 섞어 쓴다면 무엇이 재미있고 무엇이 어려울까요?
+@중국|만리장성|영어 위키백과, 유네스코
+땅과 자연|땅이 아주 넓어서 열네 나라와 국경을 맞대고 있어요. 높은 산과 사막, 넓은 들이 모두 있지요. 쓰촨의 산속 대나무 숲에는 대왕판다가 살아요. 판다가 먹는 것은 거의 모두 대나무예요.
+사는 모습|한족과 55개 소수 민족, 모두 56개 민족이 살아요. 말과 옷, 음식이 고장마다 달라요. 음력 새해 춘제에는 식구가 모여 밥을 먹고 붉은 등을 달아요. 남쪽에는 여러 식구가 함께 사는 둥근 흙집 토루가 있어요.
+놀라운 이야기|종이와 인쇄술, 나침반과 화약을 중국의 네 가지 큰 발명이라고 해요. 종이 덕분에 글을 널리 전할 수 있었고, 나침반 덕분에 먼 바다에서도 길을 찾았지요. 세계유산은 60곳이나 돼요.
+*국경=나라와 나라의 땅이 만나는 금/민족=말과 문화를 함께 나누어 온 사람들/나침반=북쪽과 남쪽을 알려 주는 도구
+?네 가지 발명 가운데 지금 우리에게 가장 고마운 것은 무엇일까요?
+@몽골|테를지 국립공원|영어 위키백과, 유네스코
+땅과 자연|땅은 넓은데 사람은 적어요. 세계에서 사람이 가장 드문드문 사는 나라예요. 남쪽에는 고비사막이 있어요. 맑은 날이 한 해에 250일을 넘어요. 수도 울란바토르는 세계에서 가장 추운 수도로 꼽혀요.
+사는 모습|열 명 가운데 세 명쯤은 양과 말을 기르며 풀밭을 옮겨 다녀요. 이때 접었다 펼 수 있는 집 게르에서 살지요. 7월에는 나담 축제가 열려요. 말타기와 씨름, 활쏘기를 겨뤄요.
+놀라운 이야기|고비사막에는 바위가 붉게 타오르는 듯한 ‘불타는 절벽’이 있어요. 1920년대에 탐험가들이 찾아간 이곳은 공룡알이 처음 발견된 곳으로 유명해요. 날쌘 공룡 벨로키랍토르의 화석도 나왔어요.
+*사막=비가 거의 오지 않아 메마른 땅/게르=나무 뼈대에 양털 천을 두른 몽골의 집/화석=옛 생물의 흔적이 돌처럼 굳은 것
+?집을 접어서 옮길 수 있다면 어디로 이사하고 싶나요?
+@태국|왓 아룬 사원|영어 위키백과, 유네스코
+땅과 자연|나라 가운데에 짜오프라야강이 흐르고 넓은 들이 펼쳐져요. 농사짓는 땅의 절반이 넘는 곳에서 벼를 길러요. 비가 많은 철과 서늘한 철, 더운 철이 있어요. 겨울에도 눈이 내리는 일은 거의 없어요.
+사는 모습|인사할 때는 두 손바닥을 가슴 앞에 모으고 고개를 살짝 숙여요. 이 인사를 ‘와이’라고 해요. 손을 높이 올릴수록 더 공손하다는 뜻이에요. 4월 새해 송끄란에는 서로 물을 뿌리며 복을 빌어요.
+놀라운 이야기|코끼리는 태국을 나타내는 동물이에요. 옛날에는 10만 마리나 있었지만 지금은 아주 적게 남았어요. 그래서 코끼리를 지키려고 애쓰고 있지요. 태국 글자는 람캄행 임금이 만들었다고 전해요.
+*공손하다=예의 바르고 겸손하다/사원=절이나 신을 모신 곳/상징=어떤 것을 대신 나타내는 것
+?말없이 몸짓만으로 할 수 있는 인사를 만들어 볼까요?
+@인도네시아|보로부두르 사원|영어 위키백과, 유네스코
+땅과 자연|섬이 1만 7천 개가 넘는, 세계에서 가장 큰 섬나라예요. 하지만 사람이 사는 섬은 열에 하나쯤이에요. 적도가 지나가 일 년 내내 더워요. 활동하는 화산도 127개가 넘어요.
+사는 모습|수백 개 민족이 700가지가 넘는 말을 써요. 그래서 학교에서는 모두 함께 쓰는 인도네시아어를 배워요. 나라의 표어는 ‘다르지만 하나’라는 뜻이에요. 일하러 갈 때도 무늬가 고운 바틱 옷을 입어요.
+놀라운 이야기|코모도섬과 그 둘레의 섬에는 코모도왕도마뱀이 살아요. 지금 사는 도마뱀 가운데 가장 커요. 길이가 3미터쯤 자란답니다. 보로부두르는 천 년도 더 전에 돌로 쌓은 커다란 불교 사원이에요.
+*적도=지구의 한가운데를 빙 두른 금/표어=뜻을 짧게 담은 말/바틱=밀랍으로 무늬를 그려 물들인 천
+?말이 다른 친구들이 한 반에 모인다면 어떻게 마음을 나눌까요?
+@말레이시아|페트로나스 트윈 타워|영어 위키백과, 유네스코
+땅과 자연|바다를 사이에 두고 땅이 둘로 나뉘어 있어요. 한쪽은 아시아 대륙에 붙은 반도이고, 다른 한쪽은 보르네오섬에 있지요. 1억 년도 더 된 숲에는 지름이 1미터나 되는 꽃 라플레시아가 피어요.
+사는 모습|말레이 사람, 중국에서 온 사람, 인도에서 온 사람의 후손이 함께 살아요. 그래서 음식도 명절도 여러 가지예요. 여자들은 고운 수를 놓은 윗옷 케바야를 긴 치마와 함께 입기도 해요.
+놀라운 이야기|쌍둥이 빌딩은 88층이고 높이가 452미터쯤이에요. 41층과 42층에는 두 건물을 잇는 구름다리가 있어요. 임금은 아홉 고장의 통치자가 차례로 맡아요. 5년마다 바뀐답니다.
+*반도=세 면이 바다로 둘러싸인 땅/후손=여러 대가 지난 뒤의 자손/통치자=한 고장이나 나라를 다스리는 사람
+?지름이 1미터인 꽃이 우리 집에 핀다면 어디에 두고 싶나요?
+@키르기스스탄|이식쿨 호숫가의 산|영어 위키백과, 유네스코
+땅과 자연|톈산산맥이 나라의 80퍼센트가 넘는 땅을 덮고 있어요. 세계에서 바다로부터 가장 멀리 떨어진 나라이기도 해요. 산속에는 바다처럼 넓은 호수 이식쿨이 있어요. 높은 산에 있는 호수 가운데 두 번째로 커요.
+사는 모습|여름이면 가축을 몰고 높은 산의 풀밭 ‘자일로’로 올라가요. 사람들은 말을 잘 타요. 말을 타고 겨루는 놀이가 여러 가지 있지요. 눈 덮인 산을 닮은 하얀 모자 악칼팍을 써요.
+놀라운 이야기|나라 이름은 ‘마흔 부족’이라는 뜻으로 풀이해요. 국기의 해에서 뻗은 빛줄기도 마흔 개예요. 해 가운데 무늬는 둥근 천막집의 지붕을 그린 것이지요. 영웅 마나스의 긴 이야기를 노래로 전해 와요.
+*산맥=산이 길게 줄지어 이어진 것/부족=조상이나 문화가 같은 사람들의 무리/영웅=용감하고 뛰어난 일을 한 사람
+?우리 반을 나타내는 깃발을 만든다면 무엇을 그릴까요?
+@이라크|우르의 지구라트|영어 위키백과, 유네스코
+땅과 자연|티그리스강과 유프라테스강이 나라를 가로질러 흘러요. 두 강 사이의 기름진 땅을 ‘메소포타미아’라고 불러요. 남쪽에는 갈대가 우거진 넓은 늪이 있어요. 새 50가지쯤과 귀한 물고기가 살아요.
+사는 모습|늪 가까이에 사는 사람들은 갈대를 묶어 커다란 집 무디프를 지어요. 이곳에서 손님을 맞고 마을 일을 함께 의논해요. 아랍어와 쿠르드어를 써요.
+놀라운 이야기|5천 년도 더 전에 이곳 사람들은 갈대로 진흙판을 꾹꾹 눌러 글자를 썼어요. 자국이 쐐기처럼 생겨 ‘쐐기 문자’라고 해요. 처음에는 곡식이나 가축의 수를 적는 데 많이 썼지요.
+*늪=땅이 물에 잠겨 질퍽한 곳/갈대=물가에 자라는 키 큰 풀/쐐기=틈에 박는, 끝이 뾰족한 조각
+?진흙판에 딱 한 가지만 적어 남긴다면 무엇을 적을까요?
+@튀르키예|카파도키아|영어 위키백과, 유네스코
+땅과 자연|땅이 아시아와 유럽 두 대륙에 걸쳐 있어요. 대부분은 아시아에 있고 3퍼센트쯤이 유럽에 있지요. 가장 높은 아라라트산은 5,137미터예요. 가장 큰 도시 이스탄불은 두 대륙에 걸쳐 있어요.
+사는 모습|차를 아주 많이 마셔요. 한 사람이 마시는 차의 양이 세계에서 가장 많다고 해요. 튤립꽃처럼 허리가 잘록한 작은 유리잔에 담아 마셔요. 손님이 오면 차부터 내어 반갑게 맞이해요.
+놀라운 이야기|괴베클리 테페에는 1만 2천 년쯤 전에 사람들이 세운 돌기둥이 있어요. 이집트 피라미드보다 훨씬 오래되었지요. 카파도키아에는 무른 바위를 파서 만든 동굴집이 있어요.
+*대륙=아시아나 유럽처럼 아주 넓은 땅덩어리/퍼센트=백으로 나눈 것 가운데 얼마인지 나타내는 말/피라미드=돌을 뾰족하게 쌓은 이집트의 큰 무덤
+?한 걸음에 다른 대륙으로 건너갈 수 있다면 기분이 어떨까요?
+@인도|타지마할|영어 위키백과, 유네스코
+땅과 자연|북쪽에는 세계에서 가장 높은 산줄기 히말라야가 있어요. 아주 먼 옛날 인도 땅덩어리가 아시아와 부딪치면서 솟아올랐지요. 여름에는 ‘몬순’이라는 바람이 비를 몰고 와요. 한 해 비의 4분의 3이 넘게 이때 내려요.
+사는 모습|세계에서 사람이 가장 많이 사는 나라예요. 나라에서 인정한 말만 22가지나 되지요. 가을의 디왈리에는 집집마다 작은 등불을 켜요. 빛이 어둠을 이긴 것을 기뻐하는 날이에요.
+놀라운 이야기|타지마할은 샤자한 황제가 세상을 떠난 왕비를 그리워하며 지었어요. 1632년에 시작해 20년이 넘게 걸렸고, 일한 사람이 2만 명을 넘어요. 하얀 대리석에 고운 보석을 박아 꾸몄답니다.
+*몬순=철에 따라 방향이 바뀌는 바람/황제=여러 나라나 넓은 땅을 다스리는 임금/대리석=무늬가 곱고 매끄러운 돌
+?소중한 사람을 위해 건물을 짓는다면 어떤 모습일까요?`;
 // 지역 이야기: @지역|사진|자료, 제목|글, *낱말=뜻, ?물음 (tools/map/rich.txt)
-const RICH = Object.fromEntries(RICH_.split('@').slice(1).map(b => {
+const talesOf = s => Object.fromEntries(s.split('@').slice(1).map(b => {
   const [h, ...l] = b.trim().split('\n'), [n, ph, src] = h.split('|');
   return [n, { ph, src, t: l.filter(x => !/^[*?]/.test(x)).map(x => x.split('|')), w: l.find(x => x[0] === '*').slice(1).split('/').map(x => x.split('=')), q: l.find(x => x[0] === '?').slice(1) }];
 }));
+const RICH = talesOf(RICH_), NAT = talesOf(NAT_); // NAT: 나라 이야기 (tools/map/nat.txt)
 const RTID = Object.keys(RICH);
-function openRich(id) {
-  let i = RTID.indexOf(id); if (i < 0) return;
+function openRich(id, R = RICH) {
+  const ID = Object.keys(R); let i = ID.indexOf(id); if (i < 0) return;
   const o = overlay('', 'rcd'), box = o.firstChild; box.tabIndex = -1;
   const draw = () => {
-    const n = RTID[i], r = RICH[n], w = WD[n], lb = k => `<button class="lb" data-k="${k}">듣기</button>`; box.setAttribute('aria-label', w.full + ' 이야기');
-    box.innerHTML = `<div class="rcs"><div class="rcl"><figure class="rcp"><img src="photo/${r.ph.replace(/ /g, '_')}.webp" alt="${esc(r.ph)}" draggable="false"><small>${esc(r.ph)} · ${phoBy([r.ph])}</small></figure><h2>${w.full}</h2><p class="rct">${sent(w.t)}</p><small class="rcr">자료: ${esc(r.src)}</small></div>
+    const n = ID[i], r = R[n], w = WD[n], lb = k => `<button class="lb" data-k="${k}">듣기</button>`; box.setAttribute('aria-label', (w.full || n) + ' 이야기');
+    box.innerHTML = `<div class="rcs"><div class="rcl"><figure class="rcp"><img src="photo/${r.ph.replace(/ /g, '_')}.webp" alt="${esc(r.ph)}" draggable="false"><small>${esc(r.ph)} · ${phoBy([r.ph])}</small></figure><h2>${w.full || flagI(n, 'sm') + n}</h2><p class="rct">${sent(w.t)}</p><small class="rcr">자료: ${esc(r.src)}</small></div>
       <div class="kq">${r.t.map(([t, x], k) => `<details${k ? '' : ' open'}><summary>${esc(t)}</summary><p>${sent(esc(x))}</p>${lb(k)}</details>`).join('')}<details><summary>낱말 풀이</summary><dl>${r.w.map(([a, c]) => `<dt>${esc(a)}</dt><dd>${esc(c)}</dd>`).join('')}</dl></details><div class="thk"><h3>함께 생각해요</h3><p>${esc(r.q)}</p>${lb('q')}</div></div></div>
-      <div class="bts"><button class="bw" data-c="prev" ${i ? '' : 'disabled'}>‹ 앞</button><button class="bw" data-x>닫기</button><button class="bd" data-c="next" ${i < RTID.length - 1 ? '' : 'disabled'}>다음 ›</button></div>`;
+      <div class="bts"><button class="bw" data-c="prev" ${i ? '' : 'disabled'}>‹ 앞</button><button class="bw" data-x>닫기</button><button class="bd" data-c="next" ${i < ID.length - 1 ? '' : 'disabled'}>다음 ›</button></div>`;
     box.focus({ preventScroll: true });
   };
   box.addEventListener('click', e => {
-    const b = e.target.closest('button'); if (!b || b.disabled) return; const { k, c } = b.dataset, r = RICH[RTID[i]];
-    if ('x' in b.dataset) { hush(); o.remove(); if (RTID[i] !== TR) { TR = RTID[i]; go('trip'); } return; }
+    const b = e.target.closest('button'); if (!b || b.disabled) return; const { k, c } = b.dataset, r = R[ID[i]];
+    if ('x' in b.dataset) { hush(); o.remove(); if (R === RICH && ID[i] !== TR) { TR = ID[i]; go('trip'); } return; }
     if (c) { hush(); i += c === 'next' ? 1 : -1; SFX.tap(); draw(); return; }
     if (!G.sound) { toast('소리가 꺼져 있어요. 부모님 설정에서 켤 수 있어요.'); return; } if (noKo()) { toast('이 기기에 한국어 목소리가 없어요'); return; }
     speak(k === 'q' ? r.q : r.t[k].join('. '), true);
@@ -2513,13 +2581,13 @@ function openCard(id, L = ALLC) {
   let i = L.indexOf(id); const o = overlay('', 'ecard'), box = o.firstChild; box.setAttribute('aria-label', '나라 카드');
   const draw = () => {
     const id = L[i], w = WD[id];
-    box.innerHTML = `<div class="e c ctc">${spotArt(w.pl, 1)}<small class="cap">${w.pl}</small><div class="ctn">${flagI(id)}<b class="hw wd sm${id.length > 8 ? ' l9' : id.length > 5 ? ' l6' : ''}">${id}</b></div><div class="cinf"><span>수도${big(w.cap)}</span><span>대륙<b>${w.co}</b></span><span>인사말${big(w.hi)}<i>(${w.la})</i></span></div><p class="why">${sent(w.t)}</p>${LIS('듣기', '', 'data-c="hear"')}</div>
+    box.innerHTML = `<div class="e c ctc">${spotArt(w.pl, 1)}<small class="cap">${w.pl}</small><div class="ctn">${flagI(id)}<b class="hw wd sm${id.length > 8 ? ' l9' : id.length > 5 ? ' l6' : ''}">${id}</b></div><div class="cinf"><span>수도${big(w.cap)}</span><span>대륙<b>${w.co}</b></span><span>인사말${big(w.hi)}<i>(${w.la})</i></span></div><p class="why">${sent(w.t)}</p><div class="ntb">${LIS('듣기', '', 'data-c="hear"')}${NAT[id] ? '<button class="lis nmr" data-c="nat">더 읽기 ›</button>' : ''}</div></div>
       <div class="bts"><button class="bw" data-c="prev" ${i ? '' : 'disabled'}>‹ 앞</button><button class="bw" data-x>닫기</button><button class="bd" data-c="next" ${i < L.length - 1 ? '' : 'disabled'}>다음 ›</button></div>`;
   };
   box.addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b || b.disabled) return;
     if ('x' in b.dataset) { hush(); o.remove(); return; }
-    const c = b.dataset.c; if (c === 'hear') sayId(L[i]); else if (c) { i += c === 'next' ? 1 : -1; draw(); speak(plain(L[i])); }
+    const c = b.dataset.c; if (c === 'hear') sayId(L[i]); else if (c === 'nat') { SFX.tap(); openRich(L[i], NAT); } else if (c) { i += c === 'next' ? 1 : -1; draw(); speak(plain(L[i])); }
   });
   draw(); speak(plain(L[i])); P.cnt.card++; checkBadges(); saveP();
 }
