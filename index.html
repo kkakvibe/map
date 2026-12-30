@@ -677,6 +677,7 @@ html body .st-b{padding-bottom:3px!important}html body .st-b>button:not([hidden]
 /*fx>*/header .ori:not(#x#y#z){overflow:visible!important}header .ori:not(#x#y#z)::before{content:"";position:absolute;inset:-4px -5px;z-index:0}header .ori:not(#x#y#z){position:relative!important}html body header .avtag.avtag{font-size:max(12px,calc(12*var(--px,1px)))}.how li,.how dt,.how dd{font-size:max(14px,.95em)}/*<fx*/
 /*fy>*/#app{word-break:keep-all;overflow-wrap:break-word}#toast,.toast,.ctoast{word-break:keep-all;overflow-wrap:break-word}.map text{letter-spacing:0}.mybox .myl{font-size:14px}/*<fy*/
 /*fz>*/@media(orientation:portrait) and (min-width:600px){#app .gm .qa .ask2{font-size:calc(27*var(--px))}#app .gm .op.tx:not(:has(~.aftp)) button{font-size:calc(34*var(--px))}#app .gm .op.lg:not(:has(~.aftp)) button{font-size:calc(28*var(--px))}}@media(orientation:portrait) and (min-width:600px){#app .gm:not(.lb) .aftp .why{font-size:calc(22*var(--px));line-height:1.5}#app .gm:not(.lb) .aftp .why>b{font-size:calc(26*var(--px))}#app .gm .op.tx:has(~.aftp) button,#app .gm .op.lg:has(~.aftp) button,#app .gm .op.pcs:has(~.aftp) button{font-size:calc(25*var(--px))}}@media(orientation:portrait) and (min-width:600px){#app .chips.vc button{font-size:calc(21*var(--px));min-height:calc(48*var(--px))}#app .pl strong{font-size:calc(21*var(--px))}}@media(orientation:landscape) and (min-height:600px){#app .chips.vc{gap:calc(11*var(--px));justify-content:center}#app .chips.vc button{font-size:calc(23*var(--px));min-height:calc(54*var(--px))}#app .vz .pan>.ask2{font-size:calc(25*var(--px))}}/*<fz*/
+/*ga>*/@media(orientation:portrait) and (max-width:599px){body.res-on #app:not(.resbk) .resultPlus:has(.rpW>:nth-child(5)){gap:6px;padding-top:12px}body.res-on #app:not(.resbk) .resultPlus:has(.rpW>:nth-child(5)) .rpHero>:is(svg,.hface,.avatar,img){width:88px}}@media(orientation:landscape) and (min-height:600px){body.res-on #app:not(.resbk) .resultPlus:has(.rpW>:nth-child(5)){gap:7px;padding-top:12px}}/*<ga*/
 </style>
 </head>
 <body>
@@ -684,7 +685,7 @@ html body .st-b{padding-bottom:3px!important}html body .st-b>button:not([hidden]
 <div id="toast" role="status" hidden></div>
 <script>
 'use strict';
-const VERSION = 'v26.12.30.18.15';
+const VERSION = 'v26.12.30.19.13';
 // 씨앗이 같으면 같은 차례
 function seeded(seed) {
   let h = 1779033703 ^ String(seed).length;
@@ -1719,7 +1720,7 @@ const FLD = .00714, dens = r => PPN[r] / KM2[r] * FLD; // 축구장 하나(105 m
 const denT = r => (d => d < 1.5 ? '한 명쯤' : `${Math.round(d)}명쯤`)(dens(r));
 const WXID = {};
 WX_.split('\n').forEach(l => {
-  const [g, id, ask, ans, o, t, h] = l.split('|'), kr = ['fl', 'warm', 'rain', 'ppl', 'full'].includes(g), w = { st: kr ? 12 : 13, wx: g, n: id.replace('/', ': '), ask, ans, o: o ? o.split(',') : [], t, h, src: WXSRC[g] };
+  const [g, id, ask, ans, o, t, h] = l.split('|'), kr = ['fl', 'warm', 'rain', 'ppl', 'full'].includes(g), w = { st: kr ? 12 : 13, wx: g, n: id.startsWith('사람/') ? `${id.slice(3)} 사람 수` : id.replace('/', ': '), ask, ans, o: o ? o.split(',') : [], t, h, src: WXSRC[g] };
   if (g === 'fl') { w.fk = id.split('/')[0]; w.ask = `${w.fk === '벚꽃' ? '벚꽃이 다음으로 필' : '단풍이 다음으로 들'} 곳은 어디일까요?`; }
   if (g === 'warm') { w.m = +ask; w.ask = !w.m ? '같은 날, 어디가 더 따뜻할까요?' : w.m === 1 ? '한겨울 아침, 어디가 덜 추울까요?' : '한여름에 어디가 더 더울까요?'; w.pair = w.o; w.o = [...w.o, '비슷해요']; }
   if (g === 'full') { const [a, b] = w.o, hi = ans === '비슷해요' ? '' : ans, lo = hi === a ? b : a; w.pair = w.o; w.o = [...w.o, '비슷해요']; w.ask = '같은 크기의 땅에 사람이 더 많은 곳은 어디일까요?'; w.h = '점의 수만 보지 말고 얼마나 붙어 있는지 봐요'; w.t = `축구장 하나 넓이에 ${a}${josa(a, '은')} ${denT(a)}, ${b}${josa(b, '은')} ${denT(b)} 살아요. ${hi ? KM2[lo] > KM2[hi] ? `땅은 ${lo}${josa(lo, '이')} 더 넓지만 사람은 ${hi}에 더 빽빽하게 모여 살아요.` : `${hi}에 더 빽빽하게 모여 살아요.` : '땅 넓이도 사람 수도 비슷해요.'}`; }
@@ -3026,7 +3027,7 @@ const callName = n => { const c = n.charCodeAt(n.length - 1) - 0xAC00; return n 
 function vReward() {
   const r = lastReward, g = r.g, rate = P.rate, solo = !r.miss, gname = `<b>${esc(r.lab)}</b>`;
   const what = `${gname} · ${solo ? '하나도 안 틀렸어.' : `다시 고르기 ${r.miss}번`}`, pz = g.k === 'puz', wrong = g.qs.filter(q => q.miss);
-  const notes = [r.why, r.first && `지도에 ${rn(g.rg)}${josa(rn(g.rg), '이')} 색칠됐어요! 여행한 곳 ${TRIPN()} / 16`, wrong.length && !pz && '틀린 문제는 다시 풀기에 모아 뒀어요', r.give && r.earned < 3 && '한 번도 안 틀리면 별 3개를 받아요'].filter(Boolean);
+  const notes = [r.why, r.first && `지도에 ${rn(g.rg)}${josa(rn(g.rg), '이')} 색칠됐어요! 여행한 곳 ${TRIPN()} / 16`, wrong.length && !pz && '틀린 문제는 다시 풀기에 모아 뒀어요', r.give && r.earned < 3 && '한 번도 안 틀리면 별 3개를 받아요'].filter(Boolean);
   if (!notes.length) notes.push(TALK[cur().animal][1]);
   const got = [...r.newFriends.map(f => `<div class="gotf"><div class="stamp big${f.gold ? ' gold' : ''}">${friendSVG(f.t, 76, f.r, f.gold)}</div><span>${f.gold ? '반짝 도장! ' : ''}새 도장 <b>${esc(friendName(f.t, f.r))}</b>를 만났어요!<small>${f.done ? `지역 친구 ${PIECES.length}명을 다 모았어요! 다음은 ${esc(roundName(f.r + 1).trim())} 친구들이에요` : ''}</small></span></div>`),
     r.tierUp && `<p>새 칭호 <b>${r.tierUp}</b></p>`, r.friend && `<p>새 캐릭터 <b>${r.friend}</b></p>`].filter(Boolean);
