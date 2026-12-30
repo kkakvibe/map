@@ -675,6 +675,7 @@ html body .st-b{padding-bottom:3px!important}html body .st-b>button:not([hidden]
 :root{--ra:#5A6B0C;--rs:#eef2da;--rb:#ccd69c}
 .tnote{display:block;font-size:.8em!important;font-weight:600!important;line-height:1.35;opacity:.82;word-break:keep-all}
 /*fx>*/header .ori:not(#x#y#z){overflow:visible!important}header .ori:not(#x#y#z)::before{content:"";position:absolute;inset:-4px -5px;z-index:0}header .ori:not(#x#y#z){position:relative!important}html body header .avtag.avtag{font-size:max(12px,calc(12*var(--px,1px)))}.how li,.how dt,.how dd{font-size:max(14px,.95em)}/*<fx*/
+/*fy>*/#app{word-break:keep-all;overflow-wrap:break-word}#toast,.toast,.ctoast{word-break:keep-all;overflow-wrap:break-word}.map text{letter-spacing:0}.mybox .myl{font-size:14px}/*<fy*/
 </style>
 </head>
 <body>
@@ -682,7 +683,7 @@ html body .st-b{padding-bottom:3px!important}html body .st-b>button:not([hidden]
 <div id="toast" role="status" hidden></div>
 <script>
 'use strict';
-const VERSION = 'v26.12.30.16.42';
+const VERSION = 'v26.12.30.17.18';
 // 씨앗이 같으면 같은 차례
 function seeded(seed) {
   let h = 1779033703 ^ String(seed).length;
@@ -1863,11 +1864,13 @@ function landG({ hi = '', ok = '', label = () => false, act = '', out = [] }) {
     ${LIDS.filter(label).map(n => `<text x="${LAT[n][0]}" y="${LAT[n][1]}" font-size="16" class="lab" style="fill:${{ 산맥: '#6B4526', 산: '#6B4526', 강: '#125A99', 평야: '#446E12', 바다: '#2F6E8E', 섬: '#7A5200' }[WD[n].ld]}">${n}</text>`).join('')}${act === 'land' ? lab(757, 197, '독도', 14) : ''}</g>`;
 }
 const landMap = o => korea({ fill: () => '#F1F3E2', label: () => false, sea: false, extra: landG(o) });
+// 이름이 겹치면 땅이 넓은 곳만 남겨요. 빠진 곳은 아래 단추로 고를 수 있어요
+function labFit(l) { const on = []; return [...l].sort((a, b) => b.top - a.top || b.area - a.area).filter(o => { const w = o.t.length * o.f * .5, h = o.f * .6; if (!o.top && on.some(q => Math.abs(q.x - o.x) < q.w + w && Math.abs(q.y - o.y) < q.h + h)) return false; on.push({ x: o.x, y: o.y, w, h }); return true; }); }
 // 시·도 하나를 크게: 둘레는 흐리게
 function zoomSd(sd, { fill, label = () => true, act = '', sel = '' }) {
   const b = SD[sd].b, l = MUL[sd], w = Math.max(b[2] - b[0], b[3] - b[1]), fs = Math.max(w * .034, .5);
   return `<svg class="map" viewBox="${vb(b)}" role="img" aria-label="${sd} 지도">${NKP()}${GEO.sd.map(([n, d]) => n === sd ? '' : `<path d="${d}" class="nb"/>`).join('')}${l.map(k => `<path d="${MU[k].d}" fill="${fill(k)}" class="mu" ${act ? `data-act="${act}" data-r="${k}"` : ''}/>`).join('')}${sel ? `<path d="${MU[sel].d}" class="sel"/>` : ''}
-    ${l.map(k => { if (!label(k)) return ''; const m = MU[k], t = P?.nm === 'short' && l.length > 1 && m.n.length > 2 ? m.n.slice(0, -1) : m.n; return `<text x="${m.x}" y="${m.y + fs * .35}" font-size="${Math.min(fs, Math.max(fs * .62, (m.b[2] - m.b[0]) / t.length * .95)).toFixed(2)}" class="lab">${t}</text>`; }).join('')}</svg>`;
+    ${labFit(l.filter(k => label(k)).map(k => { const m = MU[k], t = P?.nm === 'short' && l.length > 1 && m.n.length > 2 ? m.n.slice(0, -1) : m.n, w = m.b[2] - m.b[0]; return { t, x: m.x, y: m.y, f: Math.min(fs * 1.15, Math.max(fs * .8, w / t.length * .95)), top: k === sel, area: w * (m.b[3] - m.b[1]) }; })).map(o => `<text x="${o.x}" y="${o.y + o.f * .35}" font-size="${o.f.toFixed(2)}" class="lab">${o.t}</text>`).join('')}</svg>`;
 }
 // 큰 바다와 대륙. hi 색칠할 것, out 틀리게 누른 것, label(이름) 이름을 쓸지
 const COC = { 아시아: '#F2D98B', 유럽: '#C9B6E4', 아프리카: '#F4B183', 북아메리카: '#A9D08E', 남아메리카: '#8CC79A', 오세아니아: '#F0A3B5' }, OTC = { 304: '북아메리카', 630: '북아메리카', 238: '남아메리카', 732: '아프리카', 540: '오세아니아', 408: '아시아', 275: '아시아', x174: '유럽' };
