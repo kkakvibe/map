@@ -674,6 +674,7 @@ html body .st-b{padding-bottom:3px!important}html body .st-b>button:not([hidden]
 /* 부모님 기록 화면 끝 */
 :root{--ra:#5A6B0C;--rs:#eef2da;--rb:#ccd69c}
 .tnote{display:block;font-size:.8em!important;font-weight:600!important;line-height:1.35;opacity:.82;word-break:keep-all}
+/*fx>*/header .ori:not(#x#y#z){overflow:visible!important}header .ori:not(#x#y#z)::before{content:"";position:absolute;inset:-4px -5px;z-index:0}header .ori:not(#x#y#z){position:relative!important}html body header .avtag.avtag{font-size:max(12px,calc(12*var(--px,1px)))}.how li,.how dt,.how dd{font-size:max(14px,.95em)}/*<fx*/
 </style>
 </head>
 <body>
@@ -681,7 +682,7 @@ html body .st-b{padding-bottom:3px!important}html body .st-b>button:not([hidden]
 <div id="toast" role="status" hidden></div>
 <script>
 'use strict';
-const VERSION = 'v26.12.29.21.11';
+const VERSION = 'v26.12.30.16.42';
 // 씨앗이 같으면 같은 차례
 function seeded(seed) {
   let h = 1779033703 ^ String(seed).length;
