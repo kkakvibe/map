@@ -678,6 +678,7 @@ html body .st-b{padding-bottom:3px!important}html body .st-b>button:not([hidden]
 /*fy>*/#app{word-break:keep-all;overflow-wrap:break-word}#toast,.toast,.ctoast{word-break:keep-all;overflow-wrap:break-word}.map text{letter-spacing:0}.mybox .myl{font-size:14px}/*<fy*/
 /*fz>*/@media(orientation:portrait) and (min-width:600px){#app .gm .qa .ask2{font-size:calc(27*var(--px))}#app .gm .op.tx:not(:has(~.aftp)) button{font-size:calc(34*var(--px))}#app .gm .op.lg:not(:has(~.aftp)) button{font-size:calc(28*var(--px))}}@media(orientation:portrait) and (min-width:600px){#app .gm:not(.lb) .aftp .why{font-size:calc(22*var(--px));line-height:1.5}#app .gm:not(.lb) .aftp .why>b{font-size:calc(26*var(--px))}#app .gm .op.tx:has(~.aftp) button,#app .gm .op.lg:has(~.aftp) button,#app .gm .op.pcs:has(~.aftp) button{font-size:calc(25*var(--px))}}@media(orientation:portrait) and (min-width:600px){#app .chips.vc button{font-size:calc(21*var(--px));min-height:calc(48*var(--px))}#app .pl strong{font-size:calc(21*var(--px))}}@media(orientation:landscape) and (min-height:600px){#app .chips.vc{gap:calc(11*var(--px));justify-content:center}#app .chips.vc button{font-size:calc(23*var(--px));min-height:calc(54*var(--px))}#app .vz .pan>.ask2{font-size:calc(25*var(--px))}}/*<fz*/
 /*ga>*/@media(orientation:portrait) and (max-width:599px){body.res-on #app:not(.resbk) .resultPlus:has(.rpW>:nth-child(5)){gap:6px;padding-top:12px}body.res-on #app:not(.resbk) .resultPlus:has(.rpW>:nth-child(5)) .rpHero>:is(svg,.hface,.avatar,img){width:88px}}@media(orientation:landscape) and (min-height:600px){body.res-on #app:not(.resbk) .resultPlus:has(.rpW>:nth-child(5)){gap:7px;padding-top:12px}}/*<ga*/
+/*gb>*/@media(orientation:landscape) and (max-height:500px){ body.res-on #app .resultPlus:has(>:is(.award-strip,.nzgf)):has(>.nzwl){display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-content:start}body.res-on #app .resultPlus:has(>:is(.award-strip,.nzgf))>*{grid-column:1/-1}body.res-on #app .resultPlus:has(>:is(.award-strip,.nzgf))>:is(.nzwl,.award-strip,.nzgf:not([open])){grid-column:auto!important;min-width:0;align-self:stretch;overflow:hidden}body.res-on #app:not(.resbk) .resultPlus{width:min(780px,95vw)!important}body.res-on #app .rpW{gap:6px}body.res-on #app .rpW button{min-height:40px;padding:3px 9px;font-size:15px}body.res-on #app .rpW button .th{width:28px;height:28px}body.res-on #app .rpCoach{padding:7px 10px;gap:5px}body.res-on #app .rpCoach small{display:none}body.res-on #app:not(.resbk) .rpActions button,body.res-on #app:not(.resbk) .rpActions .rpBack{min-height:46px}}/*<gb*/
 </style>
 </head>
 <body>
@@ -685,7 +686,7 @@ html body .st-b{padding-bottom:3px!important}html body .st-b>button:not([hidden]
 <div id="toast" role="status" hidden></div>
 <script>
 'use strict';
-const VERSION = 'v26.12.30.19.13';
+const VERSION = 'v26.12.30.19.30';
 // 씨앗이 같으면 같은 차례
 function seeded(seed) {
   let h = 1779033703 ^ String(seed).length;
