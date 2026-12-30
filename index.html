@@ -676,6 +676,7 @@ html body .st-b{padding-bottom:3px!important}html body .st-b>button:not([hidden]
 .tnote{display:block;font-size:.8em!important;font-weight:600!important;line-height:1.35;opacity:.82;word-break:keep-all}
 /*fx>*/header .ori:not(#x#y#z){overflow:visible!important}header .ori:not(#x#y#z)::before{content:"";position:absolute;inset:-4px -5px;z-index:0}header .ori:not(#x#y#z){position:relative!important}html body header .avtag.avtag{font-size:max(12px,calc(12*var(--px,1px)))}.how li,.how dt,.how dd{font-size:max(14px,.95em)}/*<fx*/
 /*fy>*/#app{word-break:keep-all;overflow-wrap:break-word}#toast,.toast,.ctoast{word-break:keep-all;overflow-wrap:break-word}.map text{letter-spacing:0}.mybox .myl{font-size:14px}/*<fy*/
+/*fz>*/@media(orientation:portrait) and (min-width:600px){#app .gm .qa .ask2{font-size:calc(27*var(--px))}#app .gm .op.tx:not(:has(~.aftp)) button{font-size:calc(34*var(--px))}#app .gm .op.lg:not(:has(~.aftp)) button{font-size:calc(28*var(--px))}}@media(orientation:portrait) and (min-width:600px){#app .gm:not(.lb) .aftp .why{font-size:calc(22*var(--px));line-height:1.5}#app .gm:not(.lb) .aftp .why>b{font-size:calc(26*var(--px))}#app .gm .op.tx:has(~.aftp) button,#app .gm .op.lg:has(~.aftp) button,#app .gm .op.pcs:has(~.aftp) button{font-size:calc(25*var(--px))}}@media(orientation:portrait) and (min-width:600px){#app .chips.vc button{font-size:calc(21*var(--px));min-height:calc(48*var(--px))}#app .pl strong{font-size:calc(21*var(--px))}}@media(orientation:landscape) and (min-height:600px){#app .chips.vc{gap:calc(11*var(--px));justify-content:center}#app .chips.vc button{font-size:calc(23*var(--px));min-height:calc(54*var(--px))}#app .vz .pan>.ask2{font-size:calc(25*var(--px))}}/*<fz*/
 </style>
 </head>
 <body>
@@ -683,7 +684,7 @@ html body .st-b{padding-bottom:3px!important}html body .st-b>button:not([hidden]
 <div id="toast" role="status" hidden></div>
 <script>
 'use strict';
-const VERSION = 'v26.12.30.17.18';
+const VERSION = 'v26.12.30.18.15';
 // 씨앗이 같으면 같은 차례
 function seeded(seed) {
   let h = 1779033703 ^ String(seed).length;
@@ -2747,13 +2748,14 @@ function vVisit() {
   return `${header()}<div class="scroll en0"><div class="e g">${W ? eTop('세계', 'v-top', `${sd} · 가 본 나라 ${visW(sd)} / ${coN(sd)}`) : eTop('우리나라', 'v-top', `${rn(sd)} · 가 본 곳 ${visSd(sd)} / ${MUL[sd].length}`)}<div class="two vz">${mapB(W ? world({ fill: vwfill, act: 'vct', box: k ? boxOf(vkN(k)) : CONT[sd].join(' '), dots: k ? [WD[vkN(k)].no] : [] }) : zoomSd(sd, { fill: vfill, act: 'vmu', sel: k }))}
     <div class="rgt">${!k ? `<div class="pan"><b class="ask2">${W ? '다녀온 나라를 눌러요' : '지도에서 다녀온 곳을 눌러요'}</b><div class="chips vc">${(W ? VCID.filter(c => WD[c].co === sd).sort((a, b) => a.localeCompare(b, 'ko')).map(c => VW + '/' + c) : MUL[sd]).map(x => `<button class="${visN(x) ? 'm2' : ''}" data-act="vmu" data-r="${x}">${vkN(x)}</button>`).join('')}</div></div>` : `<div class="pan vlist"><b class="rn2">${W ? flagI(vkN(k)) : ""}${vkN(k)}</b>${l.length ? l.map(v => `<button class="vrow" data-act="v-edit" data-id="${v.id}">${v.ph ? `<img class="vph" data-ph="${esc(phKey(v.id))}" alt="">` : pic(v.i)}<span><b>${esc(v.t || '다녀왔어요')}</b><small>${vdate(v.d)}</small></span></button>`).join('') : '<small>아직 적은 것이 없어요</small>'}</div><button class="next" data-act="v-new">${l.length ? '+ 또 다녀왔어요' : '+ 다녀왔어요'}</button>`}</div></div></div></div>${tabs()}`;
 }
+const VICN = { beach: '바다', mountain: '산', castle: '성', train: '기차', tent: '캠핑', snow: '눈', flower: '꽃', swim: '물놀이', boat: '배', noodle: '음식', park: '놀이공원', heart: '하트' };
 // 다녀온 곳 적기. k가 없으면 시·도와 시·군·구부터 골라요
 function visBox(k, old) {
   const now = new Date(), ym = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}`; let ic = old?.i || VICO[0], ph = null, del = false, W = k ? isW(k) : visAt === 1, SD0 = W ? Object.keys(CONT) : RIDS, sub = x => W ? VCID.filter(c => WD[c].co === x).sort((a, b) => a.localeCompare(b, 'ko')).map(c => VW + '/' + c) : MUL[x], sd = k ? '' : VS?.sd || SD0[W ? 0 : RIDS.indexOf('서울')];
   const opt = (l, v, f = x => x) => l.map(x => `<option value="${x}" ${x === v ? 'selected' : ''}>${f(x)}</option>`).join('');
   const o = overlay(`<h2>${k ? `${vkN(k)}에 다녀왔어요` : W ? '어느 나라에 다녀왔나요?' : '어디에 다녀왔나요?'}</h2>${k ? '' : `<div class="vsel"><select id="v-sd" aria-label="${W ? '대륙' : '시·도'}">${opt(SD0, sd, W ? x => x : rn)}</select><select id="v-mu" aria-label="${W ? '나라' : '시·군·구'}">${opt(sub(sd), '', vkN)}</select></div>`}
     <label class="myl">언제<input id="v-d" class="tin" type="month" max="${ym}" value="${esc(old ? old.d : ym)}"></label><label class="myl">무엇을 했나요?<input id="v-t" class="tin" maxlength="40" value="${esc(old?.t || '')}" placeholder="${W ? '예: 괌 바다에서 놀았어요' : '예: 바다에서 수영했어요'}" autocomplete="off"></label>
-    <div class="vic" role="group" aria-label="그림 고르기">${VICO.map(p => `<button data-ic="${p}" class="${p === ic ? 'on' : ''}" aria-pressed="${p === ic}">${pic(p)}</button>`).join('')}</div>
+    <div class="vic" role="group" aria-label="그림 고르기">${VICO.map(p => `<button data-ic="${p}" aria-label="${VICN[p]}" class="${p === ic ? 'on' : ''}" aria-pressed="${p === ic}">${pic(p)}</button>`).join('')}</div>
     <div class="vpb"><img id="v-im" alt="" hidden><label class="wh" for="v-f">${ico(G_ICON.cam)} <span id="v-fl">사진 넣기</span></label><input id="v-f" type="file" accept="image/*" hidden><button class="wh" id="v-fx" hidden>사진 빼기</button></div><p class="hint">${W && !k ? '괌·사이판·하와이는 미국에, 홍콩·마카오는 중국에 적어요.<br>' : ''}글과 사진은 이 기기 안에만 저장돼요.</p>
     <div class="bts">${old ? '<button class="bw" data-del>지우기</button>' : ''}<button class="bw" data-x>취소</button><button class="bd" data-ok>저장</button></div>`, 'mybox');
   const $ = s => o.querySelector(s), show = v => { $('#v-im').hidden = $('#v-fx').hidden = !v; if (v) $('#v-im').src = v; $('#v-fl').textContent = v ? '사진 바꾸기' : '사진 넣기'; };
