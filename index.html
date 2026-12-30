@@ -187,6 +187,9 @@ body{background-image:none}
 .ov .kq p{margin:0;font-size:max(17px,calc(20*var(--px)));line-height:1.65;font-weight:500;word-break:keep-all;color:#333A24}.kq .lb{display:block;margin:calc(8*var(--px)) 0 calc(12*var(--px)) auto;font-size:max(15px,calc(17*var(--px)));font-weight:800;background:#E6EAD6;border-radius:99px;padding:0 18px;min-height:44px;color:#4A5236}.kq dl{margin:0 0 calc(14*var(--px));display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;font-size:max(16px,calc(19*var(--px)));line-height:1.5}.kq dt{font-weight:800;color:#1F6F62}.kq dd{margin:0;word-break:keep-all}.kq .thk{background:#DDF0EB;border-color:#B9DDD3;padding-top:calc(12*var(--px))}
 .fact .mr{display:block;font-style:normal;color:var(--pri);font-weight:800;font-size:max(15px,calc(17*var(--px)))}.fcq>div{padding-top:calc(12*var(--px))}
 .ntb{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}.rcd h2:has(.flg){display:flex;align-items:center;gap:10px}
+
+.vlist.mu{padding:0;overflow:hidden;gap:calc(8*var(--px));align-items:stretch;padding-bottom:calc(10*var(--px))}.muf{position:relative;flex:1 1 calc(150*var(--px));min-height:calc(110*var(--px))}.muf img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.muf .rn2{position:absolute;left:14px;bottom:8px;margin:0;color:#fff;font-size:max(24px,calc(30*var(--px)));text-shadow:0 1px 6px #000b,0 0 2px #000}.mud{display:flex;gap:10px;align-items:center;justify-content:space-between;padding:0 calc(12*var(--px));text-align:left}.mud p{margin:0;font-size:max(16px,calc(18*var(--px)));font-weight:600;line-height:1.4;word-break:keep-all}.mum{flex:none;min-height:44px;border-radius:99px;background:#E6EAD6;color:#4A5236;font-weight:800;font-size:max(16px,calc(18*var(--px)));padding:0 18px}.vlist.mu .vrow{width:auto;margin:0 calc(12*var(--px));flex:none}.vlist.mu.has .muf{flex:0 0 calc(104*var(--px));min-height:0}
+@media(orientation:landscape){.vlist.mu.has .muf{flex:1 1 calc(104*var(--px))}}@media(max-height:700px){.vlist.mu .muf,.vlist.mu.has .muf{flex-basis:84px;min-height:84px}}
 /* 지역 이야기 모양 끝 */
 .ov{position:fixed;inset:0;background:#0007;display:flex;align-items:center;justify-content:center;z-index:30}
 .ov .box{width:min(calc(460*var(--u)),92%);max-height:92%;overflow:auto;border-radius:calc(28*var(--px));background:linear-gradient(var(--hdbg),#fff 44%);border:calc(2*var(--px)) solid #fff;box-shadow:0 calc(5*var(--px)) #D3DDAE,0 calc(18*var(--px)) calc(34*var(--px)) #3c201230;padding:calc(24*var(--u));text-align:center;display:flex;flex-direction:column;gap:calc(14*var(--u))}.ov h2{margin:0;font-size:calc(25*var(--u))}.ov p{margin:0;color:var(--muted);font-size:calc(17*var(--u))}
@@ -686,7 +689,7 @@ html body .st-b{padding-bottom:3px!important}html body .st-b>button:not([hidden]
 <div id="toast" role="status" hidden></div>
 <script>
 'use strict';
-const VERSION = 'v26.12.30.19.30';
+const VERSION = 'v26.12.30.23.33';
 // 씨앗이 같으면 같은 차례
 function seeded(seed) {
   let h = 1779033703 ^ String(seed).length;
@@ -2561,18 +2564,30 @@ const NAT_ = `@대한민국|경복궁 광화문|영어 위키백과, 유네스�
 놀라운 이야기|커피를 150년 동안 세계에서 가장 많이 길러 왔어요. 나라 이름은 붉은 물감을 얻던 나무 이름에서 왔다고 보아요. 수도 브라질리아는 계획을 세워 새로 만든 도시예요. 1960년에 문을 열었어요.
 *우림=비가 많이 와서 나무가 빽빽한 숲/카니발=거리에서 춤과 음악을 즐기는 큰 축제/수도=나라의 중심이 되는 도시
 ?도시를 새로 만든다면 무엇을 한가운데에 두고 싶나요?`;
+const MUR_ = `@경기/수원시|수원 화성|수원시 누리집, 한국민족문화대백과사전, 국가유산포털|물이 많은 고을에 임금님이 성을 쌓았어요.
+이름의 뜻|수원의 옛 이름은 ‘매홀’이에요. ‘매’는 물, ‘홀’은 고을을 뜻해요. 그래서 ‘물고을’이라는 뜻으로 보아요. 지금 이름에도 물을 뜻하는 한자가 들어 있어요.
+자랑거리: 수원 화성|정조 임금 때 쌓은 성이에요. 1794년에 시작해서 1796년에 완성했어요. 무거운 돌은 거중기라는 기계로 들어 올렸어요. 1997년에는 유네스코 세계유산이 되었어요.
+옛이야기: 아버지를 그리워한 임금|정조는 일찍 돌아가신 아버지를 늘 그리워했어요. 그래서 아버지의 무덤을 수원 가까운 곳으로 옮겼어요. 그 뒤 팔달산 아래에 새 고을을 만들고 성을 쌓았어요.
+*고을=옛날에 여러 마을을 묶어 부르던 말/거중기=도르래로 무거운 물건을 들어 올리는 기계
+?우리 고장을 지키는 성을 쌓는다면 어떤 모양이 좋을까요?
+@경기/이천시|이천쌀|한국민족문화대백과사전, 지역문화백과, 경기도 누리집|쌀과 도자기로 이름난 고장이에요.
+이름의 뜻|고려를 세운 왕건이 큰 냇물을 건너야 했어요. 이때 서목이라는 사람이 길을 도와주었어요. 그래서 ‘큰 내를 건너 이로웠다’는 뜻을 담아 이천이라고 지었다고 전해요.
+자랑거리: 쌀과 도자기|이천의 쌀은 옛날부터 밥맛이 좋기로 이름났어요. 도자기를 만드는 공방도 아주 많아요. 2010년에는 우리나라에서 처음으로 유네스코 공예 창의도시가 되었어요.
+옛이야기: 사슴을 도와준 서신일|서신일이라는 사람이 들에서 다친 사슴을 만났어요. 사슴을 숨겨 주고 정성껏 돌봐 주었어요. 그날 밤 꿈에 신령님이 나와 고맙다고 했어요. 그 뒤로 서신일의 집안에서 훌륭한 사람이 많이 나왔대요. 서희도 그 집안의 손자예요.
+*공방=물건을 손으로 만드는 작업장/신령님=옛이야기에서 산이나 마을을 지켜 준다는 신
+?다친 동물을 만나면 누구에게 도와 달라고 해야 할까요?`;
 // 지역 이야기: @지역|사진|자료, 제목|글, *낱말=뜻, ?물음 (tools/map/rich.txt)
 const talesOf = s => Object.fromEntries(s.split('@').slice(1).map(b => {
-  const [h, ...l] = b.trim().split('\n'), [n, ph, src] = h.split('|');
-  return [n, { ph, src, t: l.filter(x => !/^[*?]/.test(x)).map(x => x.split('|')), w: l.find(x => x[0] === '*').slice(1).split('/').map(x => x.split('=')), q: l.find(x => x[0] === '?').slice(1) }];
+  const [h, ...l] = b.trim().split('\n'), [n, ph, src, d] = h.split('|');
+  return [n, { ph, src, d, t: l.filter(x => !/^[*?]/.test(x)).map(x => x.split('|')), w: l.find(x => x[0] === '*').slice(1).split('/').map(x => x.split('=')), q: l.find(x => x[0] === '?').slice(1) }];
 }));
-const RICH = talesOf(RICH_), NAT = talesOf(NAT_); // NAT: 나라 이야기 (tools/map/nat.txt)
+const RICH = talesOf(RICH_), NAT = talesOf(NAT_), MUR = talesOf(MUR_); // MUR: 시·군·구 소개 (mu.txt). NAT: 나라 이야기 (tools/map/nat.txt)
 const RTID = Object.keys(RICH);
 function openRich(id, R = RICH) {
   const ID = Object.keys(R); let i = ID.indexOf(id); if (i < 0) return;
   const o = overlay('', 'rcd'), box = o.firstChild; box.tabIndex = -1;
   const draw = () => {
-    const n = ID[i], r = R[n], w = WD[n], lb = k => `<button class="lb" data-k="${k}">듣기</button>`; box.setAttribute('aria-label', (w.full || n) + ' 이야기');
+    const n = ID[i], r = R[n], w = R === MUR ? { full: vkN(n), t: r.d } : WD[n], lb = k => `<button class="lb" data-k="${k}">듣기</button>`; box.setAttribute('aria-label', (w.full || n) + ' 이야기');
     box.innerHTML = `<div class="rcs"><div class="rcl"><figure class="rcp"><img src="photo/${r.ph.replace(/ /g, '_')}.webp" alt="${esc(r.ph)}" draggable="false"><small>${esc(r.ph)} · ${phoBy([r.ph])}</small></figure><h2>${w.full || flagI(n, 'sm') + n}</h2><p class="rct">${sent(w.t)}</p><small class="rcr">자료: ${esc(r.src)}</small></div>
       <div class="kq">${r.t.map(([t, x], k) => `<details${k ? '' : ' open'}><summary>${esc(t)}</summary><p>${sent(esc(x))}</p>${lb(k)}</details>`).join('')}<details><summary>낱말 풀이</summary><dl>${r.w.map(([a, c]) => `<dt>${esc(a)}</dt><dd>${esc(c)}</dd>`).join('')}</dl></details><div class="thk"><h3>함께 생각해요</h3><p>${esc(r.q)}</p>${lb('q')}</div></div></div>
       <div class="bts"><button class="bw" data-c="prev" ${i ? '' : 'disabled'}>‹ 앞</button><button class="bw" data-x>닫기</button><button class="bd" data-c="next" ${i < ID.length - 1 ? '' : 'disabled'}>다음 ›</button></div>`;
@@ -2580,13 +2595,16 @@ function openRich(id, R = RICH) {
   };
   box.addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b || b.disabled) return; const { k, c } = b.dataset, r = R[ID[i]];
-    if ('x' in b.dataset) { hush(); o.remove(); if (R === RICH && ID[i] !== TR) { TR = ID[i]; go('trip'); } return; }
+    if ('x' in b.dataset) { hush(); o.remove(); if (R === RICH && ID[i] !== TR) { TR = ID[i]; go('trip'); } if (R === MUR && ID[i] !== id) { VS = { sd: ID[i].split('/')[0], k: ID[i] }; render(); } return; }
     if (c) { hush(); i += c === 'next' ? 1 : -1; SFX.tap(); draw(); return; }
     if (!G.sound) { toast('소리가 꺼져 있어요. 부모님 설정에서 켤 수 있어요.'); return; } if (noKo()) { toast('이 기기에 한국어 목소리가 없어요'); return; }
     speak(k === 'q' ? r.q : r.t[k].join('. '), true);
   });
   hush(); draw();
 }
+
+// 고장 칸: 소개가 있으면 큰 사진과 한 줄, 다녀온 기록이 있으면 사진을 줄여요
+const muCard = k => { const m = MUR[k]; return `<div class="muf"><img src="photo/${m.ph.replace(/ /g, '_')}.webp" alt="${esc(m.ph)}" draggable="false"><b class="rn2">${vkN(k)}</b></div><div class="mud"><p>${sent(m.d)}</p><button class="mum" data-act="mur" data-r="${k}">더 읽기</button></div>`; };
 /* 지역 이야기 끝 */
 /* 자랑 이야기 */
 const FACT_ = `창덕궁|서울시 내 손안에 서울|1405년에 지은 궁궐이에요. 경복궁의 동쪽에 있어요. 조선의 임금들이 아주 오랫동안 이곳에서 살며 나랏일을 했어요. 건물을 산과 언덕의 모양에 맞추어 지어서 자연과 잘 어울려요. 궁궐 뒤에는 ‘후원’이라는 넓은 정원이 있어요. 연못과 정자, 오래된 나무 사이로 임금과 가족이 거닐던 곳이랍니다.
@@ -2748,7 +2766,7 @@ function vVisit() {
   }
   const { sd, k } = VS, l = k ? [...(P.vis[k] || [])].sort((a, b) => (b.d || '').localeCompare(a.d || '')) : [];
   return `${header()}<div class="scroll en0"><div class="e g">${W ? eTop('세계', 'v-top', `${sd} · 가 본 나라 ${visW(sd)} / ${coN(sd)}`) : eTop('우리나라', 'v-top', `${rn(sd)} · 가 본 곳 ${visSd(sd)} / ${MUL[sd].length}`)}<div class="two vz">${mapB(W ? world({ fill: vwfill, act: 'vct', box: k ? boxOf(vkN(k)) : CONT[sd].join(' '), dots: k ? [WD[vkN(k)].no] : [] }) : zoomSd(sd, { fill: vfill, act: 'vmu', sel: k }))}
-    <div class="rgt">${!k ? `<div class="pan"><b class="ask2">${W ? '다녀온 나라를 눌러요' : '지도에서 다녀온 곳을 눌러요'}</b><div class="chips vc">${(W ? VCID.filter(c => WD[c].co === sd).sort((a, b) => a.localeCompare(b, 'ko')).map(c => VW + '/' + c) : MUL[sd]).map(x => `<button class="${visN(x) ? 'm2' : ''}" data-act="vmu" data-r="${x}">${vkN(x)}</button>`).join('')}</div></div>` : `<div class="pan vlist"><b class="rn2">${W ? flagI(vkN(k)) : ""}${vkN(k)}</b>${l.length ? l.map(v => `<button class="vrow" data-act="v-edit" data-id="${v.id}">${v.ph ? `<img class="vph" data-ph="${esc(phKey(v.id))}" alt="">` : pic(v.i)}<span><b>${esc(v.t || '다녀왔어요')}</b><small>${vdate(v.d)}</small></span></button>`).join('') : '<small>아직 적은 것이 없어요</small>'}</div><button class="next" data-act="v-new">${l.length ? '+ 또 다녀왔어요' : '+ 다녀왔어요'}</button>`}</div></div></div></div>${tabs()}`;
+    <div class="rgt">${!k ? `<div class="pan"><b class="ask2">${W ? '다녀온 나라를 눌러요' : '지도에서 다녀온 곳을 눌러요'}</b><div class="chips vc">${(W ? VCID.filter(c => WD[c].co === sd).sort((a, b) => a.localeCompare(b, 'ko')).map(c => VW + '/' + c) : MUL[sd]).map(x => `<button class="${visN(x) ? 'm2' : ''}" data-act="vmu" data-r="${x}">${vkN(x)}</button>`).join('')}</div></div>` : `<div class="pan vlist${MUR[k] ? l.length ? " mu has" : " mu" : ""}">${MUR[k] ? muCard(k) : `<b class="rn2">${W ? flagI(vkN(k)) : ""}${vkN(k)}</b>`}${l.length ? l.map(v => `<button class="vrow" data-act="v-edit" data-id="${v.id}">${v.ph ? `<img class="vph" data-ph="${esc(phKey(v.id))}" alt="">` : pic(v.i)}<span><b>${esc(v.t || '다녀왔어요')}</b><small>${vdate(v.d)}</small></span></button>`).join('') : MUR[k] ? '' : '<small>아직 적은 것이 없어요</small>'}</div><button class="next" data-act="v-new">${l.length ? '+ 또 다녀왔어요' : '+ 다녀왔어요'}</button>`}</div></div></div></div>${tabs()}`;
 }
 const VICN = { beach: '바다', mountain: '산', castle: '성', train: '기차', tent: '캠핑', snow: '눈', flower: '꽃', swim: '물놀이', boat: '배', noodle: '음식', park: '놀이공원', heart: '하트' };
 // 다녀온 곳 적기. k가 없으면 시·도와 시·군·구부터 골라요
@@ -2790,6 +2808,7 @@ const GACT = {
   vct: (d, el, e) => { const id = ctAt(d, el, e), c = CNO[id]; if (c === '대한민국') { GACT['v-at']({ i: 0 }); return; } if (c) { VS = { sd: WD[c].co, k: VW + '/' + c }; SFX.tap(); go('words'); } else if (OTHER[id]) toast(`${OTHER[id]}${josa(OTHER[id], '이에요')}`); },
   home: d => { homeAt = +d.i; SFX.tap(); go('pick'); },
   play: d => { if (d.off) { toast('틀린 문제가 없어요. 놀이를 하다 틀리면 여기에 모여요!'); return; } if (d.k === 'puz') pzMenu(); else if (d.k === 'atlas' || d.k === 'cult') go(d.k); else startRound(0, d.k); },
+  mur: d => { SFX.tap(); openRich(d.r, MUR); },
   rich: () => { SFX.tap(); openRich(TR); },
   rg: d => { TR = d.r; SFX.tap(); go('trip'); speak(`${WD[TR].full}. ${WD[TR].t}`); },
   ct: (d, el, e) => {
