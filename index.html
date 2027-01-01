@@ -693,7 +693,7 @@ html body .st-b{padding-bottom:3px!important}html body .st-b>button:not([hidden]
 <div id="toast" role="status" hidden></div>
 <script>
 'use strict';
-const VERSION = 'v27.01.01.12.22';
+const VERSION = 'v27.01.01.12.42';
 // 씨앗이 같으면 같은 차례
 function seeded(seed) {
   let h = 1779033703 ^ String(seed).length;
@@ -1874,13 +1874,24 @@ function landG({ hi = '', ok = '', label = () => false, act = '', out = [] }) {
     ${LIDS.filter(label).map(n => `<text x="${LAT[n][0]}" y="${LAT[n][1]}" font-size="16" class="lab" style="fill:${{ 산맥: '#6B4526', 산: '#6B4526', 강: '#125A99', 평야: '#446E12', 바다: '#2F6E8E', 섬: '#7A5200' }[WD[n].ld]}">${n}</text>`).join('')}${act === 'land' ? lab(757, 197, '독도', 14) : ''}</g>`;
 }
 const landMap = o => korea({ fill: () => '#F1F3E2', label: () => false, sea: false, extra: landG(o) });
-// 이름이 겹치면 땅이 넓은 곳만 남겨요. 빠진 곳은 아래 단추로 고를 수 있어요
-function labFit(l) { const on = []; return [...l].sort((a, b) => b.top - a.top || b.area - a.area).filter(o => { const w = o.t.length * o.f * .5, h = o.f * .6; if (!o.top && on.some(q => Math.abs(q.x - o.x) < q.w + w && Math.abs(q.y - o.y) < q.h + h)) return false; on.push({ x: o.x, y: o.y, w, h }); return true; }); }
+// 이름이 겹치면 자기 땅 안에서 조금 옮기고, 그래도 안 되면 글자를 줄여요. 끝까지 겹치면 빼요 (아래 단추로 고를 수 있어요)
+const inMu = (k, x, y) => (inMu.c ||= document.createElement('canvas').getContext('2d')).isPointInPath(inMu[k] ||= new Path2D(MU[k].d), x, y);
+function labFit(l) {
+  const on = [], STEP = [0, .08, -.08, .16, -.16, .24, -.24, .32, -.32].flatMap((a, i, s) => s.map(b => [b, a])).sort((a, b) => Math.hypot(...a) - Math.hypot(...b));
+  return [...l].sort((a, b) => b.top - a.top || a.area - b.area).flatMap(o => {
+    for (const z of [1, .9]) for (const [dx, dy] of STEP) {
+      const f = o.f * z, x = o.x + dx * o.w, y = o.y + dy * o.h, w = o.t.length * f * .5, h = f * .6;
+      if (!o.top && (on.some(q => Math.abs(q.x - x) < q.w + w && Math.abs(q.y - y) < q.h + h) || (dx || dy) && !inMu(o.k, x, y))) continue;
+      on.push({ x, y, w, h }); return [{ ...o, x, y, f }];
+    }
+    return [];
+  });
+}
 // 시·도 하나를 크게: 둘레는 흐리게
 function zoomSd(sd, { fill, label = () => true, act = '', sel = '', span = 0 }) { // span: 작은 고장을 크게 볼 때 글자도 함께 줄여요
   const b = SD[sd].b, l = MUL[sd], w = Math.max(b[2] - b[0], b[3] - b[1]), f0 = Math.max(w * .034, .5), fs = span ? Math.min(f0, span * .034) : f0;
   return `<svg class="map" viewBox="${vb(b)}" role="img" aria-label="${sd} 지도">${NKP()}${GEO.sd.map(([n, d]) => n === sd ? '' : `<path d="${d}" class="nb"/>`).join('')}${l.map(k => `<path d="${MU[k].d}" fill="${fill(k)}" class="mu" ${act ? `data-act="${act}" data-r="${k}"` : ''}/>`).join('')}${sel ? `<path d="${MU[sel].d}" class="sel"/>` : ''}
-    ${labFit(l.filter(k => label(k)).map(k => { const m = MU[k], t = P?.nm === 'short' && l.length > 1 && m.n.length > 2 ? m.n.slice(0, -1) : m.n, w = m.b[2] - m.b[0]; return { t, x: m.x, y: m.y, f: Math.min(fs * 1.15, Math.max(fs * .8, w / t.length * .95)), top: k === sel, area: w * (m.b[3] - m.b[1]) }; })).map(o => `<text x="${o.x}" y="${o.y + o.f * .35}" font-size="${o.f.toFixed(2)}" class="lab">${o.t}</text>`).join('')}</svg>`;
+    ${labFit(l.filter(k => label(k)).map(k => { const m = MU[k], t = P?.nm === 'short' && l.length > 1 && m.n.length > 2 ? m.n.slice(0, -1) : m.n, w = m.b[2] - m.b[0]; return { k, t, w, h: m.b[3] - m.b[1], x: m.x, y: m.y, f: Math.min(fs * 1.15, Math.max(fs * .8, w / t.length * .95)), top: k === sel, area: w * (m.b[3] - m.b[1]) }; })).map(o => `<text x="${o.x}" y="${o.y + o.f * .35}" font-size="${o.f.toFixed(2)}" class="lab">${o.t}</text>`).join('')}</svg>`;
 }
 // 큰 바다와 대륙. hi 색칠할 것, out 틀리게 누른 것, label(이름) 이름을 쓸지
 const COC = { 아시아: '#F2D98B', 유럽: '#C9B6E4', 아프리카: '#F4B183', 북아메리카: '#A9D08E', 남아메리카: '#8CC79A', 오세아니아: '#F0A3B5' }, OTC = { 304: '북아메리카', 630: '북아메리카', 238: '남아메리카', 732: '아프리카', 540: '오세아니아', 408: '아시아', 275: '아시아', x174: '유럽' };
@@ -4023,18 +4034,19 @@ function openFact(id) {
 }
 /* 자랑 이야기 끝 */
 // 먼 섬이나 넓은 군 때문에 구가 작게 보이는 시·도: 구만 크게 [크게 볼 때, 돌아갈 때 버튼 글자]
-const CITY = { 인천: ['시내 크게 보기', '섬까지 보기'], 대구: ['시내 크게 보기', '전체 보기'], 전남광주: ['광주 크게 보기', '전체 보기'] };
+const CITY = { 인천: ['시내 크게 보기', '섬까지 보기'], 대구: ['시내 크게 보기', '전체 보기'], 전남광주: ['광주 크게 보기', '전체 보기'], 경기: ['서울 둘레 크게 보기', '전체 보기'] };
+const NEAR = '의정부 구리 하남 과천 부천 광명 시흥 안양 군포 의왕 성남 수원'.split(' ').map(n => `경기/${n}시`), cityOf = sd => sd === '경기' ? NEAR : MUL[sd].filter(k => k.endsWith('구'));
 MU['인천/제물포구'].x -= .8; MU['인천/제물포구'].y -= 1.2; // 이름 자리: 미추홀구와 겹치지 않게
 let TZ = ''; // 시내를 크게 보고 있는 시·도
 function tripMap() {
   const fill = k => MUR[k] ? REGC(TR) : '#F6F6EC';
   if (TZ !== TR) return zoomSd(TR, { fill, act: 'town' });
-  const l = MUL[TR].filter(k => k.endsWith('구')).map(k => MU[k].b), b = [0, 1, 2, 3].map(i => Math[i < 2 ? 'min' : 'max'](...l.map(q => q[i])));
+  const l = cityOf(TR).map(k => MU[k].b), b = [0, 1, 2, 3].map(i => Math[i < 2 ? 'min' : 'max'](...l.map(q => q[i])));
   return zoomSd(TR, { fill, act: 'town', span: Math.max(b[2] - b[0], b[3] - b[1]) * 1.05 }).replace(/viewBox="[^"]*"/, `viewBox="${vb(b)}"`);
 }
 function vTrip() {
   const w = WD[TR], vis = MUL[TR].filter(k => P.vis[k]?.length).length;
-  return `${header()}<div class="scroll en0"><div class="e g">${eTop('지도 놀이', 'tab', `${w.full}`, `<b class="exn">${P.trip[TR] ? '다녀온 곳' : ''}</b>`, 'data-v="pick"')}<div class="two trp"><div class="trl">${mapB(`<div class="map twm" data-act="town">${tripMap()}</div>${CITY[TR] ? `<button class="ulb" style="right:auto;left:6px" data-act="city" aria-pressed="${TZ === TR}">${CITY[TR][+(TZ === TR)]}</button>` : ''}${TR === '경북' ? '<button class="ulb" data-act="town" data-r="경북/울릉군">울릉군</button>' : ''}`)}<div class="twl"><p>고장을 눌러 보아요${MUL[TR].some(k => MUR[k]) && !MUL[TR].every(k => MUR[k]) ? ` · <i style="background:${REGC(TR)}"></i>이야기가 있는 고장` : ''}</p><details><summary>고장 이름으로 찾기</summary><div class="chips vc">${MUL[TR].map(k => `<button class="${MUR[k] ? 'pn' : ''}" data-act="town" data-r="${k}">${vkN(k)}</button>`).join('')}</div></details></div><div class="pan l"><p class="why">${sent(w.t)}</p>${RICH[TR] ? `<button class="stb" data-act="rich">${TR} 이야기 읽기 ›</button>` : ''}<button class="lnk" data-act="vsd" data-sd="${TR}">가 본 곳 ${vis} / ${MUL[TR].length} 보기 ›</button></div></div>
+  return `${header()}<div class="scroll en0"><div class="e g">${eTop('지도 놀이', 'tab', `${w.full}`, `<b class="exn">${P.trip[TR] ? '다녀온 곳' : ''}</b>`, 'data-v="pick"')}<div class="two trp"><div class="trl">${mapB(`<div class="map twm" data-act="town">${tripMap()}</div>${CITY[TR] ? `<button class="ulb" style="${TR === '경기' ? 'bottom:auto;top:6px' : 'right:auto;left:6px'}" data-act="city" aria-pressed="${TZ === TR}">${CITY[TR][+(TZ === TR)]}</button>` : ''}${TR === '경북' ? '<button class="ulb" data-act="town" data-r="경북/울릉군">울릉군</button>' : ''}`)}<div class="twl"><p>고장을 눌러 보아요${MUL[TR].some(k => MUR[k]) && !MUL[TR].every(k => MUR[k]) ? ` · <i style="background:${REGC(TR)}"></i>이야기가 있는 고장` : ''}</p><details><summary>고장 이름으로 찾기</summary><div class="chips vc">${MUL[TR].map(k => `<button class="${MUR[k] ? 'pn' : ''}" data-act="town" data-r="${k}">${vkN(k)}</button>`).join('')}</div></details></div><div class="pan l"><p class="why">${sent(w.t)}</p>${RICH[TR] ? `<button class="stb" data-act="rich">${TR} 이야기 읽기 ›</button>` : ''}<button class="lnk" data-act="vsd" data-sd="${TR}">가 본 곳 ${vis} / ${MUL[TR].length} 보기 ›</button></div></div>
     <div class="rgt">${SIDS.filter(s => WD[s].rg === TR).map(s => `<button class="fact" data-act="fact" data-id="${esc(s)}">${spotArt(s)}<span><b>${esc(s)}</b><i>${sent(WD[s].t)}</i><small>출처: ${WD[s].src}${PHOTOS[s] ? ' · ' + phoBy([s]) : ''}</small>${FACT[s] ? '<em class="mr">더 읽기 ›</em>' : ''}</span></button>`).join('')}<button class="next" data-act="trip-go">${PLAYI} ${P.trip[TR] ? '여행 퀴즈 다시 풀기' : '여행 퀴즈 풀기'}</button></div></div></div></div>${tabs()}`;
 }
 // 긴 말은 조금 작게 쓰고 알맞은 곳에서 줄을 바꿔요
