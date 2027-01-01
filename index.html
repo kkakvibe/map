@@ -188,10 +188,12 @@ body{background-image:none}
 .fact .mr{display:block;font-style:normal;color:var(--pri);font-weight:800;font-size:max(15px,calc(17*var(--px)))}.fcq>div{padding-top:calc(12*var(--px))}
 .ntb{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}.rcd h2:has(.flg){display:flex;align-items:center;gap:10px}
 
-.mum{flex:none;min-height:44px;border-radius:99px;background:#E6EAD6;color:#4A5236;font-weight:800;font-size:max(16px,calc(18*var(--px)));padding:0 18px}.twm>svg{width:100%;height:100%}.map .pin{fill:#D7583D;stroke:#fff;stroke-width:2;vector-effect:non-scaling-stroke;pointer-events:none}.ulb{position:absolute;right:6px;bottom:6px;min-height:44px;padding:0 9px;border-radius:14px;background:#B9D7F0;border:2px solid #fff;font-weight:800;font-size:max(15px,calc(17*var(--px)))}.twl p{margin:0 0 6px;font-weight:700;font-size:max(15px,calc(17*var(--px)))}.twl i{display:inline-block;width:.75em;height:.75em;border-radius:50%;background:#D7583D;margin-right:.3em}.twl summary{min-height:44px;display:flex;align-items:center;justify-content:center;border:2px solid #D3DDAE;border-radius:14px;background:#fff;color:var(--pri);font-weight:800;font-size:max(16px,calc(18*var(--px)));cursor:pointer;list-style:none}.twl summary::-webkit-details-marker{display:none}.twl .chips{margin-top:8px}.twl .pn{border-color:#D7583D;color:#9C3320}
+.mum{flex:none;min-height:44px;border-radius:99px;background:#E6EAD6;color:#4A5236;font-weight:800;font-size:max(16px,calc(18*var(--px)));padding:0 18px}.twm>svg{width:100%;height:100%}.ulb{position:absolute;right:6px;bottom:6px;min-height:44px;padding:0 9px;border-radius:14px;background:#B9D7F0;border:2px solid #fff;font-weight:800;font-size:max(15px,calc(17*var(--px)))}.twl p{margin:0 0 6px;font-weight:700;font-size:max(15px,calc(17*var(--px)))}.twl i{display:inline-block;width:.75em;height:.75em;border-radius:50%;border:1px solid #8A8F6A;margin-right:.3em}.twl summary{min-height:44px;display:flex;align-items:center;justify-content:center;border:2px solid #D3DDAE;border-radius:14px;background:#fff;color:var(--pri);font-weight:800;font-size:max(16px,calc(18*var(--px)));cursor:pointer;list-style:none}.twl summary::-webkit-details-marker{display:none}.twl .chips{margin-top:8px}.twl .pn{border-color:var(--pri);background:#EEF3D2;color:var(--pri)}
 .ov .tvs{flex:none;min-height:max(48px,calc(52*var(--u)));border-radius:calc(16*var(--px));background:var(--pri);color:#fff;font-weight:800;font-size:max(17px,calc(20*var(--u)))}
 .ov [data-vis]~.bts .bd{background:#fff;color:var(--pri);border:2px solid #D3DDAE}
 .trp .trl .mapb{min-height:min(46vh,88vw)}@media(orientation:portrait) and (min-width:700px){.trp .trl .mapb{min-height:32vh}}@media(orientation:landscape) and (max-height:560px){.trp .trl .mapb{min-height:62vh}}
+.twp{aspect-ratio:1.6;background:#DCEFF7;border-radius:calc(18*var(--px));overflow:hidden}.twp .map{width:100%;height:100%;display:block;pointer-events:none}
+@media(orientation:landscape) and (max-height:560px){.ov .rcd .tvs{min-height:42px;font-size:16px}.ov .rcd{gap:8px}}
 /* 지역 이야기 모양 끝 */
 .ov{position:fixed;inset:0;background:#0007;display:flex;align-items:center;justify-content:center;z-index:30}
 .ov .box{width:min(calc(460*var(--u)),92%);max-height:92%;overflow:auto;border-radius:calc(28*var(--px));background:linear-gradient(var(--hdbg),#fff 44%);border:calc(2*var(--px)) solid #fff;box-shadow:0 calc(5*var(--px)) #D3DDAE,0 calc(18*var(--px)) calc(34*var(--px)) #3c201230;padding:calc(24*var(--u));text-align:center;display:flex;flex-direction:column;gap:calc(14*var(--u))}.ov h2{margin:0;font-size:calc(25*var(--u))}.ov p{margin:0;color:var(--muted);font-size:calc(17*var(--u))}
@@ -691,7 +693,7 @@ html body .st-b{padding-bottom:3px!important}html body .st-b>button:not([hidden]
 <div id="toast" role="status" hidden></div>
 <script>
 'use strict';
-const VERSION = 'v27.01.01.09.51';
+const VERSION = 'v27.01.01.10.01';
 // 씨앗이 같으면 같은 차례
 function seeded(seed) {
   let h = 1779033703 ^ String(seed).length;
@@ -1875,10 +1877,10 @@ const landMap = o => korea({ fill: () => '#F1F3E2', label: () => false, sea: fal
 // 이름이 겹치면 땅이 넓은 곳만 남겨요. 빠진 곳은 아래 단추로 고를 수 있어요
 function labFit(l) { const on = []; return [...l].sort((a, b) => b.top - a.top || b.area - a.area).filter(o => { const w = o.t.length * o.f * .5, h = o.f * .6; if (!o.top && on.some(q => Math.abs(q.x - o.x) < q.w + w && Math.abs(q.y - o.y) < q.h + h)) return false; on.push({ x: o.x, y: o.y, w, h }); return true; }); }
 // 시·도 하나를 크게: 둘레는 흐리게
-function zoomSd(sd, { fill, label = () => true, act = '', sel = '', pin = () => false }) {
+function zoomSd(sd, { fill, label = () => true, act = '', sel = '' }) {
   const b = SD[sd].b, l = MUL[sd], w = Math.max(b[2] - b[0], b[3] - b[1]), fs = Math.max(w * .034, .5);
   return `<svg class="map" viewBox="${vb(b)}" role="img" aria-label="${sd} 지도">${NKP()}${GEO.sd.map(([n, d]) => n === sd ? '' : `<path d="${d}" class="nb"/>`).join('')}${l.map(k => `<path d="${MU[k].d}" fill="${fill(k)}" class="mu" ${act ? `data-act="${act}" data-r="${k}"` : ''}/>`).join('')}${sel ? `<path d="${MU[sel].d}" class="sel"/>` : ''}
-    ${labFit(l.filter(k => label(k)).map(k => { const m = MU[k], t = P?.nm === 'short' && l.length > 1 && m.n.length > 2 ? m.n.slice(0, -1) : m.n, w = m.b[2] - m.b[0]; return { t, x: m.x, y: m.y, f: Math.min(fs * 1.15, Math.max(fs * .8, w / t.length * .95)), top: k === sel || pin(k), area: w * (m.b[3] - m.b[1]) }; })).map(o => `<text x="${o.x}" y="${o.y + o.f * .35}" font-size="${o.f.toFixed(2)}" class="lab">${o.t}</text>`).join('')}${l.filter(pin).map(k => `<circle cx="${MU[k].x}" cy="${MU[k].y - fs * 1.15}" r="${fs * .48}" class="pin"/>`).join('')}</svg>`;
+    ${labFit(l.filter(k => label(k)).map(k => { const m = MU[k], t = P?.nm === 'short' && l.length > 1 && m.n.length > 2 ? m.n.slice(0, -1) : m.n, w = m.b[2] - m.b[0]; return { t, x: m.x, y: m.y, f: Math.min(fs * 1.15, Math.max(fs * .8, w / t.length * .95)), top: k === sel, area: w * (m.b[3] - m.b[1]) }; })).map(o => `<text x="${o.x}" y="${o.y + o.f * .35}" font-size="${o.f.toFixed(2)}" class="lab">${o.t}</text>`).join('')}</svg>`;
 }
 // 큰 바다와 대륙. hi 색칠할 것, out 틀리게 누른 것, label(이름) 이름을 쓸지
 const COC = { 아시아: '#F2D98B', 유럽: '#C9B6E4', 아프리카: '#F4B183', 북아메리카: '#A9D08E', 남아메리카: '#8CC79A', 오세아니아: '#F0A3B5' }, OTC = { 304: '북아메리카', 630: '북아메리카', 238: '남아메리카', 732: '아프리카', 540: '오세아니아', 408: '아시아', 275: '아시아', x174: '유럽' };
@@ -2572,12 +2574,120 @@ const MUR_ = `@경기/수원시|수원 화성|수원시 누리집, 한국민족�
 옛이야기: 아버지를 그리워한 임금|정조는 일찍 돌아가신 아버지를 늘 그리워했어요. 그래서 아버지의 무덤을 수원 가까운 곳으로 옮겼어요. 그 뒤 팔달산 아래에 새 고을을 만들고 성을 쌓았어요.
 *고을=옛날에 여러 마을을 묶어 부르던 말/거중기=도르래로 무거운 물건을 들어 올리는 기계
 ?우리 고장을 지키는 성을 쌓는다면 어떤 모양이 좋을까요?
+@경기/용인시||한국민족문화대백과사전|옛날 집이 모여 있는 민속촌이 있어요.
+이름의 뜻|옛날에 용구와 처인이라는 두 고을이 있었어요. 조선 초에 두 고을을 합쳤어요. 용구의 ‘용’과 처인의 ‘인’을 한 글자씩 따서 용인이라고 불렀어요.
+자랑거리: 한국민속촌|1974년에 문을 연 마을 박물관이에요. 조선 시대 집이 270채쯤 모여 있어요. 초가집과 기와집을 구경하고 농악과 줄타기도 볼 수 있어요.
+옛이야기: 산속에서 구운 하얀 그릇|고려 때 용인 서리 마을 사람들은 산기슭에 커다란 가마를 지었어요. 가마 길이는 83미터나 되었어요. 약 150년 동안 여기에서 하얀 백자를 많이 구웠어요. 지금도 그때의 그릇 조각이 남아 있어요.
+*가마=흙으로 빚은 그릇을 굽는 큰 화덕/농악=농부들이 꽹과리와 북을 치며 즐기던 음악
+?옛날 집에서 하루를 지낸다면 무엇을 가장 해 보고 싶나요?
+@경기/파주시||파주시 누리집, 한국민족문화대백과사전, 경기도 누리집|율곡 이이의 호가 된 밤나무 마을이 있어요.
+이름의 뜻|파주의 ‘파’는 옛 고을 이름인 파평에서 왔어요. 1459년 세조 임금 때 왕비의 집안 고을이라고 해서 더 높은 고을로 올려 주었어요. 그때부터 파주라고 불렀어요.
+자랑거리: 율곡 이이|조선의 이름난 학자 이이의 호는 율곡이에요. 율곡은 밤나무골이라는 뜻이에요. 파주에 있는 마을 이름에서 따왔어요. 이이의 뜻을 기리는 자운서원도 파주에 있어요.
+옛이야기: 나도 밤나무요|어린 율곡이 건강하게 자라려면 밤나무 천 그루를 심어야 한다는 말이 있었어요. 아버지가 나무를 심었는데 세어 보니 한 그루가 모자랐어요. 그때 옆에 있던 나무가 “나도 밤나무요!” 하고 외쳤어요. 그 나무를 나도밤나무라고 불렀대요.
+*호=이름 말고 편하게 부르던 다른 이름/서원=옛날에 선비들이 모여 공부하던 곳
+?내가 사는 곳의 이름으로 호를 짓는다면 무엇이 좋을까요?
+@경기/가평군||한국민족문화대백과사전, 가평군, 산림청|잣나무 숲과 자라를 닮은 섬 이야기가 있어요.
+이름의 뜻|가평은 아주 오래된 이름이에요. 757년 신라 경덕왕 때 가평이라고 부르기 시작했어요. 아름답고 평온한 고장이라는 뜻으로 풀이해요.
+자랑거리: 고소한 잣|가평에는 잣나무 숲이 많아요. 세종 때 만든 지리책에도 가평의 잣이 나와요. 2009년에는 나라에서 이름난 특산물로 등록했어요.
+옛이야기: 자라섬|북한강에 댐이 생기면서 물이 차올라 섬이 만들어졌어요. 오랫동안 정해진 이름이 없었어요. 1986년에 사람들이 모여 이름을 정했어요. 자라처럼 생긴 언덕을 바라보는 섬이라서 자라섬이 되었어요.
+*특산물=그 고장에서 특별히 많이 나거나 이름난 물건/자라=거북과 비슷한데 등이 부드러운 동물
+?이름이 없는 섬을 찾는다면 어떤 이름을 붙여 줄까요?
+@경기/양평군||한국민족문화대백과사전, 국가유산포털|나이가 천 살이 넘은 은행나무가 살아요.
+이름의 뜻|옛날에는 양근과 지평이라는 두 고을이 있었어요. 1908년에 두 고을을 합쳤어요. 양근의 ‘양’과 지평의 ‘평’을 한 글자씩 따서 양평이 되었어요.
+자랑거리: 용문사 은행나무|키가 42미터쯤 되고 나이는 약 1,100살로 보아요. 세종 때에는 나무가 벼슬을 받았다는 이야기도 전해요. 가을이면 온통 노랗게 물들어요.
+옛이야기: 지팡이가 자란 나무|옛날에 의상 스님이 짚고 다니던 지팡이를 땅에 꽂았대요. 그 지팡이에서 뿌리가 내리고 잎이 돋았어요. 자라고 자라서 지금의 커다란 은행나무가 되었다고 전해요. 신라의 마의태자가 심었다는 이야기도 있어요.
+*벼슬=나라에서 일을 맡기며 주던 자리/태자=임금의 자리를 이어받을 왕자
+?천 년을 산 나무에게 무엇을 물어보고 싶나요?
+@경기/여주시||한국민족문화대백과사전, 조선왕조실록사전, 여주박물관|세종대왕이 잠든 고장이에요.
+이름의 뜻|여주의 옛 이름은 황려였어요. 누런 말과 검은 말이라는 뜻이 담겨 있어요. 1469년에 세종대왕의 무덤을 이곳으로 옮기면서 고을을 높이고 여주라고 불렀어요.
+자랑거리: 세종대왕릉|한글을 만든 세종대왕과 소헌왕후를 함께 모신 무덤이에요. 이름은 영릉이에요. 조선 왕릉 가운데 하나로 2009년에 유네스코 세계유산이 되었어요.
+옛이야기: 강가에 나타난 두 말|남한강 가에 커다란 바위가 있었어요. 어느 날 바위 굴에서 누런 말과 검은 말이 나왔대요. 사람들은 신기해서 바위를 마암이라고 불렀어요. 마암은 말바위라는 뜻이에요.
+*왕릉=임금이나 왕비의 무덤/굴=바위나 땅이 안으로 깊이 파인 곳
+?바위에서 나온 말을 만난다면 어디에 함께 가고 싶나요?
 @경기/이천시|이천쌀|한국민족문화대백과사전, 지역문화백과, 경기도 누리집|쌀과 도자기로 이름난 고장이에요.
 이름의 뜻|고려를 세운 왕건이 큰 냇물을 건너야 했어요. 이때 서목이라는 사람이 길을 도와주었어요. 그래서 ‘큰 내를 건너 이로웠다’는 뜻을 담아 이천이라고 지었다고 전해요.
 자랑거리: 쌀과 도자기|이천의 쌀은 옛날부터 밥맛이 좋기로 이름났어요. 도자기를 만드는 공방도 아주 많아요. 2010년에는 우리나라에서 처음으로 유네스코 공예 창의도시가 되었어요.
 옛이야기: 사슴을 도와준 서신일|서신일이라는 사람이 들에서 다친 사슴을 만났어요. 사슴을 숨겨 주고 정성껏 돌봐 주었어요. 그날 밤 꿈에 신령님이 나와 고맙다고 했어요. 그 뒤로 서신일의 집안에서 훌륭한 사람이 많이 나왔대요. 서희도 그 집안의 손자예요.
 *공방=물건을 손으로 만드는 작업장/신령님=옛이야기에서 산이나 마을을 지켜 준다는 신
 ?다친 동물을 만나면 누구에게 도와 달라고 해야 할까요?
+@경기/화성시||한국민족문화대백과사전, 국가유산포털|공룡알 화석과 바닷길이 있는 고장이에요.
+이름의 뜻|옛날에는 수원과 한 고을이었어요. 1949년에 수원이 시가 되면서 나머지 마을이 화성이라는 이름을 얻었어요. 정조 임금이 쌓은 성인 수원 화성과 한자가 같아요.
+자랑거리: 공룡알 화석|고정리 바닷가 땅에서 공룡알 화석이 200개 넘게 나왔어요. 아주 먼 옛날 공룡들이 알을 낳던 곳이에요. 2000년에 천연기념물로 정해서 나라에서 지키고 있어요.
+옛이야기: 제부도 바닷길|제부도로 가는 길은 바닷물이 빠질 때만 나타나요. 옛날 사람들은 갯벌 길을 걸어서 섬에 갔어요. 어린아이는 업고 할머니와 할아버지는 부축하며 건넜대요. 섬 이름에도 서로 돕는 마음이 담겨 있어요.
+*화석=옛날 동물이나 식물의 흔적이 돌처럼 굳은 것/갯벌=바닷물이 빠지면 드러나는 넓은 진흙땅
+?바닷길을 건널 때 꼭 확인해야 할 것은 무엇일까요?
+@경기/의정부시||경기도뉴스포털, 경기도 누리집, 서울시 자료|임금님 이야기가 이름이 된 고장이에요.
+이름의 뜻|의정부는 원래 조선 시대에 나랏일을 의논하던 가장 높은 관청의 이름이에요. 태조 임금이 이곳에 머물 때 신하들이 찾아와 회의를 열었대요. 그래서 고장 이름이 의정부가 되었다고 전해요.
+자랑거리: 부대찌개|햄과 소시지에 김치를 넣고 얼큰하게 끓인 찌개예요. 옛날 미군 부대에서 나온 햄을 우리 입맛에 맞게 끓이면서 생겼어요. 지금은 부대찌개 거리가 있을 만큼 유명해요.
+옛이야기: 용이 돌아온 절|의정부에는 회룡사라는 절이 있어요. ‘회룡’은 용이 돌아왔다는 뜻이에요. 옛사람들은 임금을 용에 빗대어 불렀어요. 멀리 떠났던 태조 임금이 돌아온 것을 기뻐하며 붙인 이름이라고 전해요.
+*관청=나랏일을 맡아보는 곳/신하=임금을 도와 일하던 사람
+?우리 가족이 모여 회의를 한다면 무엇을 의논하고 싶나요?
+@경기/고양시||한국민족문화대백과사전, 고양신문|아주 오래된 볍씨와 꽃밭이 있는 고장이에요.
+이름의 뜻|옛날에 고봉과 덕양이라는 두 고을이 있었어요. 1413년 조선 태종 임금 때 두 고을을 합쳤어요. 고봉의 ‘고’와 덕양의 ‘양’을 한 글자씩 따서 고양이라고 불렀어요.
+자랑거리: 볍씨와 꽃|고양의 대화동 땅속에서 약 4천 년 전 볍씨가 나왔어요. 아주 먼 옛날에도 사람들이 농사를 지었다는 것을 알려 줘요. 지금은 넓은 들에서 꽃을 많이 길러요. 일산 호수공원에도 나들이하는 사람이 많아요.
+옛이야기: 임금을 맞이한 곳|고구려의 안장왕이 한씨라는 아름다운 아가씨를 만나러 왔대요. 아가씨가 임금을 맞이한 곳이라고 해서 옛 이름을 ‘왕봉’이라고 지었어요. 왕을 만났다는 뜻이에요.
+*볍씨=벼를 심으려고 모아 두는 씨앗/고을=옛날에 여러 마을을 묶어 부르던 말
+?4천 년 뒤의 사람들에게 무엇을 남겨 주고 싶나요?
+@경기/구리시||구리시 누리집, 한국민족문화대백과사전, 경기도 누리집|조선 임금님들의 무덤이 모여 있는 고장이에요.
+이름의 뜻|구리는 쇠붙이 이름이 아니에요. 1914년에 구지면과 망우리면을 합쳤어요. 구지의 ‘구’와 망우리의 ‘리’를 따서 구리라고 불렀어요.
+자랑거리: 동구릉|조선의 왕과 왕비 열일곱 분을 모신 무덤 아홉 개가 모여 있어요. 그래서 이름이 ‘동쪽의 아홉 능’이라는 뜻의 동구릉이에요. 조선을 세운 태조 임금도 여기에 잠들어 있어요. 2009년에 조선 왕릉으로 유네스코 세계유산이 되었어요.
+옛이야기: 근심을 잊은 고개|구리에서 서울로 넘어가는 길에 망우고개가 있어요. 태조 임금이 좋은 자리를 찾고 돌아오다가 이 고개에서 쉬었대요. “이제야 근심을 잊겠구나!” 하고 말해서 근심을 잊는 고개라는 이름이 붙었다고 전해요.
+*능=임금이나 왕비의 무덤/근심=마음이 놓이지 않아 걱정하는 것
+?걱정이 있을 때 어떻게 하면 마음이 편해지나요?
+@경기/남양주시||한국민족문화대백과사전, 국가유산청, 경인일보|정약용의 고향이고 두 강이 만나는 모습이 보여요.
+이름의 뜻|남양주는 원래 양주에 들어 있었어요. 1980년에 양주에서 나뉘어 새 고장이 되었어요. 양주의 남쪽에 있다고 해서 남양주라고 불렀어요.
+자랑거리: 정약용의 고향|정약용은 조선의 이름난 학자예요. 무거운 돌을 들어 올리는 거중기를 만들어 수원 화성을 쌓는 일을 도왔어요. 백성들이 잘사는 방법을 담은 책도 아주 많이 썼어요. 한강 가에 정약용이 살던 집터와 무덤이 있어요.
+옛이야기: 종소리가 나는 동굴|1458년 세조 임금이 강가에서 하룻밤을 묵었어요. 한밤중에 맑은 종소리가 들렸지요. 소리를 따라가 보니 바위굴 안에서 떨어지는 물방울 소리였대요. 그래서 그 자리에 절을 짓고 물 종이라는 뜻의 수종사라고 불렀다고 전해요.
+*학자=한 가지를 깊이 공부하는 사람/거중기=도르래로 무거운 물건을 들어 올리는 기계
+?물방울 소리는 또 어떤 소리처럼 들리나요?
+@경기/안성시||한국민족문화대백과사전, 안성맞춤박물관, 경기일보|‘안성맞춤’이라는 말이 태어난 고장이에요.
+이름의 뜻|고구려 때는 내혜홀, 신라 때는 백성이라고 불렀어요. 940년 고려 태조 임금 때 안성이라는 이름을 얻었어요. 안성의 ‘안’은 편안하다는 뜻이에요.
+자랑거리: 안성맞춤|안성은 놋쇠로 만든 그릇인 유기로 이름났어요. 튼튼하고 솜씨가 좋아서 주문한 사람 마음에 꼭 들었대요. 그래서 꼭 알맞은 것을 보면 ‘안성맞춤’이라고 말하게 되었어요.
+옛이야기: 줄 위의 바우덕이|안성에는 마을을 돌며 공연하던 남사당패가 있었어요. 어린 나이에 들어온 바우덕이는 춤과 재주가 뛰어나서 남사당패를 이끄는 우두머리가 되었어요. 경복궁을 짓는 곳에서 신나게 공연해 상도 받았다고 전해요. 지금도 해마다 바우덕이 축제가 열려요.
+*놋쇠=구리에 다른 쇠를 섞어 만든 노란 쇠붙이/남사당패=여러 곳을 다니며 줄타기와 풍물을 보여 주던 사람들
+?안성맞춤처럼 나에게 꼭 맞는 물건은 무엇인가요?
+@경기/광주시|남한산성|광주시 누리집, 경기도 누리집|임금님이 쓸 하얀 그릇을 굽던 고장이에요.
+이름의 뜻|940년 고려 태조 임금 때부터 광주라고 불렀어요. ‘광’은 넓다, ‘주’는 고을이라는 뜻이에요. 그래서 너른 고을이라고도 해요. 천 년이 넘은 이름이에요. 전라도에 있는 광주와는 다른 곳이에요.
+자랑거리: 조선백자|조선 시대에 임금이 쓸 그릇은 광주에서 만들었어요. 그릇을 굽던 곳을 ‘분원’이라고 해요. 그릇 만들기에 좋은 흙이 나고 땔감으로 쓸 나무도 많았거든요. 산꼭대기를 둘러싼 남한산성도 광주에 있어요.
+옛이야기: 한강을 탄 그릇|광주에서 구운 하얀 그릇은 깨지기 쉬웠어요. 덜컹거리는 산길로 나르면 큰일이었지요. 그래서 배에 싣고 한강 물길을 따라 한양까지 갔어요. 그릇은 물 위를 미끄러지듯 조심조심 궁궐로 갔답니다.
+*백자=흰 흙으로 빚어 구운 하얀 도자기/한양=조선의 수도. 지금의 서울
+?임금님께 드릴 그릇을 만든다면 어떤 그림을 그리고 싶나요?
+@경기/안산시||안산시 누리집, 한국민족문화대백과사전|화가 김홍도와 갯벌의 고장이에요.
+이름의 뜻|고려 초기부터 안산이라고 불렀어요. 그전 이름은 장구예요. 조선 시대에는 연꽃 고을이라는 뜻으로 ‘연성’이라고도 했어요. 강희맹이 중국에서 가져온 연꽃 씨를 이 가까운 연못에 심어 널리 퍼졌다고 해요.
+자랑거리: 화가 김홍도|김홍도는 서당과 씨름 같은 그림을 그린 조선의 이름난 화가예요. 어린 시절을 안산에서 보내며 그림을 배웠다고 보아요. 김홍도의 호가 ‘단원’이라서 안산에는 단원구가 있어요.
+옛이야기: 잠잠해진 바다|고려의 서희가 배를 타고 송나라로 떠나려는데 폭풍이 몰아쳤어요. 그날 밤 꿈에 옛 신라의 왕비가 나타나 머물 집을 지어 달라고 부탁했지요. 서희가 작은 집을 지어 주자 바다가 잔잔해졌대요. 서희는 먼 길을 무사히 다녀왔어요.
+*호=이름 말고 편하게 부르던 다른 이름/송나라=옛날 중국에 있던 나라
+?김홍도처럼 우리 반의 모습을 그린다면 무엇을 그리고 싶나요?
+@경기/연천군||한국민족문화대백과사전, 연천군지, 경인일보|아주 먼 옛날 사람들이 살던 강가예요.
+이름의 뜻|연천은 경기도의 북쪽 끝에 있어요. 고려 때 장주라고 부르다가 1309년에 연천으로 이름을 바꾸었어요. 연천의 ‘연’은 물결, ‘천’은 내를 뜻해요. 한탄강과 임진강이 흐르는 고장에 잘 어울려요.
+자랑거리: 재인폭포|높이가 18미터쯤 되는 폭포예요. 아주 먼 옛날 흘러온 용암이 식어 돌기둥 절벽이 되었어요. 그 위로 물이 시원하게 쏟아져요. 이곳을 비롯한 한탄강은 2020년에 유네스코 세계지질공원이 되었어요.
+옛이야기: 강가에서 주운 돌|1978년 미군 병사 그렉 보웬이 한탄강에 놀러 왔어요. 물을 끓이려고 주워 온 돌이 어쩐지 이상했지요. 누군가 일부러 깨서 만든 모양이었거든요. 알고 보니 아주 먼 옛날 사람들이 쓰던 주먹도끼였어요. 이 돌은 세계의 학자들을 깜짝 놀라게 했답니다.
+*용암=화산에서 나온 뜨겁게 녹은 돌/주먹도끼=손에 쥐고 쓰던 돌로 만든 도구
+?강가에서 이상한 돌을 주우면 어떻게 할까요?
+@경기/양주시||한국민족문화대백과사전, 양주시립회암사지박물관|신나는 탈놀이가 전해 오는 고장이에요.
+이름의 뜻|양주의 ‘양’은 버드나무, ‘주’는 큰 고을을 뜻하는 글자예요. 옛날 양주는 아주 넓었어요. 지금의 의정부, 동두천, 구리, 남양주와 서울의 한쪽까지 모두 양주였어요.
+자랑거리: 회암사지|고려와 조선 때 아주 큰 절이 있던 자리예요. 집이 262칸이나 되었대요. 건물을 놓은 모습이 궁궐과 비슷해요. 지금은 넓은 터와 돌탑이 남아 있고, 박물관에서 땅속에서 나온 물건을 볼 수 있어요.
+옛이야기: 우리가 직접 해 보자!|200년쯤 전 양주 사람들은 잔칫날마다 한양의 놀이패를 불렀어요. 그런데 놀이패가 약속을 자꾸 어겼어요. 그러자 흥이 많은 마을 사람들이 직접 탈을 만들어 놀이를 시작했대요. 이것이 양주별산대놀이예요. 2022년에는 다른 탈춤들과 함께 유네스코 인류무형문화유산이 되었어요.
+*터=집이나 건물이 있던 자리/놀이패=춤과 노래를 보여 주며 다니던 사람들
+?탈을 만든다면 어떤 표정으로 만들고 싶나요?
+@경기/포천시||한국민족문화대백과사전, 경기도뉴스포털, 경기일보|용암이 만든 골짜기와 오성과 한음의 고장이에요.
+이름의 뜻|포천의 ‘포’는 안다, ‘천’은 내라는 뜻이에요. 시내를 품은 고을이지요. 밖에서 들어오는 물이 없고 안에서 밖으로만 물이 흘러 나가서 이런 이름이 붙었다고 해요.
+자랑거리: 비둘기낭 폭포|한탄강 가까이에 숨어 있는 폭포예요. 용암이 식어 생긴 바위 안쪽이 물에 깎여 동굴처럼 움푹해요. 옛날에 산비둘기가 둥지를 틀어서 비둘기낭이라고 불렀어요. 나라에서 천연기념물로 지켜요.
+옛이야기: 이 주먹은 누구 것입니까?|오성과 한음은 조선의 이름난 단짝 친구예요. 오성네 감나무 가지가 이웃집으로 넘어갔는데, 이웃집에서 감을 마음대로 땄어요. 오성은 이웃 어른의 방문 종이로 주먹을 쑥 넣고 “이 주먹은 누구 것입니까?” 하고 물었대요. 어른은 웃으며 잘못을 인정했어요. 포천에는 두 사람을 기리는 서원이 있어요.
+*서원=옛날에 선비들이 모여 공부하고 훌륭한 사람을 기리던 곳/천연기념물=나라에서 귀하게 여겨 지키는 동물과 식물, 땅
+?오성이라면 이웃집 어른에게 또 어떻게 말할 수 있을까요?
+@경기/김포시||한국민족문화대백과사전, 국가기록원, 경기도 누리집|한강이 바다와 만나는 곳의 너른 들이에요.
+이름의 뜻|고구려 때는 검포라고 불렀어요. 757년 신라 경덕왕 때 김포가 되었어요. ‘포’는 배가 드나드는 물가를 뜻해요. 천이백 년이 넘은 이름이에요.
+자랑거리: 김포 쌀과 장릉|한강 가의 넓은 들에서 쌀농사를 많이 지어요. 땅속에서 아주 오래된 볍씨도 나왔어요. 조선 인조 임금의 부모님을 모신 장릉도 있어요. 장릉은 조선 왕릉 가운데 하나로 유네스코 세계유산이에요.
+옛이야기: 금을 던진 동생|고려 때 형제가 길에서 금덩이 두 개를 주워 하나씩 나누어 가졌어요. 김포 가까운 강을 건너는데 동생이 금을 물에 던졌어요. “금을 보니 형이 미워지려고 해서 버렸어요.” 그 말을 들은 형도 금을 강에 던졌대요. 형제는 금보다 서로를 더 아꼈답니다.
+*들=농사를 짓는 넓고 평평한 땅/왕릉=임금이나 왕비의 무덤
+?금덩이보다 더 소중한 것은 무엇인가요?
+@경기/과천시||한국민족문화대백과사전, 과천시 누리집, 경기도 누리집|관악산과 청계산 사이에 있는 고장이에요.
+이름의 뜻|아주 옛날에는 밤나무골이라는 뜻의 율목이라고 불렀어요. 고려 때는 과주였다가 1413년에 과천이 되었어요. 과천의 ‘과’는 과일, ‘천’은 내를 뜻하는 글자예요.
+자랑거리: 동물원과 과학관|과천에는 서울대공원 동물원과 국립과천과학관, 국립현대미술관이 모여 있어요. 동물도 보고 별도 보고 그림도 볼 수 있어서 어린이들이 많이 찾아와요.
+옛이야기: 남태령의 이름|정조 임금이 고개를 넘다가 이름을 물었어요. 사람들은 원래 여우고개라고 불렀지요. 마을의 관리는 얼른 “남태령입니다.” 하고 대답했어요. 여우 이름을 임금께 말하기 어려워 ‘남쪽의 첫 번째 큰 고개’라고 지어냈대요. 정조는 그 마음을 기특하게 여겨 정말 남태령이라고 부르게 했어요.
+*고개=산이나 언덕을 넘어 다니는 길/관리=나랏일을 맡아 하던 사람
+?우리 동네 길에 새 이름을 붙인다면 무엇이라고 할까요?
 @경남/김해시|김해 대성동 고분군|한국민족문화대백과사전, 국가유산포털, 삼국유사|수로왕이 세운 가야의 옛 도읍이에요.
 이름의 뜻|신라 때 이곳에 금관소경이라는 큰 고을을 두었어요. 757년에 이름을 김해소경으로 바꾸었어요. 그때부터 김해라고 불렀어요. 김해의 ‘해’는 바다라는 뜻이에요.
 자랑거리: 대성동 고분군|아주 먼 옛날 김해에는 금관가야라는 나라가 있었어요. 대성동 언덕에는 가야의 왕과 귀족이 잠든 무덤이 모여 있어요. 쇠로 만든 물건도 많이 나왔어요. 2023년에 유네스코 세계유산이 되었어요.
@@ -2591,12 +2701,14 @@ const talesOf = s => Object.fromEntries(s.split('@').slice(1).map(b => {
 }));
 const RICH = talesOf(RICH_), NAT = talesOf(NAT_), MUR = talesOf(MUR_); // MUR: 시·군·구 소개 (mu.txt). NAT: 나라 이야기 (tools/map/nat.txt)
 const RTID = Object.keys(RICH);
+// 사진이 없는 고장은 이웃과 함께 지도로 그려요
+const townPic = k => { const m = MU[k], x = Math.max(m.b[2] - m.b[0], (m.b[3] - m.b[1]) * 1.6) * 1.05, y = x / 1.6; return zoomSd(m.sd, { fill: q => q === k ? REGC(m.sd) : '#F6F6EC', sel: k }).replace(/viewBox="[^"]*"/, `viewBox="${(m.b[0] + m.b[2]) / 2 - x} ${(m.b[1] + m.b[3]) / 2 - y} ${2 * x} ${2 * y}"`).replace(/aria-label="[^"]*"/, `aria-label="${vkN(k)} 지도"`); };
 function openRich(id, R = RICH) {
   const ID = Object.keys(R); let i = ID.indexOf(id); if (i < 0) return;
   const o = overlay('', 'rcd'), box = o.firstChild; box.tabIndex = -1;
   const draw = () => {
     const n = ID[i], r = R[n], w = R === MUR ? { full: vkN(n), t: r.d } : WD[n], lb = k => `<button class="lb" data-k="${k}">듣기</button>`; box.setAttribute('aria-label', (w.full || n) + ' 이야기');
-    box.innerHTML = `<div class="rcs"><div class="rcl"><figure class="rcp"><img src="photo/${r.ph.replace(/ /g, '_')}.webp" alt="${esc(r.ph)}" draggable="false"><small>${esc(r.ph)} · ${phoBy([r.ph])}</small></figure><h2>${w.full || flagI(n, 'sm') + n}</h2><p class="rct">${sent(w.t)}</p><small class="rcr">자료: ${esc(r.src)}</small></div>
+    box.innerHTML = `<div class="rcs"><div class="rcl">${r.ph ? `<figure class="rcp"><img src="photo/${r.ph.replace(/ /g, '_')}.webp" alt="${esc(r.ph)}" draggable="false"><small>${esc(r.ph)} · ${phoBy([r.ph])}</small></figure>` : `<figure class="rcp twp">${townPic(n)}</figure>`}<h2>${w.full || flagI(n, 'sm') + n}</h2><p class="rct">${sent(w.t)}</p><small class="rcr">자료: ${esc(r.src)}</small></div>
       <div class="kq">${r.t.map(([t, x], k) => `<details${k ? '' : ' open'}><summary>${esc(t)}</summary><p>${sent(esc(x))}</p>${lb(k)}</details>`).join('')}<details><summary>낱말 풀이</summary><dl>${r.w.map(([a, c]) => `<dt>${esc(a)}</dt><dd>${esc(c)}</dd>`).join('')}</dl></details><div class="thk"><h3>함께 생각해요</h3><p>${esc(r.q)}</p>${lb('q')}</div></div></div>
       ${R === MUR ? `<button class="tvs" data-c="vis">+ ${vkN(n)}에 다녀왔어요</button>` : ''}<div class="bts"><button class="bw" data-c="prev" ${i ? '' : 'disabled'}>‹ 앞</button><button class="bw" data-x>닫기</button><button class="bd" data-c="next" ${i < ID.length - 1 ? '' : 'disabled'}>다음 ›</button></div>`;
     box.focus({ preventScroll: true });
@@ -2611,7 +2723,6 @@ function openRich(id, R = RICH) {
   });
   hush(); draw();
 }
-
 /* 지역 이야기 끝 */
 /* 자랑 이야기 */
 const FACT_ = `창덕궁|서울시 내 손안에 서울|1405년에 지은 궁궐이에요. 경복궁의 동쪽에 있어요. 조선의 임금들이 아주 오랫동안 이곳에서 살며 나랏일을 했어요. 건물을 산과 언덕의 모양에 맞추어 지어서 자연과 잘 어울려요. 궁궐 뒤에는 ‘후원’이라는 넓은 정원이 있어요. 연못과 정자, 오래된 나무 사이로 임금과 가족이 거닐던 곳이랍니다.
@@ -2686,7 +2797,7 @@ function openFact(id) {
 /* 자랑 이야기 끝 */
 function vTrip() {
   const w = WD[TR], vis = MUL[TR].filter(k => P.vis[k]?.length).length;
-  return `${header()}<div class="scroll en0"><div class="e g">${eTop('지도 놀이', 'tab', `${w.full}`, `<b class="exn">${P.trip[TR] ? '다녀온 곳' : ''}</b>`, 'data-v="pick"')}<div class="two trp"><div class="trl">${mapB(`<div class="map twm" data-act="town">${zoomSd(TR, { fill: () => REGC(TR), act: 'town', pin: k => MUR[k] })}</div>${TR === '경북' ? '<button class="ulb" data-act="town" data-r="경북/울릉군">울릉군</button>' : ''}`)}<div class="twl"><p>고장을 눌러 보아요${MUL[TR].some(k => MUR[k]) ? ' · <i></i>이야기가 있는 고장' : ''}</p><details><summary>고장 이름으로 찾기</summary><div class="chips vc">${MUL[TR].map(k => `<button class="${MUR[k] ? 'pn' : ''}" data-act="town" data-r="${k}">${vkN(k)}</button>`).join('')}</div></details></div><div class="pan l"><p class="why">${sent(w.t)}</p>${RICH[TR] ? `<button class="stb" data-act="rich">${TR} 이야기 읽기 ›</button>` : ''}<button class="lnk" data-act="vsd" data-sd="${TR}">가 본 곳 ${vis} / ${MUL[TR].length} 보기 ›</button></div></div>
+  return `${header()}<div class="scroll en0"><div class="e g">${eTop('지도 놀이', 'tab', `${w.full}`, `<b class="exn">${P.trip[TR] ? '다녀온 곳' : ''}</b>`, 'data-v="pick"')}<div class="two trp"><div class="trl">${mapB(`<div class="map twm" data-act="town">${zoomSd(TR, { fill: k => MUR[k] ? REGC(TR) : '#F6F6EC', act: 'town' })}</div>${TR === '경북' ? '<button class="ulb" data-act="town" data-r="경북/울릉군">울릉군</button>' : ''}`)}<div class="twl"><p>고장을 눌러 보아요${MUL[TR].some(k => MUR[k]) && !MUL[TR].every(k => MUR[k]) ? ` · <i style="background:${REGC(TR)}"></i>이야기가 있는 고장` : ''}</p><details><summary>고장 이름으로 찾기</summary><div class="chips vc">${MUL[TR].map(k => `<button class="${MUR[k] ? 'pn' : ''}" data-act="town" data-r="${k}">${vkN(k)}</button>`).join('')}</div></details></div><div class="pan l"><p class="why">${sent(w.t)}</p>${RICH[TR] ? `<button class="stb" data-act="rich">${TR} 이야기 읽기 ›</button>` : ''}<button class="lnk" data-act="vsd" data-sd="${TR}">가 본 곳 ${vis} / ${MUL[TR].length} 보기 ›</button></div></div>
     <div class="rgt">${SIDS.filter(s => WD[s].rg === TR).map(s => `<button class="fact" data-act="fact" data-id="${esc(s)}">${spotArt(s)}<span><b>${esc(s)}</b><i>${sent(WD[s].t)}</i><small>출처: ${WD[s].src}${PHOTOS[s] ? ' · ' + phoBy([s]) : ''}</small>${FACT[s] ? '<em class="mr">더 읽기 ›</em>' : ''}</span></button>`).join('')}<button class="next" data-act="trip-go">${PLAYI} ${P.trip[TR] ? '여행 퀴즈 다시 풀기' : '여행 퀴즈 풀기'}</button></div></div></div></div>${tabs()}`;
 }
 // 긴 말은 조금 작게 쓰고 알맞은 곳에서 줄을 바꿔요
