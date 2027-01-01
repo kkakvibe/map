@@ -693,7 +693,7 @@ html body .st-b{padding-bottom:3px!important}html body .st-b>button:not([hidden]
 <div id="toast" role="status" hidden></div>
 <script>
 'use strict';
-const VERSION = 'v27.01.01.12.13';
+const VERSION = 'v27.01.01.12.22';
 // 씨앗이 같으면 같은 차례
 function seeded(seed) {
   let h = 1779033703 ^ String(seed).length;
@@ -4022,19 +4022,19 @@ function openFact(id) {
   draw();
 }
 /* 자랑 이야기 끝 */
-// 먼 섬 때문에 시내가 작게 보이는 시·도: 시내만 크게 (값은 시내에서 뺄 고장)
-const CITY = { 인천: ['인천/강화군', '인천/옹진군'] };
+// 먼 섬이나 넓은 군 때문에 구가 작게 보이는 시·도: 구만 크게 [크게 볼 때, 돌아갈 때 버튼 글자]
+const CITY = { 인천: ['시내 크게 보기', '섬까지 보기'], 대구: ['시내 크게 보기', '전체 보기'], 전남광주: ['광주 크게 보기', '전체 보기'] };
 MU['인천/제물포구'].x -= .8; MU['인천/제물포구'].y -= 1.2; // 이름 자리: 미추홀구와 겹치지 않게
 let TZ = ''; // 시내를 크게 보고 있는 시·도
 function tripMap() {
   const fill = k => MUR[k] ? REGC(TR) : '#F6F6EC';
   if (TZ !== TR) return zoomSd(TR, { fill, act: 'town' });
-  const l = MUL[TR].filter(k => !CITY[TR].includes(k)).map(k => MU[k].b), b = [0, 1, 2, 3].map(i => Math[i < 2 ? 'min' : 'max'](...l.map(q => q[i])));
+  const l = MUL[TR].filter(k => k.endsWith('구')).map(k => MU[k].b), b = [0, 1, 2, 3].map(i => Math[i < 2 ? 'min' : 'max'](...l.map(q => q[i])));
   return zoomSd(TR, { fill, act: 'town', span: Math.max(b[2] - b[0], b[3] - b[1]) * 1.05 }).replace(/viewBox="[^"]*"/, `viewBox="${vb(b)}"`);
 }
 function vTrip() {
   const w = WD[TR], vis = MUL[TR].filter(k => P.vis[k]?.length).length;
-  return `${header()}<div class="scroll en0"><div class="e g">${eTop('지도 놀이', 'tab', `${w.full}`, `<b class="exn">${P.trip[TR] ? '다녀온 곳' : ''}</b>`, 'data-v="pick"')}<div class="two trp"><div class="trl">${mapB(`<div class="map twm" data-act="town">${tripMap()}</div>${CITY[TR] ? `<button class="ulb" style="right:auto;left:6px" data-act="city" aria-pressed="${TZ === TR}">${TZ === TR ? '섬까지 보기' : '시내 크게 보기'}</button>` : ''}${TR === '경북' ? '<button class="ulb" data-act="town" data-r="경북/울릉군">울릉군</button>' : ''}`)}<div class="twl"><p>고장을 눌러 보아요${MUL[TR].some(k => MUR[k]) && !MUL[TR].every(k => MUR[k]) ? ` · <i style="background:${REGC(TR)}"></i>이야기가 있는 고장` : ''}</p><details><summary>고장 이름으로 찾기</summary><div class="chips vc">${MUL[TR].map(k => `<button class="${MUR[k] ? 'pn' : ''}" data-act="town" data-r="${k}">${vkN(k)}</button>`).join('')}</div></details></div><div class="pan l"><p class="why">${sent(w.t)}</p>${RICH[TR] ? `<button class="stb" data-act="rich">${TR} 이야기 읽기 ›</button>` : ''}<button class="lnk" data-act="vsd" data-sd="${TR}">가 본 곳 ${vis} / ${MUL[TR].length} 보기 ›</button></div></div>
+  return `${header()}<div class="scroll en0"><div class="e g">${eTop('지도 놀이', 'tab', `${w.full}`, `<b class="exn">${P.trip[TR] ? '다녀온 곳' : ''}</b>`, 'data-v="pick"')}<div class="two trp"><div class="trl">${mapB(`<div class="map twm" data-act="town">${tripMap()}</div>${CITY[TR] ? `<button class="ulb" style="right:auto;left:6px" data-act="city" aria-pressed="${TZ === TR}">${CITY[TR][+(TZ === TR)]}</button>` : ''}${TR === '경북' ? '<button class="ulb" data-act="town" data-r="경북/울릉군">울릉군</button>' : ''}`)}<div class="twl"><p>고장을 눌러 보아요${MUL[TR].some(k => MUR[k]) && !MUL[TR].every(k => MUR[k]) ? ` · <i style="background:${REGC(TR)}"></i>이야기가 있는 고장` : ''}</p><details><summary>고장 이름으로 찾기</summary><div class="chips vc">${MUL[TR].map(k => `<button class="${MUR[k] ? 'pn' : ''}" data-act="town" data-r="${k}">${vkN(k)}</button>`).join('')}</div></details></div><div class="pan l"><p class="why">${sent(w.t)}</p>${RICH[TR] ? `<button class="stb" data-act="rich">${TR} 이야기 읽기 ›</button>` : ''}<button class="lnk" data-act="vsd" data-sd="${TR}">가 본 곳 ${vis} / ${MUL[TR].length} 보기 ›</button></div></div>
     <div class="rgt">${SIDS.filter(s => WD[s].rg === TR).map(s => `<button class="fact" data-act="fact" data-id="${esc(s)}">${spotArt(s)}<span><b>${esc(s)}</b><i>${sent(WD[s].t)}</i><small>출처: ${WD[s].src}${PHOTOS[s] ? ' · ' + phoBy([s]) : ''}</small>${FACT[s] ? '<em class="mr">더 읽기 ›</em>' : ''}</span></button>`).join('')}<button class="next" data-act="trip-go">${PLAYI} ${P.trip[TR] ? '여행 퀴즈 다시 풀기' : '여행 퀴즈 풀기'}</button></div></div></div></div>${tabs()}`;
 }
 // 긴 말은 조금 작게 쓰고 알맞은 곳에서 줄을 바꿔요
