@@ -54,6 +54,157 @@
   - 목도 상록수림: [원본](https://commons.wikimedia.org/wiki/File:울주_목도_상록수림_%281%29.jpg), 국가유산청, 공공누리 제1유형
   - 대저토마토: [원본](https://commons.wikimedia.org/wiki/File:Seoul_Farmers_Market_08.jpg), Korea.net, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)
 - 우리 땅: 산맥, 강, 평야, 바다, 섬 설명은 한국민족문화대백과사전(한국학중앙연구원), 국토교통부 어린이 누리집, 국립해양조사원, 한국섬진흥원 자료를 보고 새로 썼어요. 강줄기는 [오픈스트리트맵](https://www.openstreetmap.org/copyright) (© OpenStreetMap contributors, ODbL)을 줄인 것이고, 산맥과 평야의 자리는 설명을 보고 어림한 것이에요
+- 고장 사진: 위키미디어 공용 (크기를 줄이고 잘랐어요. 고친 사진도 같은 이용 조건을 따라요)
+  - 남대문시장: [원본](https://commons.wikimedia.org/wiki/File:Namdaemun_market_in_Seoul_II.jpg), Smiley.toerist, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 국립중앙박물관: [원본](https://commons.wikimedia.org/wiki/File:2026년_3월_2일에_찍은_국립중앙박물관_전경.jpg), Charcoalchoe25, CC0
+  - 서울숲: [원본](https://commons.wikimedia.org/wiki/File:Seoulforest_path02.jpg), Enigma7seven, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 아차산 고구려정: [원본](https://commons.wikimedia.org/wiki/File:Achasan_Pavillion.jpg), Kang Byeong Kee, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 선농단: [원본](https://commons.wikimedia.org/wiki/File:Seoul_Seonnongdan_180604001.jpg), Jjw, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 용마산: [원본](https://commons.wikimedia.org/wiki/File:Yongmasan_%28용마산%29_Peak_01.JPG), Kellnerp, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 한양도성 성벽: [원본](https://commons.wikimedia.org/wiki/File:August_2007,_Seoul_city_wall_15.jpg), Syced, CC0
+  - 도봉산 오봉: [원본](https://commons.wikimedia.org/wiki/File:Dobongsan-Obong.jpg), Jinhwae Kim, CC0
+  - 수락산: [원본](https://commons.wikimedia.org/wiki/File:Suraksan.JPG), Kellnerp, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 은평한옥마을: [원본](https://commons.wikimedia.org/wiki/File:Eunpyeong_Hanok_Village_20200920_001.jpg), Mobius6, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 서대문독립공원: [원본](https://commons.wikimedia.org/wiki/File:Independence_Gate_20190331_161934.jpg), H. Y. Shin 000, CC0
+  - 하늘공원 억새: [원본](https://commons.wikimedia.org/wiki/File:Silver_grass_in_the_Sky_Park.jpg), Ji-soo Seo, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 안양천 버드나무: [원본](https://commons.wikimedia.org/wiki/File:Anyangcheon_Willow_Trees.jpg), Ox1997cow, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 서울식물원: [원본](https://commons.wikimedia.org/wiki/File:서울식물원_야외.jpg), Tjwlgns, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+  - 구로 거리공원: [원본](https://commons.wikimedia.org/wiki/File:Geori_Street_Park,_Guro.jpg), Brit in Seoul, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 한강에서 본 여의도: [원본](https://commons.wikimedia.org/wiki/File:Yeouido_from_Dongjak_Bridge.jpg), Ox1997cow, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 노량진 수산시장: [원본](https://commons.wikimedia.org/wiki/File:Korea-Seoul-Noryangjin_Fish_Market-04.jpg), Gaël Chardon, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)
+  - 관악산: [원본](https://commons.wikimedia.org/wiki/File:Gwanaksan_Mountain_03_%2817177695739%29.jpg), Korea.net, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)
+  - 선릉 정자각: [원본](https://commons.wikimedia.org/wiki/File:서울_선릉과_정릉_선릉_정자각_측면_미술_2005년%28출처_국립문화재연구소%29.jpg), Cultural Heritage Administration, 공공누리 제1유형
+  - 몽촌토성: [원본](https://commons.wikimedia.org/wiki/File:Seoul_Mongchon_Toseong-1.JPG), Saigen Jiro, CC0
+  - 암사동 선사 마을: [원본](https://commons.wikimedia.org/wiki/File:Amsadong_IMG_2080.jpg), G41rn8, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 한국민속촌: [원본](https://commons.wikimedia.org/wiki/File:Korean_Folk_Village-01.jpg), karinckarinc, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+  - 아침고요수목원: [원본](https://commons.wikimedia.org/wiki/File:The_Garden_of_Morning_Calm_20240701_175252.jpg), ZKang123, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 두물머리: [원본](https://commons.wikimedia.org/wiki/File:20221019_양수리_두물머리%28Dumulmeori,_Yangsu-ri%29_04.jpg), S h y numis, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 세종대왕 영릉: [원본](https://commons.wikimedia.org/wiki/File:Tomb_Keeper's_house_at_Yeongneung_%28Sejong%29_03.jpg), *Youngjin, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 제부도 바다: [원본](https://commons.wikimedia.org/wiki/File:Jebu_island.jpg), thomas park, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+  - 부대찌개: [원본](https://commons.wikimedia.org/wiki/File:서울-부대찌개-001.jpg), Park Dong-sik, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+  - 일산호수공원: [원본](https://commons.wikimedia.org/wiki/File:Goyang_Lake_Park.jpg), travel oriented, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)
+  - 동구릉 재실: [원본](https://commons.wikimedia.org/wiki/File:2025년_동구릉의_재실_전경.jpg), Hyeonjunchoe909, CC0
+  - 홍릉과 유릉: [원본](https://commons.wikimedia.org/wiki/File:Hongyureung_2.jpg), Kyle Magnuson, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+  - 안성 칠장사: [원본](https://commons.wikimedia.org/wiki/File:안성_칠장사_대웅전_정면.jpg), Encyclopedia of Korean Culture, 공공누리 제1유형
+  - 재인폭포: [원본](https://commons.wikimedia.org/wiki/File:Jaein_Pokpo_180519002.jpg), Jjw, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 회암사 터: [원본](https://commons.wikimedia.org/wiki/File:Ruin_of_Hoeam-sa.jpg), Jjw, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 산정호수: [원본](https://commons.wikimedia.org/wiki/File:Sanjeong_Lake_%28포천_산정호수%29_0,_December_2016.jpg), Explicit, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 국립과천과학관 뜰: [원본](https://commons.wikimedia.org/wiki/File:Gwacheon_National_Science_Museum_Garden.jpg), Lucas Garron, CC0
+  - 분당 중앙공원: [원본](https://commons.wikimedia.org/wiki/File:중앙공원_단풍.jpg), Jocelyndurrey, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 안양 충훈공원: [원본](https://commons.wikimedia.org/wiki/File:Chunghun_Park,_Anyang.jpg), Masterhatch, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 한국만화박물관: [원본](https://commons.wikimedia.org/wiki/File:Korea_Manhwa_Museum.JPG), hyolee2, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 광명동굴 둘레: [원본](https://commons.wikimedia.org/wiki/File:Gwangmyeong_Cave_20240606_%2802%29.jpg), LandAndTree, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+  - 농악: [원본](https://commons.wikimedia.org/wiki/File:Korea-2007_Gyeongju_World_Culture_Expo-Nongak-01.jpg), nzj© at Picasa, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+  - 소요산: [원본](https://commons.wikimedia.org/wiki/File:Soyosan.jpg), Jjw, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 독산성: [원본](https://commons.wikimedia.org/wiki/File:독산성과-세마대지-1.jpg), Korearoadtour, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 소래염전 옛터: [원본](https://commons.wikimedia.org/wiki/File:Defunct_Crystallizing_pond_of_Sorae_Salt_Field.jpg), 오모군, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+  - 군포 둔대동 옛집: [원본](https://commons.wikimedia.org/wiki/File:Dundae-dong_Mr._Park's_old_house.jpg), Trainholic, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 철도박물관: [원본](https://commons.wikimedia.org/wiki/File:Korea_Railroad_Museum_20170909.JPG), Rsa, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 의암호: [원본](https://commons.wikimedia.org/wiki/File:의암호_스카이워크_북쪽_데크에서_바라본_의암호_2.jpg), Sadopaul, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+  - 치악산 단풍: [원본](https://commons.wikimedia.org/wiki/File:Autumn_in_Chiak_Mountain.jpg), Sohyeon Bak, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 황지연못: [원본](https://commons.wikimedia.org/wiki/File:Hwangji_Pond_Taebaek_City_20260713_%2801%29.jpg), Treeinkr, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 환선굴: [원본](https://commons.wikimedia.org/wiki/File:환선굴_%28115%29.JPG), 콩가루, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 청령포: [원본](https://commons.wikimedia.org/wiki/File:CheongRyeongpo_Eoso.JPG), Naturehead, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 대관령 양 떼: [원본](https://commons.wikimedia.org/wiki/File:Daegwallyeong.jpg), Lim_bau, CC0
+  - 정선 아우라지: [원본](https://commons.wikimedia.org/wiki/File:Korea_Jeongseon_Traditional_Market_Train_19_%2814385365501%29.jpg), Korea.net (Jeon Han), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)
+  - 철원의 산: [원본](https://commons.wikimedia.org/wiki/File:A_mountain_view_of_cheorwon-gun_sangno-ri.jpg), Raccoon Dog, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+  - 돌산령: [원본](https://commons.wikimedia.org/wiki/File:Dolsan-Ryung_in_fall.jpg), L.K, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+  - 백담사 돌탑: [원본](https://commons.wikimedia.org/wiki/File:백담사2_소원돌탑.jpg), 한국불교문화사업단, culturalcorpsofkoreanbuddhism, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 낙산사 빈일루: [원본](https://commons.wikimedia.org/wiki/File:Naksansa_Binillu_2021-08-09.jpg), Konoponpokopon, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 대암산에서 본 창원: [원본](https://commons.wikimedia.org/wiki/File:Changwon-View_from_Daeamsan.jpg), Remi Cormier, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 진주성과 남강: [원본](https://commons.wikimedia.org/wiki/File:Choksuk_Pavillion-JinjuCastle2.jpg), Kang Byeong Kee, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+  - 통영 미륵산: [원본](https://commons.wikimedia.org/wiki/File:Korea-Tongyeong-Great_Battle_of_Hansan_View_Point-01.jpg), Junho Jung, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 삼천포대교: [원본](https://commons.wikimedia.org/wiki/File:Samcheonpo_Bridge_%2813%29_%2812362642264%29.jpg), 영철 이, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)
+  - 통도사 만세루: [원본](https://commons.wikimedia.org/wiki/File:Tongdosa_Manseru.JPG), hyolee2, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 의령 세간리 은행나무: [원본](https://commons.wikimedia.org/wiki/File:의령_세간리_은행나무.jpg), 의령사랑 위키 어린이 기자단, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 우포늪: [원본](https://commons.wikimedia.org/wiki/File:A_Reflection_Of_Upo_Wetlands_%28106819281%29.jpeg), Seong Gyu Eok Men, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 남해 계단 밭: [원본](https://commons.wikimedia.org/wiki/File:Terraces_And_Cloud_%2833881029%29.jpeg), Robbie Vize, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+  - 화개장터: [원본](https://commons.wikimedia.org/wiki/File:Korea-Hadong-Hwagae.jangteo-Market-01.jpg), eimoberg, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+  - 산청 지리산: [원본](https://commons.wikimedia.org/wiki/File:Jirisan_National_Park5.jpg), Shamus7792003, 퍼블릭 도메인
+  - 거창 동호숲: [원본](https://commons.wikimedia.org/wiki/File:20210718_Pine_Tree_Dong-Ho_Forest_-01.jpg), CHUNGMALLO, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 자갈치시장: [원본](https://commons.wikimedia.org/wiki/File:Jagalchi_Fish_Market_5.jpg), Dudva, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 송도 구름산책로: [원본](https://commons.wikimedia.org/wiki/File:Songdo_Cloud_Trails_Skywalk_Songdo_Beach_Busan_%2845749115681%29.jpg), bryan..., [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)
+  - 부산시민공원: [원본](https://commons.wikimedia.org/wiki/File:Ardea_cinerea_-_Grey_heron_-_in_a_pond_of_Busan_Citizens_Park_with_blue_sky_in_Busan_city_South_Korea.jpg), Basile Morin, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 이기대에서 본 바다: [원본](https://commons.wikimedia.org/wiki/File:Dongbaek_island_looking_from_Igidae_Park.jpg), Choi2451, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 해운대해수욕장: [원본](https://commons.wikimedia.org/wiki/File:Haeundae_Beach_-_view_1_-_sept5-2013.jpg), Nesnad, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 감천문화마을: [원본](https://commons.wikimedia.org/wiki/File:Gamcheon_Village_3.JPG), hyolee2, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 부산시청: [원본](https://commons.wikimedia.org/wiki/File:Busan_City_Hall.jpg), Rémi Cormier, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 광안대교: [원본](https://commons.wikimedia.org/wiki/File:Gwangan_Bridge_%2815506807700%29.jpg), oatsy40, 퍼블릭 도메인
+  - 해동용궁사: [원본](https://commons.wikimedia.org/wiki/File:Haedong_yonggungsa_temple_4.jpg), Sgroey, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 선암호수공원: [원본](https://commons.wikimedia.org/wiki/File:Lotus_pond_at_Seonam_Lake_Park,_Ulsan.jpg), Rystheguy, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 대왕암공원: [원본](https://commons.wikimedia.org/wiki/File:대왕암_측면.jpg), 책읽는달팽, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 정자항: [원본](https://commons.wikimedia.org/wiki/File:Jungja_Harbor,_South_Korea.jpg), Ken Eckert, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 간절곶: [원본](https://commons.wikimedia.org/wiki/File:Ganjeolgot,_Ulsan_on_August_16th,_2018.jpg), Choi2451, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 계산성당: [원본](https://commons.wikimedia.org/wiki/File:계산동_성당_%28_6_%29.jpg), 최옥석, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 앞산공원: [원본](https://commons.wikimedia.org/wiki/File:앞산공원.jpg), Daegu City Official, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 칠성시장: [원본](https://commons.wikimedia.org/wiki/File:Chilseong_Market_-_panoramio_%284%29.jpg), kajikawa, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+  - 수성못: [원본](https://commons.wikimedia.org/wiki/File:Suseong_Lake_on_October_13rd,_2019.jpg), Choi2451, CC0
+  - 두류공원 벚꽃: [원본](https://commons.wikimedia.org/wiki/File:Duryu_Park_Cherry_Blossoms.jpg), Ken Eckert, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 호미곶: [원본](https://commons.wikimedia.org/wiki/File:Homigot_20240113_001.jpg), Mobius6, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+  - 직지사 대웅전: [원본](https://commons.wikimedia.org/wiki/File:김천_직지사_대웅전_수미단.jpg), Korea Heritage Service, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 소수서원: [원본](https://commons.wikimedia.org/wiki/File:Sosu_Seowon_%281%29.jpg), Kyle, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+  - 영천 조양각: [원본](https://commons.wikimedia.org/wiki/File:영천_조양각%28No2%29.jpg), Korea Heritage Service, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 상주 감나무: [원본](https://commons.wikimedia.org/wiki/File:Drying_Persimmon_in_Sang_Ju.jpg), kykoh, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+  - 문경새재 주흘관: [원본](https://commons.wikimedia.org/wiki/File:Joryeong_Mungyeong_Gateway_1_-_Juheulgwan_Close.jpg), Tungdangthanh, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 팔공산 갓바위: [원본](https://commons.wikimedia.org/wiki/File:갓바위_석조여래좌상_2022-11-15.jpg), HwangHuang, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 주왕산: [원본](https://commons.wikimedia.org/wiki/File:주왕산_%28_2_%29.jpg), 최옥석, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 영양읍: [원본](https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Yeongyang-eup.jpg), Academy of Korean Studies, 공공누리 제1유형
+  - 영덕 바닷가: [원본](https://commons.wikimedia.org/wiki/File:Korea_Route7_04_%2816721941355%29.jpg), Korea.net, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)
+  - 운문사: [원본](https://commons.wikimedia.org/wiki/File:운문사_007.jpg), 한국문화관광연구원, 공공누리 제1유형
+  - 고령읍: [원본](https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Goryeong-eup.jpg), Academy of Korean Studies, 공공누리 제1유형
+  - 칠곡보 밤 풍경: [원본](https://commons.wikimedia.org/wiki/File:Chilgok_Weir_at_Night_칠곡보의_야경.jpg), Ma. Lilia Pedellume, 퍼블릭 도메인
+  - 예천 용문사: [원본](https://commons.wikimedia.org/wiki/File:용문사_전경.jpg), Jangg8962, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 울진 소나무 숲: [원본](https://commons.wikimedia.org/wiki/File:Korea_Route7_12_%2816720681821%29_%28cropped%29.jpg), Korea.net, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)
+  - 전주 오목대: [원본](https://commons.wikimedia.org/wiki/File:오목대.JPG), Songk1122, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 군산에서 본 금강: [원본](https://commons.wikimedia.org/wiki/File:Panorama_from_Geumgang_Migratory_Bird_Observatory,_South_Korea_%282%29.jpg), Lance Vanlewen, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 내장산: [원본](https://commons.wikimedia.org/wiki/File:Naejangsan_-_panoramio.jpg), gary4now, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+  - 남원 요천: [원본](https://commons.wikimedia.org/wiki/File:Along_the_Yocheon_River_%282010%29.JPG), Shamus7792003, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 김제 시골 마을: [원본](https://commons.wikimedia.org/wiki/File:Korea-Gimje-Country_scene-01.jpg), Neil Landreville, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+  - 대둔산 단풍: [원본](https://commons.wikimedia.org/wiki/File:가을옷을_입은_대둔산_3.jpg), SEUNGMIN WOO, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 마이산과 탑사: [원본](https://commons.wikimedia.org/wiki/File:Korea-Jinan-Tapsa_and_Stone_Pagodas_3703-07.jpg), Steve46814, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 덕유산: [원본](https://commons.wikimedia.org/wiki/File:Deogyusan_from_Hyangjeok_Peak.jpg), Yoo Chung, [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
+  - 장수읍: [원본](https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Jangsu-eup.jpg), Academy of Korean Studies, 공공누리 제1유형
+  - 임실 오이: [원본](https://commons.wikimedia.org/wiki/File:Imsilgun_County_32_%2816663659398%29.jpg), Korea.net, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)
+  - 채석강: [원본](https://commons.wikimedia.org/wiki/File:Korea-Buan_County-Chaeseokgang-01.jpg), Byungjoon Kim, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+  - 광주 5·18기념공원: [원본](https://commons.wikimedia.org/wiki/File:5·18기념공원_입구.jpg), 이강철, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 국립광주박물관: [원본](https://commons.wikimedia.org/wiki/File:Building_of_Gwangju_National_Museum-1.JPG), Saigen Jiro, CC0
+  - 목포 해상케이블카: [원본](https://commons.wikimedia.org/wiki/File:Mokpo_Marine_Cable_Car_in_South_Korea_%28at_night%29.jpg), 한국관광공사, 공공누리 제1유형
+  - 오동도에서 본 여수: [원본](https://commons.wikimedia.org/wiki/File:Odongdo-breakwater-to-yeosu-harbor.jpg), U2em, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 담양 대나무 군락: [원본](https://commons.wikimedia.org/wiki/File:담양_태목리_대나무_군락_전경_%28천연기념물_제560호%29.jpg), 문화재청, 공공누리 제1유형
+  - 곡성 기차마을: [원본](https://commons.wikimedia.org/wiki/File:Gokseong_pretpark_en_spoorlijn_01.JPG), Smiley.toerist, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 나로우주센터 과학관: [원본](https://commons.wikimedia.org/wiki/File:Naro_space_science_museum_%282012%29.jpg), 한국항공우주연구원, 공공누리 제1유형
+  - 해남 대흥사: [원본](https://commons.wikimedia.org/wiki/File:Daeheungsa_11-03857.JPG), steve46814, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 월출산: [원본](https://commons.wikimedia.org/wiki/File:Wolchulsan_mountain_peak.jpg), Fbjon, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 무안 들판: [원본](https://commons.wikimedia.org/wiki/File:Muan_rural_view_in_2026_%281%29.jpg), Sadopaul, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 함평 나비축제장: [원본](https://commons.wikimedia.org/wiki/File:Hampyeong_Butterfly_Festival_%28Apr_23_-_May_9,_2010%29_%284458643543%29.jpg), Korea.net, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)
+  - 굴비: [원본](https://commons.wikimedia.org/wiki/File:Gulbi_2.png), EBS, 공공누리 제1유형
+  - 백양사 쌍계루: [원본](https://commons.wikimedia.org/wiki/File:장성_백양사_쌍계루와_백학봉_2019년_촬영%28출처_문화재청_대변인실%29.jpg), 문화재청, 공공누리 제1유형
+  - 하늘에서 본 청산도: [원본](https://commons.wikimedia.org/wiki/File:Cheongsan-do.JPG), Naturehead, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 진돗개: [원본](https://commons.wikimedia.org/wiki/File:Jindo_024.JPG), Piotrus, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 홍도: [원본](https://commons.wikimedia.org/wiki/File:Korea-Hongdo_11-02541.JPG), Steve46814, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 상당산성: [원본](https://commons.wikimedia.org/wiki/File:상당산성_남문5.jpg), Gcd822, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 충주호: [원본](https://commons.wikimedia.org/wiki/File:Chungjuho_Lake_%282%29.jpg), Ashy Minivet, CC0
+  - 의림지 소나무 숲: [원본](https://commons.wikimedia.org/wiki/File:의림지_제방_송림.jpg), 류금열, CC0
+  - 월류봉: [원본](https://commons.wikimedia.org/wiki/File:YD-Wollryubong.jpg), Dittwjfsdgkvkdjg, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 진천 신헌 옛집: [원본](https://commons.wikimedia.org/wiki/File:Historic_House_of_Sin_Heon_in_Jincheon.jpg), Trainholic, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 속리산 계곡: [원본](https://commons.wikimedia.org/wiki/File:Beopjusa_Temple_Stay_Korea_Songnisan.jpg), MeganYoungmee, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 음성 삼성면 저수지: [원본](https://commons.wikimedia.org/wiki/File:Sunset_over_the_lake_Samseong_Myeon.JPG), Mrcorbi2, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 증평 보강천: [원본](https://commons.wikimedia.org/wiki/File:Bogangcheon_Cottonwood_Grove.jpg), Kim Youngho, 공공누리 제1유형
+  - 독립기념관: [원본](https://commons.wikimedia.org/wiki/File:Independence_Hall_of_Korea_01.JPG), Lawinc82, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 대천해수욕장: [원본](https://commons.wikimedia.org/wiki/File:Daecheon_Beach,_Korea.jpg), Ken Eckert, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 외암마을: [원본](https://commons.wikimedia.org/wiki/File:Oeam_Folk_Village_2010.JPG), Jjw, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 해미읍성: [원본](https://commons.wikimedia.org/wiki/File:Haemeupseong_Main_Gate.jpg), Lauman.P.1992, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 관촉사: [원본](https://commons.wikimedia.org/wiki/File:Gwanchoksa_-_Courtyard_IMG_20160928_035626.jpg), G41rn8, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 당진 면천읍성: [원본](https://commons.wikimedia.org/wiki/File:Encykorea-당진_면천읍성_성벽.jpg), Academy of Korean Studies, Namhae Yoo, 공공누리 제1유형
+  - 궁남지: [원본](https://commons.wikimedia.org/wiki/File:궁남지-Gungnamji-10.jpg), Korearoadtour, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 홍주읍성: [원본](https://commons.wikimedia.org/wiki/File:Hongjueup-song.jpg), Holger leipzig, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+  - 수덕사: [원본](https://commons.wikimedia.org/wiki/File:서산_수덕사_Dangjin_Korea_-_panoramio.jpg), Chanilim714, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 보문산 노을: [원본](https://commons.wikimedia.org/wiki/File:Two_people_viewing_sunset_from_Bomunsan_%28mountain%29_Fortress_in_Daejeon,_Korea.jpg), Pmlydon, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 대전 엑스포과학공원: [원본](https://commons.wikimedia.org/wiki/File:20250816_토요코인대전_호텔에서_바라본_엑스포과학공원_전경.jpg), NZ 토끼들, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 인천 차이나타운: [원본](https://commons.wikimedia.org/wiki/File:Chinatown_Gate,_Incheon.jpg), Ken Eckert, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 인천국제공항: [원본](https://commons.wikimedia.org/wiki/File:ICN_06.jpg), Andrzej Otrębski, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 인천 문학경기장: [원본](https://commons.wikimedia.org/wiki/File:SSG_랜더스_문학경기장_문학스타디움_전경_2024.jpg), Narubaru7, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+  - 송도 센트럴파크: [원본](https://commons.wikimedia.org/wiki/File:Songdo_Central_Park_in_2021_night_view.jpg), José Carioca, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 - 우리 땅 사진: 위키미디어 공용 (크기를 줄이고 잘랐어요)
   - 한강: [원본](https://commons.wikimedia.org/wiki/File:Han_River_aerial_view.jpg), Brit in Seoul, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
   - 낙동강: [원본](https://commons.wikimedia.org/wiki/File:Nakdong_River_Andong.JPG), Hyolee2, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
