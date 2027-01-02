@@ -243,6 +243,8 @@
   - 부평공원: [원본](https://commons.wikimedia.org/wiki/File:Fountain_in_Bupyeong_park_%28부평공원%29.jpg), Mathew is long gone, [CC BY-SA 1.0](https://creativecommons.org/licenses/by-sa/1.0/)
   - 계양산: [원본](https://commons.wikimedia.org/wiki/File:Gyeyang_Mountain_20081228-1.jpg), G43, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
   - 검단신도시: [원본](https://commons.wikimedia.org/wiki/File:Geomdan_Newtown.jpg), Wikiwater2020, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- 고장 사진: 위키미디어 공용 (크기를 줄이고 잘랐어요. 고친 사진도 같은 이용 조건을 따라요)
+  - 양림동 이장우 가옥: [원본](https://commons.wikimedia.org/wiki/File:이장우_가옥1.jpg), NZ 토끼들, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 - 우리 땅 사진: 위키미디어 공용 (크기를 줄이고 잘랐어요)
   - 한강: [원본](https://commons.wikimedia.org/wiki/File:Han_River_aerial_view.jpg), Brit in Seoul, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
   - 낙동강: [원본](https://commons.wikimedia.org/wiki/File:Nakdong_River_Andong.JPG), Hyolee2, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
