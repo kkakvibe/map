@@ -680,7 +680,7 @@ html body .st-b{padding-bottom:3px!important}html body .st-b>button:not([hidden]
 @media(orientation:landscape) and (min-width:760px){.rz .rzg{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.rz .rzr{grid-template-columns:minmax(0,42%) minmax(0,1fr) 42px}}
 /* 부모님 기록 화면 끝 */
 :root{--ra:#5A6B0C;--rs:#eef2da;--rb:#ccd69c}
-.tnote{display:block;font-size:.8em!important;font-weight:600!important;line-height:1.35;opacity:.82;word-break:keep-all}
+.roadmap li>span:last-child{flex:none;white-space:nowrap}.tnote{display:block;font-size:.8em!important;font-weight:600!important;line-height:1.35;opacity:.82;word-break:keep-all}
 /*fx>*/header .ori:not(#x#y#z){overflow:visible!important}header .ori:not(#x#y#z)::before{content:"";position:absolute;inset:-4px -5px;z-index:0}header .ori:not(#x#y#z){position:relative!important}html body header .avtag.avtag{font-size:max(12px,calc(12*var(--px,1px)))}.how li,.how dt,.how dd{font-size:max(14px,.95em)}/*<fx*/
 /*fy>*/#app{word-break:keep-all;overflow-wrap:break-word}#toast,.toast,.ctoast{word-break:keep-all;overflow-wrap:break-word}.map text{letter-spacing:0}.mybox .myl{font-size:14px}/*<fy*/
 /*fz>*/@media(orientation:portrait) and (min-width:600px){#app .gm .qa .ask2{font-size:calc(27*var(--px))}#app .gm .op.tx:not(:has(~.aftp)) button{font-size:calc(34*var(--px))}#app .gm .op.lg:not(:has(~.aftp)) button{font-size:calc(28*var(--px))}}@media(orientation:portrait) and (min-width:600px){#app .gm:not(.lb) .aftp .why{font-size:calc(22*var(--px));line-height:1.5}#app .gm:not(.lb) .aftp .why>b{font-size:calc(26*var(--px))}#app .gm .op.tx:has(~.aftp) button,#app .gm .op.lg:has(~.aftp) button,#app .gm .op.pcs:has(~.aftp) button{font-size:calc(25*var(--px))}}@media(orientation:portrait) and (min-width:600px){#app .chips.vc button{font-size:calc(21*var(--px));min-height:calc(48*var(--px))}#app .pl strong{font-size:calc(21*var(--px))}}@media(orientation:landscape) and (min-height:600px){#app .chips.vc{gap:calc(11*var(--px));justify-content:center}#app .chips.vc button{font-size:calc(23*var(--px));min-height:calc(54*var(--px))}#app .vz .pan>.ask2{font-size:calc(25*var(--px))}}/*<fz*/
@@ -693,7 +693,7 @@ html body .st-b{padding-bottom:3px!important}html body .st-b>button:not([hidden]
 <div id="toast" role="status" hidden></div>
 <script>
 'use strict';
-const VERSION = 'v27.01.02.01.35';
+const VERSION = 'v27.01.02.09.36';
 // 씨앗이 같으면 같은 차례
 function seeded(seed) {
   let h = 1779033703 ^ String(seed).length;
@@ -744,7 +744,10 @@ const TALK = {
 };
 const toFriend = id => FRIENDS.some(f => f.id === id) ? id : 'tiger';
 // 옷: 도장을 모으면 차례로 열림. 어떤 그림으로 바꿔도 맞게 옷 모양을 이름에 넣지 않음
-const OUTFITS = [['나침반 티셔츠', 0], ['탐험대 조끼', 10], ['숲길 재킷', 30], ['대륙 털 재킷', 80], ['탐험대장 코트', 180]];
+// 옷은 칭호 1·3·5·7·9단계와 함께 열려요. 둘째 값은 필요한 도장 수, 이미 받은 옷은 0
+const OUTFITS = ['나침반 티셔츠', '탐험대 조끼', '숲길 재킷', '대륙 털 재킷', '탐험대장 코트'].map((name, i) => Object.defineProperty([name, 0], 1, { get: () => { const v = (PACES[P && P.pace] || PACES.normal)[i * 2]; return P && v > P.stamps.length && (P.titleMax || 0) >= i * 2 ? 0 : v; } }));
+// 옷이 칭호와 따로 열리던 때(도장 0·10·30·80·180개)의 기록: 받은 옷에 맞는 칭호까지 올려 줘요
+const fitOld = p => { if (!p.fit10) { p.fit10 = 1; p.titleMax = Math.max(p.titleMax || 0, ([0, 10, 30, 80, 180].filter(n => p.stamps.length >= n).length - 1) * 2); } return p; };
 const BGS = [['#FFE7A3', '노랑'], ['#FFE0C7', '살구'], ['#FAD4DA', '분홍'], ['#E5DAF7', '보라'], ['#CFE3FA', '하늘'], ['#D4EFD9', '연두'], ['sunrise', '해돋이'], ['night', '별밤'], ['blossom', '벚꽃길'], ['stage', '공연장'], ['sea', '바다'], ['forest', '숲속']];
 
 let R = store.get('root', { profiles: [], current: null });
@@ -756,7 +759,7 @@ const newProfileData = () => ({ album: { unread: [], wear: '', outfit: 0, met: [
   tlOn: true, tlMin: 30, tlMode: 'rest', tlRun: null, wallet: 0, starsTotal: 0, stamps: [], titleMax: 0, pace: 'normal', rate: 20, daily: { d: '', stars: 0, done: [] } });
 const loadP = id => { const d = store.get('p.' + id, {}), n = newProfileData(), p = Object.assign(n, d); p.cnt = Object.assign(newCnt(), d.cnt); p.album = Object.assign(newProfileData().album, d.album);
   for (const [a, b] of [['나우루', '나오에로']]) { for (const [o, x] of [[p.wd, ''], [p.mem || {}, ''], [p.vis, '세계/']]) if (x + a in o) { if (!(x + b in o)) o[x + b] = o[x + a]; delete o[x + a]; } p.retry.forEach(q => { if (q.id === a) q.id = b; }); } // 이름이 바뀐 나라의 기록 옮기기
-  return p; };
+  return fitOld(p); };
 let P = null; // 아래 준비가 다 끝나면(start) 읽음
 const saveP = () => R.current && P && store.set('p.' + R.current, P);
 const saveR = () => store.set('root', R);
